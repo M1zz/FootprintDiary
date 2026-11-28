@@ -8,7 +8,7 @@
 //  - 저장소는 메모리에만 두어 진짜 기록과 섞이지 않는다 (아이클라우드도 붙이지 않는다).
 //  - 두 달 남짓의 산책을 바둑판 골목 위에 같은 씨앗으로 그려, 언어마다 같은 그림이 나온다.
 //  - 자리 이름처럼 사람이 붙인 글은 그 언어로 넣는다 (`DemoSeed.names`).
-//  - `-demoScreen compass|stamps|diary` 로 그 화면을 열어 둔 채 시작한다.
+//  - `-demoScreen compass|stamps|diary` 로 그 화면을 열어 둔 채 시작한다. `empty` 는 기록 없이 빈 지도로.
 //    달력은 `-footprint.diaryLayout 달력` 을 함께 넘긴다.
 //
 
@@ -91,7 +91,8 @@ enum DemoSeed {
             configurations: ModelConfiguration(schema: schema, isStoredInMemoryOnly: true, cloudKitDatabase: .none)
         )
         let context = ModelContext(container)
-        seed(into: context)
+        // `-demoScreen empty`: 아직 한 걸음도 없는 빈 지도 (첫 안내 확인용)
+        if screen != "empty" { seed(into: context) }
         try? context.save()
         return container
     }
