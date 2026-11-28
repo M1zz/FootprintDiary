@@ -56,17 +56,24 @@ struct OnboardingView: View {
 
     var body: some View {
         VStack(spacing: 0) {
-            Spacer(minLength: 0)
-            // 종이는 찍기 전부터 떠 있다. 이 자리에서 뷰가 바뀌지 않아야 고른 도장이
-            // '새 화면에 그려지는' 것이 아니라 '보고 있던 종이에 내려앉는' 것으로 보인다.
-            if step > 0 {
-                paper
-                    .padding(.horizontal, 28)
-                    .padding(.bottom, 22)
+            // 평소에는 가운데에 서고, 큰 글자로 넘치면 넘겨 읽는다 (말줄임으로 자르지 않는다).
+            GeometryReader { geo in
+                ScrollView {
+                    VStack(spacing: 0) {
+                        // 종이는 찍기 전부터 떠 있다. 이 자리에서 뷰가 바뀌지 않아야 고른 도장이
+                        // '새 화면에 그려지는' 것이 아니라 '보고 있던 종이에 내려앉는' 것으로 보인다.
+                        if step > 0 {
+                            paper
+                                .padding(.horizontal, 28)
+                                .padding(.bottom, 22)
+                        }
+                        content
+                            .padding(.horizontal, 28)
+                    }
+                    .frame(maxWidth: .infinity, minHeight: geo.size.height)
+                }
+                .scrollBounceBehavior(.basedOnSize)
             }
-            content
-                .padding(.horizontal, 28)
-            Spacer(minLength: 0)
             footer
                 .padding(.horizontal, 24)
                 .padding(.bottom, 24)

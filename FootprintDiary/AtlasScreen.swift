@@ -375,12 +375,17 @@ struct AtlasScreen: View {
                 .animation(.easeOut(duration: 0.25), value: arriving?.persistentModelID)
                 .animation(.easeOut(duration: 0.25), value: period)
 
-                if isEmptyMap && showsEmptyHint {
-                    emptyHint
-                        .transition(.opacity)
+                // 안내와 단추를 한 줄기에 세운다. 안내는 단추 위 남은 자리에서만 서므로
+                // 글자가 아무리 커져도 도장 단추와 꼬리표를 덮지 않는다.
+                VStack(spacing: 12) {
+                    if isEmptyMap && showsEmptyHint {
+                        emptyHint
+                            .transition(.opacity)
+                    } else {
+                        Spacer(minLength: 0)
+                    }
+                    toolStack
                 }
-
-                toolStack
 
             }
             .navigationTitle("내 지도")
@@ -686,7 +691,7 @@ struct AtlasScreen: View {
             }
             .animation(.easeOut(duration: 0.3), value: isEmptyMap)
         }
-        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottomLeading)
+        .frame(maxWidth: .infinity, alignment: .leading)
         .padding(.leading, 16)
         // 애플 지도 저작권 표기를 가리지 않도록 띄운다 (가리면 심사에서 걸린다)
         .padding(.bottom, 52)
@@ -784,6 +789,24 @@ struct AtlasScreen: View {
     /// 무엇을 하면 생기는지는 말하지 않는다. 백지도를 처음 연 사람에게 가장 막막한 것이
     /// 바로 그 대목이라, 할 수 있는 일 둘을 그 일을 하는 물건과 함께 짚어 준다.
     private var emptyHint: some View {
+        // 큰 글자에서 남은 자리보다 길어지면 판 안에서 넘겨 읽는다.
+        ViewThatFits(in: .vertical) {
+            emptyHintCard
+            ScrollView { emptyHintCard }
+        }
+        .padding(.horizontal, 32)
+        .frame(maxHeight: .infinity)
+        // 다 읽었으면 바로 걷어 낼 수 있게 둔다. 이 판이 서는 자리가 곧 내 위치 점이
+        // 서는 자리라, 읽고 난 뒤에는 안내가 아니라 가림막이 된다.
+        .onTapGesture {
+            withAnimation(.easeOut(duration: 0.25)) { showsEmptyHint = false }
+        }
+        // VoiceOver: 안내를 한 번에 읽고, 동작으로 걷어 낸다
+        .accessibilityElement(children: .combine)
+        .accessibilityAction(named: Text("닫기")) { showsEmptyHint = false }
+    }
+
+    private var emptyHintCard: some View {
         VStack(spacing: 14) {
             VStack(spacing: 6) {
                 Image(systemName: "figure.walk")
@@ -812,16 +835,6 @@ struct AtlasScreen: View {
         }
         .padding(18)
         .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 16))
-        .padding(.horizontal, 32)
-        .frame(maxHeight: .infinity)
-        // 다 읽었으면 바로 걷어 낼 수 있게 둔다. 이 판이 서는 자리가 곧 내 위치 점이
-        // 서는 자리라, 읽고 난 뒤에는 안내가 아니라 가림막이 된다.
-        .onTapGesture {
-            withAnimation(.easeOut(duration: 0.25)) { showsEmptyHint = false }
-        }
-        // VoiceOver: 안내를 한 번에 읽고, 동작으로 걷어 낸다
-        .accessibilityElement(children: .combine)
-        .accessibilityAction(named: Text("닫기")) { showsEmptyHint = false }
     }
 
     private func hintRow(symbol: String, text: String) -> some View {
