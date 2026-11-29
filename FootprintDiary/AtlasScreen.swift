@@ -787,7 +787,8 @@ struct AtlasScreen: View {
     ///
     /// 전에는 '아직 그린 길이 없어요'라고만 적어 두었다. 그것은 지금 없는 것을 말할 뿐,
     /// 무엇을 하면 생기는지는 말하지 않는다. 백지도를 처음 연 사람에게 가장 막막한 것이
-    /// 바로 그 대목이라, 할 수 있는 일 둘을 그 일을 하는 물건과 함께 짚어 준다.
+    /// 바로 그 대목이라, 할 수 있는 일을 짚어 준다. 도장은 단추 옆 꼬리표가 말하므로
+    /// 여기서는 화면에 보이지 않는 손짓(길게 누르기)만 적는다.
     private var emptyHint: some View {
         // 큰 글자에서 남은 자리보다 길어지면 판 안에서 넘겨 읽는다.
         ViewThatFits(in: .vertical) {
@@ -807,16 +808,10 @@ struct AtlasScreen: View {
     }
 
     private var emptyHintCard: some View {
-        VStack(alignment: .leading, spacing: 10) {
-            hintRow(
-                symbol: "seal.fill",
-                text: String(localized: "왼쪽 아래 **도장**을 누르면 지금 선 자리가 남아요")
-            )
-            hintRow(
-                symbol: "hand.point.up.left",
-                text: String(localized: "지도를 **길게 누르면** 가볼 곳을 미리 찍어 둘 수 있어요")
-            )
-        }
+        hintRow(
+            symbol: "hand.point.up.left",
+            text: String(localized: "지도를 **길게 누르면** 가볼 곳을 미리 찍어 둘 수 있어요")
+        )
         .padding(18)
         .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 16))
     }

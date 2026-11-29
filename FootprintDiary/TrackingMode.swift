@@ -41,13 +41,11 @@ enum TrackingMode: String, CaseIterable, Identifiable {
         switch self {
         case .thorough:
             return [
-                String(localized: "앱이 꺼져 있어도 위치가 크게 바뀌면 되살아나 이어서 기록해요"),
                 String(localized: "걸음 수로 걷기를 알아채서 산책 앞부분을 놓치지 않아요"),
                 String(localized: "경로 점을 8m마다 남겨 굽은 길이 뭉개지지 않아요")
             ]
         case .thrifty:
             return [
-                String(localized: "앱을 열고 걷기 시작할 때만 기록해요"),
                 String(localized: "걷기 판정이 확실해진 뒤 시작하므로 앞부분이 조금 빠질 수 있어요"),
                 String(localized: "경로 점을 12m마다 남겨요")
             ]

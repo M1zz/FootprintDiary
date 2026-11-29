@@ -55,10 +55,6 @@ struct PaywallView: View {
                 ToolbarItem(placement: .cancellationAction) {
                     Button { dismiss() } label: { Label("닫기", systemImage: "xmark") }
                 }
-                ToolbarItem(placement: .primaryAction) {
-                    Button("복원") { Task { await restore() } }
-                        .disabled(purchases.isWorking)
-                }
             }
             .offerCodeRedemption(isPresented: $redeemingCode) { _ in
                 Task {
