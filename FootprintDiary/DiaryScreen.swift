@@ -49,7 +49,6 @@ struct DiaryScreen: View {
     @Query(sort: \MapStamp.createdAt) private var stamps: [MapStamp]
 
     @StateObject private var feed = DiaryFeedState()
-    @State private var showSupport = false
     /// 마지막으로 보던 방식을 기억한다. 달력으로 보는 사람은 늘 달력으로 본다.
     @AppStorage("footprint.diaryLayout") private var layoutRaw = Layout.list.rawValue
     /// 달력에서 고른 날. 정해지면 그날 화면으로 넘어간다.
@@ -89,20 +88,9 @@ struct DiaryScreen: View {
                     .pickerStyle(.segmented)
                     .frame(width: 160)
                 }
-                ToolbarItem(placement: .topBarTrailing) {
-                    Button {
-                        showSupport = true
-                    } label: {
-                        Image(systemName: "gearshape")
-                    }
-                    .accessibilityLabel("설정")
-                }
             }
             .navigationDestination(item: $pickedDay) { day in
                 DiaryDayView(day: day, walk: walk(on: day))
-            }
-            .sheet(isPresented: $showSupport) {
-                FootprintDiarySupportView()
             }
             .onAppear { feed.rebuild(track: track, calendar: calendar) }
             .onChange(of: track.count) { feed.rebuild(track: track, calendar: calendar) }

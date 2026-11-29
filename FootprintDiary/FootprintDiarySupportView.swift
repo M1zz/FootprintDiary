@@ -114,9 +114,6 @@ struct FootprintDiarySupportView: View {
                         HStack {
                             Label("새로 생긴 것", systemImage: "sparkles")
                             Spacer()
-                            Text("버전 \(WhatsNew.version)")
-                                .font(.caption)
-                                .foregroundStyle(.secondary)
                             Image(systemName: "chevron.right")
                                 .font(.caption.bold())
                                 .foregroundStyle(.tertiary)

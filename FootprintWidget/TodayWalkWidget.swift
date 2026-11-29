@@ -175,10 +175,6 @@ struct WidgetLockedView: View {
                     Text("Pro로 열기")
                         .font(.headline)
                         .foregroundStyle(Color(InkStyle.ink))
-                    Text("위젯은 벅뚜벅뚜 Pro에서 열려요")
-                        .font(.caption)
-                        .foregroundStyle(.secondary)
-                        .multilineTextAlignment(.center)
                 }
                 .padding(4)
             }
