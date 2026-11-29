@@ -807,31 +807,15 @@ struct AtlasScreen: View {
     }
 
     private var emptyHintCard: some View {
-        VStack(spacing: 14) {
-            VStack(spacing: 6) {
-                Image(systemName: "figure.walk")
-                    .font(.largeTitle)
-                    .foregroundStyle(.secondary)
-                Text("이제 걸어 보세요")
-                    .font(.headline)
-                Text("지나온 자리가 한 점씩 이 종이에 찍힙니다.\n차나 지하철로 지난 길은 그려지지 않아요.")
-                    .font(.footnote)
-                    .foregroundStyle(.secondary)
-                    .multilineTextAlignment(.center)
-            }
-
-            Divider()
-
-            VStack(alignment: .leading, spacing: 10) {
-                hintRow(
-                    symbol: "seal.fill",
-                    text: String(localized: "왼쪽 아래 **도장**을 누르면 지금 선 자리가 남아요")
-                )
-                hintRow(
-                    symbol: "hand.point.up.left",
-                    text: String(localized: "지도를 **길게 누르면** 가볼 곳을 미리 찍어 둘 수 있어요")
-                )
-            }
+        VStack(alignment: .leading, spacing: 10) {
+            hintRow(
+                symbol: "seal.fill",
+                text: String(localized: "왼쪽 아래 **도장**을 누르면 지금 선 자리가 남아요")
+            )
+            hintRow(
+                symbol: "hand.point.up.left",
+                text: String(localized: "지도를 **길게 누르면** 가볼 곳을 미리 찍어 둘 수 있어요")
+            )
         }
         .padding(18)
         .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 16))
