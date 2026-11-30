@@ -54,50 +54,60 @@ final class AtlasState: ObservableObject {
     /// 나중에 시작한 셈이 먼저 끝난 셈을 덮지 않게 매기는 번호
     private var drawGeneration = 0
 
-    /// 다시 셈할 만큼 기록이 늘었는지 가리는 표. 걸음과 머무름을 함께 본다 —
+    /// 다시 셈할 만큼 기록이 바뀌었는지 가리는 표. 걸음과 머무름을 함께 본다 —
     /// 밟아 본 땅은 걸은 길만이 아니라 머문 자리로도 넓어진다.
+    /// 점은 늘 지금 시각으로 붙고, 지우는 것도 막 남긴 점(탈것 판정)뿐이라 가장 최근 점만 보면 바뀐 것을 안다.
     private struct Signature: Equatable {
-        let track: Int
+        let newestPoint: Date?
         let stays: Int
     }
 
     private var signature: Signature?
 
+    /// 점은 메인 밖에서 저장소를 직접 읽는다 — 몇 달치 점을 화면의 @Query 로 들면
+    /// 켤 때 메인 스레드가 0.7초 넘게 멈췄다(2026-11-30 실기기 측정).
+    ///
     /// - Parameters:
+    ///   - newestPoint: 가장 최근 점의 시각. 다시 셈할지 가리는 데만 쓴다.
     ///   - stays: 머무름으로 남은 자리들. 걸음이 끊긴 채 남은 자리도 가 본 곳이다.
     ///   - newPlacesToday: 오늘 처음 밟은 자리 수. 위젯에만 쓰인다.
     ///     저장소를 여기서 다시 뒤지지 않고 화면이 이미 들고 있는 것을 받는다.
     func rebuild(
-        track: [TrackPoint],
+        container: ModelContainer,
+        newestPoint: Date?,
         stays: [CLLocationCoordinate2D],
         newPlacesToday: Int,
         calendar: Calendar
     ) {
-        let now = Signature(track: track.count, stays: stays.count)
+        let now = Signature(newestPoint: newestPoint, stays: stays.count)
         guard signature != now else { return }
         signature = now
 
-        // @Model 객체는 다른 스레드로 넘길 수 없으므로 값만 뽑아 둔다.
-        // 정확도까지 함께 가져가야 어느 점을 더 믿을지 판단할 수 있다.
-        //
-        // 저장은 관대하게 하고 거르는 건 여기서 한다. 크게 밀린 점을 직선으로 이으면
-        // 선이 건물을 가로지르지만, 저장까지 안 하면 나중에 보정이 좋아져도 되살릴 수 없다.
-        // (이 속성이 생기기 전에 쌓인 점은 정확도가 -1이라 알 수 없으므로 그대로 쓴다)
-        let raw = track
-            .filter { $0.horizontalAccuracy <= 0 || $0.horizontalAccuracy <= LocationManager.maxDrawAccuracy }
-            .map {
-                TrackSmoothing.RawPoint(
-                    coordinate: $0.coordinate,
-                    timestamp: $0.timestamp,
-                    accuracy: $0.horizontalAccuracy
-                )
-            }
+        let maxAccuracy = LocationManager.maxDrawAccuracy
         let startOfToday = calendar.startOfDay(for: .now)
         let period = self.period
         drawGeneration += 1
         let generation = drawGeneration
 
         Task.detached(priority: .userInitiated) {
+            // 이 셈만 쓰는 저장소 창구. @Model 객체는 이 안에서 값으로만 뽑아 나간다.
+            // 정확도까지 함께 가져가야 어느 점을 더 믿을지 판단할 수 있다.
+            //
+            // 저장은 관대하게 하고 거르는 건 여기서 한다. 크게 밀린 점을 직선으로 이으면
+            // 선이 건물을 가로지르지만, 저장까지 안 하면 나중에 보정이 좋아져도 되살릴 수 없다.
+            // (이 속성이 생기기 전에 쌓인 점은 정확도가 -1이라 알 수 없으므로 그대로 쓴다)
+            let context = ModelContext(container)
+            let track = (try? context.fetch(FetchDescriptor<TrackPoint>(sortBy: [SortDescriptor(\.timestamp)]))) ?? []
+            let raw = track
+                .filter { $0.horizontalAccuracy <= 0 || $0.horizontalAccuracy <= maxAccuracy }
+                .map {
+                    TrackSmoothing.RawPoint(
+                        coordinate: $0.coordinate,
+                        timestamp: $0.timestamp,
+                        accuracy: $0.horizontalAccuracy
+                    )
+                }
+
             // 저장된 점은 그대로 두고, 그릴 값만 다듬는다.
             // 여러 번 지난 길을 겹쳐 붙이는 것도 해 봤으나 나란한 골목이 하나로
             // 뭉개져 접었다. 까닭은 TrackConsolidation.swift 머리말에 적어 두었다.
@@ -196,7 +206,8 @@ final class AtlasState: ObservableObject {
 }
 
 struct AtlasScreen: View {
-    @Query(sort: \TrackPoint.timestamp) private var track: [TrackPoint]
+    /// 가장 최근 점 하나 — 걸음이 늘거나 지워지면 바뀐다. 점 전부는 AtlasState 가 메인 밖에서 읽는다.
+    @Query(AtlasScreen.newestPoint) private var newest: [TrackPoint]
     @Query(sort: \MapStamp.createdAt) private var stamps: [MapStamp]
     @Query(sort: \Visit.arrivalDate) private var visits: [Visit]
     /// 일기 편 수. 익명 통계에만 쓰고, 글은 읽지도 보내지도 않는다.
@@ -554,7 +565,7 @@ struct AtlasScreen: View {
                 guard !Task.isCancelled, !isPresentingSheet else { return }
                 showWhatsNew = true
             }
-            .onChange(of: track.count) { rebuildAtlas() }
+            .onChange(of: newest.first?.timestamp) { rebuildAtlas() }
             // 머무름이 늘면 밟아 본 땅도 넓어진다. 걸음이 끊긴 채 남은 자리에
             // 나중에 스탬프를 찍을 때 '안 가본 곳'으로 잘못 굳지 않게 함께 본다.
             .onChange(of: visits.count) { rebuildAtlas() }
@@ -598,11 +609,18 @@ struct AtlasScreen: View {
 
     private func rebuildAtlas() {
         state.rebuild(
-            track: track,
+            container: modelContext.container,
+            newestPoint: newest.first?.timestamp,
             stays: visits.map(\.coordinate),
             newPlacesToday: newPlacesToday,
             calendar: calendar
         )
+    }
+
+    private static var newestPoint: FetchDescriptor<TrackPoint> {
+        var descriptor = FetchDescriptor<TrackPoint>(sortBy: [SortDescriptor(\.timestamp, order: .reverse)])
+        descriptor.fetchLimit = 1
+        return descriptor
     }
 
     private func showPeriod() {
