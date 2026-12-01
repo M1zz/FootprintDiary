@@ -45,6 +45,8 @@ struct FootprintDiarySupportView: View {
     var body: some View {
         NavigationStack {
             List {
+                planSection
+
                 gallery
 
                 mapControls
@@ -103,8 +105,6 @@ struct FootprintDiarySupportView: View {
                 cloud
 
                 WalkExportSection()
-
-                planSection
 
                 Section {
                     LeeoSupportSection<FootprintDiarySpec>()
