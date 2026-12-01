@@ -85,7 +85,7 @@ https://m1zz.github.io/FootprintDiary/en/
 
 ### 이름
 
-Buktu Buktu: Walk-Drawn Map
+Buktu Buktu: Walking Map
 
 ### 부제
 
@@ -154,7 +154,7 @@ https://m1zz.github.io/FootprintDiary/en/
 
 ### 이름
 
-Buktu Buktu: Walk-Drawn Map
+Buktu Buktu: Walking Map
 
 ### 부제
 
@@ -223,7 +223,7 @@ https://m1zz.github.io/FootprintDiary/ja/
 
 ### 이름
 
-Buktu Buktu: 歩いて描く地図
+Buktu Buktu: 散歩マップ
 
 ### 부제
 
@@ -231,7 +231,7 @@ Buktu Buktu: 歩いて描く地図
 
 ### 키워드
 
-歩いた道,足跡マップ,行った場所,旅の記録,散歩記録,お散歩,マップ,街歩き,散策,旅ログ,ライフログ,行動記録,スタンプラリー,足あと,軌跡,距離,探検,ご近所,GPS,スタンプ,ハイキング,散歩
+歩いた道,足跡マップ,行った場所,旅の記録,散歩記録,お散歩,街歩き,散策,旅ログ,ライフログ,行動記録,スタンプラリー,足あと,軌跡,距離,探検,ご近所,GPS,スタンプ,ハイキング,ウォーキング
 
 ### 프로모션 텍스트
 
@@ -292,7 +292,7 @@ https://m1zz.github.io/FootprintDiary/zh-Hans/
 
 ### 이름
 
-Buktu Buktu：用脚步绘制的地图
+Buktu Buktu：散步足迹地图
 
 ### 부제
 
@@ -300,7 +300,7 @@ Buktu Buktu：用脚步绘制的地图
 
 ### 키워드
 
-遛弯,走过的路,漫步,点亮地图,迷雾地图,城市探索,散步记录,点亮城市,旅行足迹,足迹地图,徒步记录,行走轨迹,走路,地标,城市漫步,漫游,生活圈,图章,街区,足迹,位置记录,探店,GPS,散步,步行
+遛弯,走过的路,漫步,点亮地图,迷雾地图,城市探索,散步记录,点亮城市,旅行足迹,徒步记录,行走轨迹,走路,地标,城市漫步,漫游,生活圈,图章,街区,位置记录,探店,GPS,步行,城市,徒步,路线
 
 ### 프로모션 텍스트
 
@@ -361,7 +361,7 @@ https://m1zz.github.io/FootprintDiary/zh-Hant/
 
 ### 이름
 
-Buktu Buktu：用腳步繪製的地圖
+Buktu Buktu：散步足跡地圖
 
 ### 부제
 
@@ -369,7 +369,7 @@ Buktu Buktu：用腳步繪製的地圖
 
 ### 키워드
 
-散步,步行,健行,城市漫步,軌跡,足跡,旅行,日記,探險,打卡,印章,位置紀錄,GPS,運動,健走,社區,行程,旅遊,紀錄,計步,里程,生活圈,探店,地標,漫遊,景點,爬山,出遊,郊遊,步道
+步行,健行,城市漫步,軌跡,旅行,日記,探險,打卡,印章,位置紀錄,GPS,運動,健走,社區,行程,旅遊,紀錄,計步,里程,生活圈,探店,地標,漫遊,景點,爬山,出遊,郊遊,步道,走路,城市,路線
 
 ### 프로모션 텍스트
 
@@ -430,7 +430,7 @@ https://m1zz.github.io/FootprintDiary/es/
 
 ### 이름
 
-Buktu Buktu: Mapa a pie
+Buktu Buktu: mapa de caminatas
 
 ### 부제
 
@@ -499,11 +499,11 @@ https://m1zz.github.io/FootprintDiary/de/
 
 ### 이름
 
-Buktu Buktu: Zu Fuß gezeichnet
+Buktu Buktu: Spaziergang-Karte
 
 ### 부제
 
-Nur neue Wege färben die Karte
+Nur neue Wege färben sich ein
 
 ### 키워드
 
@@ -568,7 +568,7 @@ https://m1zz.github.io/FootprintDiary/fr/
 
 ### 이름
 
-Buktu Buktu : carte à pied
+Buktu Buktu : carte de balades
 
 ### 부제
 
@@ -576,7 +576,7 @@ Chaque nouveau chemin compte
 
 ### 키워드
 
-randonnée,balade,gps,traceur,carnet,voyage,pas,exploration,tampons,quartier,ville,itinéraire,sentier
+randonnée,gps,traceur,carnet,voyage,pas,exploration,tampons,quartier,ville,itinéraire,sentier,marche
 
 ### 프로모션 텍스트
 
@@ -637,7 +637,7 @@ https://m1zz.github.io/FootprintDiary/it/
 
 ### 이름
 
-Buktu Buktu: la mappa a piedi
+Buktu Buktu: mappa camminate
 
 ### 부제
 
@@ -645,7 +645,7 @@ Conta solo la strada nuova
 
 ### 키워드
 
-camminata,passeggiata,trekking,gps,tracker,diario,viaggi,passi,esplorare,timbri,quartiere,città
+passeggiata,trekking,gps,tracker,diario,viaggi,passi,esplorare,timbri,quartiere,città,camminare
 
 ### 프로모션 텍스트
 
@@ -706,7 +706,7 @@ https://m1zz.github.io/FootprintDiary/pt-BR/
 
 ### 이름
 
-Buktu Buktu: mapa a pé
+Buktu Buktu: mapa de caminhada
 
 ### 부제
 
@@ -714,7 +714,7 @@ Só o caminho novo conta
 
 ### 키워드
 
-caminhada,passeio,trilha,gps,rastreador,diário,viagem,passos,explorar,carimbos,bairro,cidade,rota
+passeio,trilha,gps,rastreador,diário,viagem,passos,explorar,carimbos,bairro,cidade,rota,andar,a pé
 
 ### 프로모션 텍스트
 
@@ -775,7 +775,7 @@ https://m1zz.github.io/FootprintDiary/ru/
 
 ### 이름
 
-Buktu Buktu: карта шагами
+Buktu Buktu: карта прогулок
 
 ### 부제
 
@@ -783,7 +783,7 @@ Buktu Buktu: карта шагами
 
 ### 키워드
 
-прогулки,пешком,трекер,gps,маршрут,дневник,путешествия,шаги,штампы,район,город,поход,туризм,улицы
+пешком,трекер,gps,маршрут,дневник,путешествия,шаги,штампы,район,город,поход,туризм,улицы,ходьба
 
 ### 프로모션 텍스트
 
@@ -844,7 +844,7 @@ https://m1zz.github.io/FootprintDiary/th/
 
 ### 이름
 
-Buktu Buktu: แผนที่ที่เดินวาด
+Buktu Buktu: แผนที่เดินเล่น
 
 ### 부제
 
@@ -852,7 +852,7 @@ Buktu Buktu: แผนที่ที่เดินวาด
 
 ### 키워드
 
-เดินเล่น,วิ่ง,เดินป่า,จีพีเอส,ติดตามเส้นทาง,ไดอารี่,ท่องเที่ยว,ก้าว,สำรวจ,ตราประทับ,ย่าน,เมือง,สถิติ
+วิ่ง,เดินป่า,จีพีเอส,ติดตามเส้นทาง,ไดอารี่,ท่องเที่ยว,ก้าว,สำรวจ,ตราประทับ,ย่าน,เมือง,สถิติ,เดิน
 
 ### 프로모션 텍스트
 
@@ -982,7 +982,7 @@ https://m1zz.github.io/FootprintDiary/cs/
 
 ### 이름
 
-Buktu Buktu: Mapa z kroků
+Buktu Buktu: Mapa procházek
 
 ### 부제
 
@@ -990,7 +990,7 @@ Vybarví se jen nová cesta
 
 ### 키워드
 
-procházky,pěší,turistika,gps,sledování,deník,cestování,kroky,objevování,razítka,čtvrť,město,trasa
+pěší,turistika,gps,sledování,deník,cestování,kroky,objevování,razítka,čtvrť,město,trasa,chůze,stopy
 
 ### 프로모션 텍스트
 
@@ -1051,7 +1051,7 @@ https://m1zz.github.io/FootprintDiary/da/
 
 ### 이름
 
-Buktu Buktu: Kort til fods
+Buktu Buktu: Kort over gåture
 
 ### 부제
 
@@ -1059,7 +1059,7 @@ Kun nye veje farves
 
 ### 키워드
 
-gåtur,vandring,gps,tracker,dagbog,rejse,skridt,udforsk,stempler,kvarter,by,rute,fodspor,motion,tur
+vandring,gps,tracker,dagbog,rejse,skridt,udforsk,stempler,kvarter,by,rute,fodspor,motion,tur,gå
 
 ### 프로모션 텍스트
 
@@ -1120,7 +1120,7 @@ https://m1zz.github.io/FootprintDiary/el/
 
 ### 이름
 
-Buktu Buktu: Χάρτης με βήματα
+Buktu Buktu: Χάρτης για βόλτες
 
 ### 부제
 
@@ -1128,7 +1128,7 @@ Buktu Buktu: Χάρτης με βήματα
 
 ### 키워드
 
-περπάτημα,βόλτα,πεζοπορία,gps,καταγραφή,ημερολόγιο,ταξίδια,διαδρομή,εξερεύνηση,γειτονιά,πόλη,εκδρομή
+περπάτημα,πεζοπορία,gps,καταγραφή,ημερολόγιο,ταξίδια,διαδρομή,εξερεύνηση,γειτονιά,πόλη,εκδρομή,βήμα
 
 ### 프로모션 텍스트
 
@@ -1258,15 +1258,15 @@ https://m1zz.github.io/FootprintDiary/id/
 
 ### 이름
 
-Buktu Buktu: Peta dari Langkah
+Buktu Buktu: Peta Jalan Kaki
 
 ### 부제
 
-Hanya jalan baru yang diwarnai
+Hanya rute baru yang diwarnai
 
 ### 키워드
 
-kaki,santai,hiking,gps,pelacak,jurnal,wisata,petualangan,eksplorasi,stempel,kota,rute,trekking,jejak
+santai,hiking,gps,pelacak,jurnal,wisata,petualangan,eksplorasi,stempel,kota,trekking,jejak,langkah
 
 ### 프로모션 텍스트
 
@@ -1327,7 +1327,7 @@ https://m1zz.github.io/FootprintDiary/nb/
 
 ### 이름
 
-Buktu Buktu: Kart til fots
+Buktu Buktu: Kart over gåturer
 
 ### 부제
 
@@ -1335,7 +1335,7 @@ Bare nye veier farges
 
 ### 키워드
 
-gåtur,tur,fottur,gps,sporing,dagbok,reise,skritt,utforske,stempler,nabolag,by,rute,trim,vandring,sti
+tur,fottur,gps,sporing,dagbok,reise,skritt,utforske,stempler,nabolag,by,rute,trim,vandring,sti,gå
 
 ### 프로모션 텍스트
 
@@ -1396,7 +1396,7 @@ https://m1zz.github.io/FootprintDiary/nl/
 
 ### 이름
 
-Buktu Buktu: Kaart te voet
+Buktu Buktu: Wandelkaart
 
 ### 부제
 
@@ -1465,7 +1465,7 @@ https://m1zz.github.io/FootprintDiary/pl/
 
 ### 이름
 
-Buktu Buktu: Mapa z kroków
+Buktu Buktu: Mapa spacerów
 
 ### 부제
 
@@ -1473,7 +1473,7 @@ Barwią się tylko nowe drogi
 
 ### 키워드
 
-spacer,piesze wędrówki,gps,tracker,dziennik,podróże,kroki,odkrywanie,pieczątki,okolica,miasto,trasa
+piesze wędrówki,gps,tracker,dziennik,podróże,kroki,odkrywanie,pieczątki,okolica,miasto,trasa,ślady
 
 ### 프로모션 텍스트
 
@@ -1534,7 +1534,7 @@ https://m1zz.github.io/FootprintDiary/sv/
 
 ### 이름
 
-Buktu Buktu: Karta till fots
+Buktu Buktu: Promenadkarta
 
 ### 부제
 
@@ -1603,7 +1603,7 @@ https://m1zz.github.io/FootprintDiary/tr/
 
 ### 이름
 
-Buktu Buktu: Adımlarla Harita
+Buktu Buktu: Yürüyüş Haritası
 
 ### 부제
 
@@ -1611,7 +1611,7 @@ Yalnızca yeni yollar boyanır
 
 ### 키워드
 
-yürüyüş,gezi,doğa yürüyüşü,gps,takip,günlük,seyahat,adım,keşif,damga,mahalle,şehir,rota,sokak,patika
+gezi,doğa yürüyüşü,gps,takip,günlük,seyahat,adım,keşif,damga,mahalle,şehir,rota,sokak,patika,yürümek
 
 ### 프로모션 텍스트
 
