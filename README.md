@@ -1,3 +1,134 @@
+<!-- leeo-readme:v1 -->
+<div align="center">
+
+<img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/86/d8/a886d887-bc5c-362b-3ef2-965cee9dfcbc/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg" width="120" alt="벅터벅터 아이콘">
+
+# 벅터벅터 · Buktu Buktu
+
+**처음 걷는 길만 채워지는 나만의 백지**
+
+*Only new paths fill the page*
+
+<a href="https://apps.apple.com/kr/app/id6789952970"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" height="44" alt="App Store에서 받기"></a>
+&nbsp;&nbsp;<a href="https://m1zz.github.io/FootprintDiary/"><img src="https://img.shields.io/badge/소개_페이지-보기-1f6feb?style=for-the-badge" height="44" alt="소개 페이지"></a>
+
+iPhone
+
+<img src="docs/screenshots/marketing/ko/01-map.png" width="150" alt="스크린샷"> <img src="docs/screenshots/marketing/ko/02-compass.png" width="150" alt="스크린샷"> <img src="docs/screenshots/marketing/ko/03-stamps.png" width="150" alt="스크린샷"> <img src="docs/screenshots/marketing/ko/04-calendar.png" width="150" alt="스크린샷"> <img src="docs/screenshots/marketing/ko/05-diary.png" width="150" alt="스크린샷">
+
+</div>
+
+## 소개
+
+아무것도 그려지지 않은 종이 한 장에서 시작하는 지도입니다. 내가 두 발로 걸은 자리만 한 점씩 채워집니다.  
+차나 지하철로 지난 길은 그려지지 않고, 같은 길을 백 번 걸어도 지도는 넓어지지 않습니다. 넓히려면 새 길로 가야 합니다.
+
+#### 오늘과 지난 걸음이 색으로 갈립니다
+
+- 오늘 걸은 자리는 붉은 먹, 지난 걸음은 남빛으로 찍힙니다. 자주 지난 자리일수록 짙어져 내 생활 반경이 그대로 드러납니다.
+- 석 달 넘게 다시 밟지 않은 자리는 지워지지 않고 잿빛으로 빛이 바랩니다.
+
+#### 가본 곳과 가볼 곳에 도장을
+
+- 지금 선 자리나 지도를 길게 눌러 원하는 자리에 도장을 찍습니다. 갈래별로 고르는 스탬프가 212가지입니다.
+- 걸어 본 적 없는 자리에 찍은 도장은 가볼 곳으로 남았다가, 그 근처에 실제로 닿으면 가본 곳으로 바뀝니다.
+- 카메라로 가게 간판을 찍으면 배경을 오려 내 그 자리만의 스티커로 세워 줍니다.
+
+#### 오늘의 발자취
+
+- 오늘 들른 곳이 시간 순서대로 서고, 자리 사이를 얼마나 걸었는지 적힙니다. 걸음이 짚어 낸 자리에 도장이 있으면 다녀오셨는지 물어 방문 횟수를 셉니다.
+
+#### 개척 나침반
+
+- 지금 선 자리 둘레를 여덟 방위로 나눠 어느 쪽을 덜 걸었는지 가리킵니다. 다음 산책 방향을 정할 때 써 보세요.
+
+#### 필름과 달력
+
+- 기간을 정해 내 지도가 그려지는 과정을 영상으로 보고 내보낼 수 있습니다.
+- 달력은 날짜마다 숫자 대신 그날 걸은 모양을 그립니다. 날마다 글과 사진으로 일기도 남길 수 있어요.
+
+#### 위젯
+
+- 홈 화면에는 오늘 그린 길의 모양과 길이를, 잠금화면에는 오늘 그은 길이를 숫자 한 줄로 보여 줍니다.
+
+#### 기록 방식
+
+- 정확한 기록 우선과 배터리 우선 중에서 고를 수 있습니다. 정확한 기록 우선은 앱이 꺼져 있어도 걸음을 남깁니다.
+
+#### 내 기록은 내 iCloud에
+
+- 걸음과 도장, 일기와 사진은 내 개인 iCloud에 담겨 기기를 바꿔도 따라옵니다.
+- 익명 사용 통계에는 위치 좌표, 일기 글, 장소 이름, 사진을 보내지 않습니다.
+
+#### 구독 안내
+
+- 벅뚜벅뚜 Plus와 Pro 구독은 자동 갱신 구독입니다. 갱신일 24시간 전까지 해지하지 않으면 Apple 계정으로 자동 결제되며, 설정의 구독 관리에서 언제든 해지할 수 있습니다.
+- 이용약관(EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+- 개인정보처리방침: https://m1zz.github.io/FootprintDiary/privacy.html
+
+## English
+
+<details>
+<summary><b>Buktu Buktu: Walking Map</b> — Only new paths fill the page</summary>
+
+A map that begins as one blank sheet of paper. Only the places you've walked on your own two feet fill in, one dot at a time.  
+Roads passed by car or subway aren't drawn, and walking the same road a hundred times doesn't widen the map. To widen it, you have to take a new path.
+
+Today and your past steps, in different colors  
+Where you walked today is stamped in red ink, and past steps in indigo. The more often you pass a spot, the darker it grows, so your everyday radius shows on its own.  
+Places you haven't revisited in over three months aren't erased; they fade to grey.
+
+Stamps for places visited and places to visit  
+Stand where you are, or long-press the map, to place a stamp anywhere you like. There are 212 stamps to choose from, sorted by category.  
+A stamp placed where you've never walked stays as a place to visit, then turns into a visited place once you actually get close.  
+Snap a shop sign with the camera and the background is cut away, standing up as a sticker unique to that spot.
+
+#### Today's Footprints
+
+- The places you stopped at today line up in time order, along with how far you walked between them. If a stamp sits where your steps paused, the app asks whether you went there and counts the visit.
+
+#### Pioneer Compass
+
+- Splits the area around you into eight directions and points to the one you've walked least. Use it to decide where to take your next walk.
+
+#### Film and calendar
+
+- Pick a period and watch your map being drawn as a video you can export.
+- The calendar draws the shape of each day's walk instead of a number. You can also keep a daily diary with text and photos.
+
+#### Widgets
+
+- The Home Screen shows the shape and length of the path you drew today, and the Lock Screen shows today's distance as a single line of numbers.
+
+#### Tracking mode
+
+- Choose between prioritizing accuracy and prioritizing battery. With accuracy first, your steps are recorded even when the app is closed.
+
+- Your records stay in your iCloud
+- Steps, stamps, diary entries, and photos are kept in your own private iCloud and follow you when you change devices.
+- Anonymous usage statistics never include location coordinates, diary text, place names, or photos.
+
+#### Subscriptions
+
+- Buktu Buktu Plus and Pro are auto-renewing subscriptions. Payment is charged to your Apple Account, and the subscription renews unless canceled at least 24 hours before the period ends. Manage or cancel anytime in Settings.
+- Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+- Privacy Policy: https://m1zz.github.io/FootprintDiary/en/privacy.html
+
+</details>
+
+## 만든 방식
+
+- iOS · Swift · SwiftUI
+- 지원: iPhone
+- 소개 페이지: https://m1zz.github.io/FootprintDiary/
+- App Store: https://apps.apple.com/kr/app/id6789952970
+
+## 개발 노트
+
+<details>
+<summary>이전 README · 개발 기록</summary>
+
+<!-- leeo-readme:old -->
 # 벅뚜벅뚜 (FootprintDiary) 👣
 
 **두 발로 지난 자리만 남는 백지도.**
@@ -249,3 +380,10 @@ xcrun simctl spawn booted defaults write com.leeo.FootprintDiary footprint.hasOn
 ## 라이선스
 
 개인 프로젝트입니다. 문의는 [지원 페이지](https://m1zz.github.io/FootprintDiary/support.html)로.
+<!-- /leeo-readme:old -->
+
+</details>
+
+---
+
+<p align="center">만든 사람 <a href="https://github.com/M1zz">Leeo</a> · 다른 앱도 보러 오세요</p>
