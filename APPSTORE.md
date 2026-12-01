@@ -93,7 +93,7 @@ Only new paths fill the page
 
 ### 키워드
 
-footprints,wander,scratch map,territory,places visited,exploration,urban,visited,streets,stamps,city
+footprints,wander,scratch,territory,places visited,exploration,urban,visited,streets,stamps,city
 
 ### 프로모션 텍스트
 
@@ -714,7 +714,7 @@ Só o caminho novo conta
 
 ### 키워드
 
-caminhada,passeio,trilha,gps,rastreador,diário,viagem,passos,explorar,carimbos,bairro,cidade
+caminhada,passeio,trilha,gps,rastreador,diário,viagem,passos,explorar,carimbos,bairro,cidade,rota
 
 ### 프로모션 텍스트
 
@@ -783,7 +783,7 @@ Buktu Buktu: карта шагами
 
 ### 키워드
 
-прогулки,пешком,трекер,gps,маршрут,дневник,путешествия,шаги,штампы,район,город,поход,туризм
+прогулки,пешком,трекер,gps,маршрут,дневник,путешествия,шаги,штампы,район,город,поход,туризм,улицы
 
 ### 프로모션 텍스트
 
@@ -921,7 +921,7 @@ Buktu Buktu: Bản đồ đi bộ
 
 ### 키워드
 
-đi dạo,leo núi,gps,theo dõi,nhật ký,du lịch,bước chân,khám phá,con dấu,khu phố,thành phố,lộ trình
+dạo phố,leo núi,gps,theo dõi,nhật ký,du lịch,bước chân,khám phá,con dấu,khu phố,thành phố,lộ trình
 
 ### 프로모션 텍스트
 
@@ -1059,7 +1059,7 @@ Kun nye veje farves
 
 ### 키워드
 
-gåtur,vandring,gps,tracker,dagbog,rejse,skridt,udforsk,stempler,kvarter,by,rute,fodspor,motion
+gåtur,vandring,gps,tracker,dagbog,rejse,skridt,udforsk,stempler,kvarter,by,rute,fodspor,motion,tur
 
 ### 프로모션 텍스트
 
@@ -1128,7 +1128,7 @@ Buktu Buktu: Χάρτης με βήματα
 
 ### 키워드
 
-περπάτημα,βόλτα,πεζοπορία,gps,καταγραφή,ημερολόγιο,ταξίδια,διαδρομή,εξερεύνηση,γειτονιά,πόλη
+περπάτημα,βόλτα,πεζοπορία,gps,καταγραφή,ημερολόγιο,ταξίδια,διαδρομή,εξερεύνηση,γειτονιά,πόλη,εκδρομή
 
 ### 프로모션 텍스트
 
@@ -1266,7 +1266,7 @@ Hanya jalan baru yang diwarnai
 
 ### 키워드
 
-jalan kaki,jalan santai,hiking,gps,pelacak,jurnal,wisata,petualangan,eksplorasi,stempel,kota,rute
+kaki,santai,hiking,gps,pelacak,jurnal,wisata,petualangan,eksplorasi,stempel,kota,rute,trekking,jejak
 
 ### 프로모션 텍스트
 
@@ -1335,7 +1335,7 @@ Bare nye veier farges
 
 ### 키워드
 
-gåtur,tur,fottur,gps,sporing,dagbok,reise,skritt,utforske,stempler,nabolag,by,rute,trim
+gåtur,tur,fottur,gps,sporing,dagbok,reise,skritt,utforske,stempler,nabolag,by,rute,trim,vandring,sti
 
 ### 프로모션 텍스트
 
@@ -1542,7 +1542,7 @@ Bara nya vägar färgas
 
 ### 키워드
 
-promenad,vandring,gps,spårning,dagbok,resa,steg,utforska,stämplar,område,stad,rutt,motion
+promenad,vandring,gps,spårning,dagbok,resa,steg,utforska,stämplar,område,stad,rutt,motion,fotspår,gå
 
 ### 프로모션 텍스트
 
@@ -1611,7 +1611,7 @@ Yalnızca yeni yollar boyanır
 
 ### 키워드
 
-yürüyüş,gezi,doğa yürüyüşü,gps,takip,günlük,seyahat,adım,keşif,damga,mahalle,şehir,rota
+yürüyüş,gezi,doğa yürüyüşü,gps,takip,günlük,seyahat,adım,keşif,damga,mahalle,şehir,rota,sokak,patika
 
 ### 프로모션 텍스트
 
