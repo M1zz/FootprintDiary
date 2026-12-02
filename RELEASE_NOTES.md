@@ -3,6 +3,176 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.49.1
+
+### 앱스토어 (한국어, ko)
+
+지도를 열 때 멈칫하던 것이 사라졌어요
+겹치던 정보를 걷어내 화면이 더 깔끔해졌어요
+가장 큰 글자에서도 화면이 가려지지 않고 읽혀요
+의견을 남기는 창이 새로워졌어요
+
+### App Store (English, en)
+
+The map opens without a pause
+Cleaner screens with no repeated information
+Everything stays readable at the largest text size
+A fresh new window for sharing feedback
+
+### App Store (en-GB)
+
+The map opens without a pause
+Cleaner screens with no repeated information
+Everything stays readable at the largest text size
+A fresh new window for sharing feedback
+
+### App Store (Japanese, ja)
+
+地図を開くときの引っかかりがなくなりました
+重複していた情報を整理し画面がすっきりしました
+最大の文字サイズでも画面が読みやすくなりました
+ご意見を送る画面が新しくなりました
+
+### App Store (zh-Hans)
+
+打开地图时不再卡顿
+界面更简洁，不再重复显示信息
+最大字号下也能完整阅读
+全新的意见反馈窗口
+
+### App Store (zh-Hant)
+
+開啟地圖時不再卡頓
+畫面更簡潔，不再重複顯示資訊
+最大字級下也能完整閱讀
+全新的意見回饋視窗
+
+### App Store (Spanish, es)
+
+El mapa se abre sin pausas
+Pantallas más limpias, sin información repetida
+Todo se lee bien con el texto más grande
+Nueva ventana para enviar tus comentarios
+
+### App Store (German, de)
+
+Die Karte öffnet sich ohne Stocken
+Aufgeräumtere Ansichten ohne Doppeltes
+Auch bei größter Schrift gut lesbar
+Neues Fenster für dein Feedback
+
+### App Store (French, fr)
+
+La carte s'ouvre sans à-coup
+Des écrans plus clairs, sans doublons
+Tout reste lisible en très grande taille de texte
+Nouvelle fenêtre pour partager votre avis
+
+### App Store (Italian, it)
+
+La mappa si apre senza scatti
+Schermate più pulite, senza informazioni ripetute
+Tutto resta leggibile con il testo più grande
+Nuova finestra per inviare il tuo parere
+
+### App Store (pt-BR)
+
+O mapa abre sem travar
+Telas mais limpas, sem informações repetidas
+Tudo legível no maior tamanho de texto
+Nova janela para enviar sua opinião
+
+### App Store (Russian, ru)
+
+Карта открывается без задержки
+Экраны стали чище, без повторов
+Всё читается даже при самом крупном шрифте
+Новое окно для ваших отзывов
+
+### App Store (Thai, th)
+
+เปิดแผนที่ได้ลื่นไหล ไม่สะดุด
+หน้าจอสะอาดตาขึ้น ไม่มีข้อมูลซ้ำ
+อ่านได้ครบแม้ใช้ตัวอักษรใหญ่ที่สุด
+หน้าต่างส่งความคิดเห็นแบบใหม่
+
+### App Store (Vietnamese, vi)
+
+Bản đồ mở ra không còn khựng
+Màn hình gọn hơn, không còn thông tin lặp lại
+Vẫn dễ đọc ở cỡ chữ lớn nhất
+Cửa sổ gửi góp ý hoàn toàn mới
+
+### App Store (Czech, cs)
+
+Mapa se otevírá bez zaseknutí
+Přehlednější obrazovky bez opakování
+Vše čitelné i při největším písmu
+Nové okno pro zpětnou vazbu
+
+### App Store (Danish, da)
+
+Kortet åbner uden at hakke
+Mere overskuelige skærme uden gentagelser
+Alt kan læses ved største tekststørrelse
+Nyt vindue til din feedback
+
+### App Store (Greek, el)
+
+Ο χάρτης ανοίγει χωρίς καθυστέρηση
+Πιο καθαρές οθόνες χωρίς επαναλήψεις
+Όλα διαβάζονται και με το μεγαλύτερο κείμενο
+Νέο παράθυρο για τα σχόλιά σας
+
+### App Store (Finnish, fi)
+
+Kartta aukeaa ilman nykimistä
+Selkeämmät näkymät ilman toistoa
+Kaikki luettavissa suurimmallakin tekstikoolla
+Uusi ikkuna palautteen antamiseen
+
+### App Store (Indonesian, id)
+
+Peta terbuka tanpa tersendat
+Layar lebih rapi tanpa info berulang
+Tetap terbaca di ukuran teks terbesar
+Jendela baru untuk mengirim masukan
+
+### App Store (Norwegian, nb)
+
+Kartet åpnes uten å hakke
+Ryddigere skjermer uten gjentakelser
+Alt er lesbart med største tekststørrelse
+Nytt vindu for tilbakemeldinger
+
+### App Store (Dutch, nl)
+
+De kaart opent zonder haperen
+Overzichtelijkere schermen zonder herhaling
+Alles blijft leesbaar bij de grootste tekst
+Nieuw venster om je feedback te delen
+
+### App Store (Polish, pl)
+
+Mapa otwiera się bez zacięć
+Czytelniejsze ekrany bez powtórzeń
+Wszystko czytelne przy największym tekście
+Nowe okno do przesyłania opinii
+
+### App Store (Swedish, sv)
+
+Kartan öppnas utan att hacka
+Renare skärmar utan upprepningar
+Allt går att läsa med största textstorlek
+Nytt fönster för din feedback
+
+### App Store (Turkish, tr)
+
+Harita takılmadan açılıyor
+Tekrar eden bilgiler olmadan daha sade ekranlar
+En büyük yazı boyutunda da her şey okunuyor
+Görüş bildirmek için yeni pencere
+
 ## 1.0.12
 
 ### 앱스토어 (한국어, ko)
