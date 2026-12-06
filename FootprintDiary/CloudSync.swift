@@ -89,7 +89,10 @@ final class CloudSync: ObservableObject {
             return
         }
         do {
-            let status = try await CKContainer(identifier: Self.containerID).accountStatus()
+            // CKContainer(identifier:) 만들기는 메인에서 오래 걸릴 수 있다 — 켜자마자 메인에서
+            // 만들면 와치독에 죽는다. 그릇은 메인 밖에서 만들어 묻는다.
+            let id = Self.containerID
+            let status = try await Task.detached { try await CKContainer(identifier: id).accountStatus() }.value
             switch status {
             case .available: state = .on
             case .noAccount: state = .signedOut
