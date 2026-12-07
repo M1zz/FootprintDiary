@@ -37,6 +37,7 @@ struct FootprintDiaryApp: App {
         // 막고 있거나, 알 수 없는 까닭으로. 그때 앱이 아예 안 켜지면 기기 안에 멀쩡히 있는
         // 기록까지 못 보게 된다. 붙여 보고, 안 되면 같은 파일을 기기 안에서만 연다.
         // (저장 자리가 같으므로 되돌아와도 기록은 그대로다)
+        // 저장 자리는 앱 그룹이 아니라 앱 폴더다 (→ StoreLocation.swift).
         let container: ModelContainer
         let demoContainer = Self.demoContainer(schema: schema)
         let demo = demoContainer != nil
@@ -49,7 +50,7 @@ struct FootprintDiaryApp: App {
                 for: schema,
                 configurations: ModelConfiguration(
                     schema: schema,
-                    isStoredInMemoryOnly: false,
+                    url: StoreLocation.url,
                     cloudKitDatabase: .private(CloudSync.containerID)
                 )
             )
@@ -60,7 +61,7 @@ struct FootprintDiaryApp: App {
                     for: schema,
                     configurations: ModelConfiguration(
                         schema: schema,
-                        isStoredInMemoryOnly: false,
+                        url: StoreLocation.url,
                         cloudKitDatabase: .none
                     )
                 )
