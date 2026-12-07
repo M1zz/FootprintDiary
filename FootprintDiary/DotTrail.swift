@@ -10,7 +10,10 @@
 //  빛깔이 묻는 것이 '오늘인가'에서 '처음인가'로 바뀐다.
 //  - 초록: 오늘 처음 걸은 길 (WalkNovelty 가 "+252m" 를 셀 때와 같은 판정)
 //  - 파랑: 걸어 본 길, 그리고 도장
-//  - 회청: 석 달 넘게 다시 밟지 않은 길
+//  - 옅은 파랑: 석 달 넘게 다시 밟지 않은 길 (회색을 쓰지 않는다)
+//
+//  지도 위에는 지도, 점, 도장, 지금 선 자리, 오른쪽 위 메뉴만 둔다. 숫자를 앞세우거나
+//  무엇을 하라고 권하는 글 · 단추는 두지 않는다 (사용자 결정, 2026-12-07).
 //
 //  빛깔 값은 Assets.xcassets/DotTrail 의 colorset 에 있다 (밝게 · 어둡게 · 고대비 넷).
 //
@@ -25,11 +28,8 @@ enum DotTrail {
     static var isOn: Bool { LeeoPreview.isOn("design.new") }
 
     static let paper = UIColor(named: "DotPaper") ?? .systemBackground
-    static let ink = UIColor(named: "DotInk") ?? .label
-    static let sub = UIColor(named: "DotSub") ?? .secondaryLabel
-    /// 처음 걸은 길의 점. 글자로 쓸 때는 `newText`.
+    /// 처음 걸은 길의 점
     static let new = UIColor(named: "DotNew") ?? .systemGreen
-    static let newText = UIColor(named: "DotNewText") ?? .systemGreen
     static let again = UIColor(named: "DotAgain") ?? .systemBlue
     static let faded = UIColor(named: "DotFaded") ?? .systemGray3
 
@@ -76,94 +76,5 @@ final class DotTrailUserLocationView: MKAnnotationView {
     @available(*, unavailable)
     required init?(coder: NSCoder) {
         fatalError("init(coder:)는 쓰지 않는다")
-    }
-}
-
-// MARK: - 아래 판
-
-/// 지도 아래 판 — 이 앱의 답 하나("오늘 처음 걸은 길")를 크게, 그리고 손으로 하는 일 하나(도장).
-struct DotTrailPanel: View {
-    let todayMeters: CLLocationDistance
-    let atlasMeters: CLLocationDistance
-    let onStamp: () -> Void
-
-    var body: some View {
-        VStack(alignment: .leading, spacing: 0) {
-            VStack(alignment: .leading, spacing: 0) {
-                Text("오늘 처음 걸은 길")
-                    .font(.footnote)
-                    .foregroundStyle(Color(DotTrail.sub))
-                Text(DayTimeline.distanceText(todayMeters))
-                    .font(.system(.largeTitle, weight: .bold))
-                    .monospacedDigit()
-                    .foregroundStyle(Color(DotTrail.newText))
-                    .lineLimit(1)
-                    .minimumScaleFactor(0.6)
-                Text("지금까지 그린 길 \(Text(DayTimeline.distanceText(atlasMeters)).fontWeight(.semibold).foregroundColor(Color(DotTrail.again)))")
-                    .font(.subheadline)
-                    .foregroundStyle(Color(DotTrail.sub))
-            }
-            .accessibilityElement(children: .combine)
-
-            Button(action: onStamp) {
-                Text("여기에 도장 찍기")
-                    .font(.body.weight(.semibold))
-                    .foregroundStyle(Color(DotTrail.paper))
-                    .frame(maxWidth: .infinity, minHeight: 50)
-                    .background(Color(DotTrail.ink), in: Capsule())
-            }
-            .buttonStyle(.plain)
-            .padding(.top, 14)
-        }
-        .padding(.horizontal, 20)
-        .padding(.top, 14)
-        .padding(.bottom, 8)
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .background(Color(DotTrail.paper).ignoresSafeArea(edges: .bottom))
-        .overlay(alignment: .top) {
-            Rectangle()
-                .fill(Color(DotTrail.faded))
-                .frame(height: 1)
-        }
-    }
-}
-
-// MARK: - 나침반 답 한 줄
-
-/// "↑ 북쪽이 비었어요" — 개척 나침반이 가리키는 방위를 지도 위에 한 줄로. 누르면 나침반이 열린다.
-struct DotTrailCompassChip: View {
-    /// 가장 덜 뻗은 방위. nil 이면 답 없이 나침반으로 가는 길만 둔다 (Pro 가 아닐 때).
-    let sector: CompassSector?
-    let action: () -> Void
-
-    /// 북부터 시계 방향으로 여덟 방위의 화살표
-    private static let arrows = [
-        "arrow.up", "arrow.up.right", "arrow.right", "arrow.down.right",
-        "arrow.down", "arrow.down.left", "arrow.left", "arrow.up.left",
-    ]
-
-    var body: some View {
-        Button(action: action) {
-            HStack(spacing: 5) {
-                if let sector {
-                    Image(systemName: Self.arrows[sector.index % Self.arrows.count])
-                    Text("\(sector.name)쪽이 비었어요")
-                } else {
-                    Image(systemName: AtlasDestination.compass.symbol)
-                    Text(AtlasDestination.compass.title)
-                }
-            }
-            .font(.footnote.weight(.bold))
-            .foregroundStyle(Color(DotTrail.ink))
-            .padding(.horizontal, 12)
-            .padding(.vertical, 7)
-            .background(Color(DotTrail.paper), in: Capsule())
-            .overlay(Capsule().strokeBorder(Color(DotTrail.ink), lineWidth: 1.5))
-            // 보이는 알약은 작아도 누르는 자리는 넉넉하게
-            .frame(minHeight: 44)
-            .contentShape(Rectangle())
-        }
-        .buttonStyle(.plain)
-        .accessibilityHint(AtlasDestination.compass.title)
     }
 }

@@ -154,7 +154,7 @@ enum DemoSeed {
         }
         // 오늘: 동쪽 끝으로 처음 가 보는 길
         walk(dayOffset: 0, hour: 8, minute: 0, segments: 24, bias: (1, 0))
-        // 새 디자인을 볼 때만: 넉 달 전에 북쪽으로 걷고 다시 가지 않은 길 (회청으로 바랜 점을 보려고).
+        // 새 디자인을 볼 때만: 넉 달 전에 북쪽으로 걷고 다시 가지 않은 길 (옅은 파랑으로 바랜 점을 보려고).
         // 맨 끝에 두어 앞의 난수 차례를 건드리지 않는다 — 스위치를 끈 그림은 그대로다.
         if DotTrail.isOn {
             walk(dayOffset: 120, hour: 18, minute: 0, segments: 30, bias: (0, 1))

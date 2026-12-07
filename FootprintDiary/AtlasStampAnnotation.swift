@@ -193,7 +193,7 @@ enum StampSeal {
     /// '덜 중요한 곳'으로 읽혀 정작 가려던 곳이 눈에서 밀려난다.
     ///
     /// - Parameter dotTrail: 새 디자인으로 찍을 때 넘기는 화면 설정. 붉은 둥근 네모 대신
-    ///   파란 동그라미에 종이빛 그림, 가볼 곳은 파란 점선 동그라미가 된다. (DotTrail.swift)
+    ///   파란 동그라미에 흰 그림, 가볼 곳은 파란 점선 동그라미가 된다. (DotTrail.swift)
     static func image(for kind: StampKind, unvisited: Bool = false, dotTrail: UITraitCollection? = nil) -> UIImage {
         if let dotTrail { return dotTrailImage(for: kind, unvisited: unvisited, traits: dotTrail) }
         let key = unvisited ? "\(kind.id)|plan" : kind.id
@@ -268,7 +268,7 @@ enum StampSeal {
 
             let configuration = UIImage.SymbolConfiguration(pointSize: 13, weight: .semibold)
             if let glyph = UIImage(systemName: kind.symbolName, withConfiguration: configuration)?
-                .withTintColor(unvisited ? blue : paper, renderingMode: .alwaysOriginal) {
+                .withTintColor(unvisited ? blue : .white, renderingMode: .alwaysOriginal) {
                 glyph.draw(in: CGRect(
                     x: (size.width - glyph.size.width) / 2,
                     y: (size.height - glyph.size.height) / 2,

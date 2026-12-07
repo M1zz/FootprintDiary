@@ -607,7 +607,8 @@ struct AtlasMapView: UIViewRepresentable {
                 renderer.alpha = coverAlpha
                 return renderer
             }
-            if let paper = overlay as? MKPolygon, terrainSkin == .picture {
+            // 새 디자인에서는 그림지도도 누런 종이 대신 흰 종이를 깐다 (아래의 민종이)
+            if let paper = overlay as? MKPolygon, terrainSkin == .picture, !newDesign {
                 let renderer = PicturePaperRenderer(overlay: paper, traits: mapView.traitCollection)
                 renderer.walked.current = walkedGround
                 renderer.alpha = coverAlpha

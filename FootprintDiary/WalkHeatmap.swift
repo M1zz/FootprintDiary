@@ -364,7 +364,7 @@ final class DotGridRenderer: MKOverlayRenderer {
     }
 
     /// 새 디자인의 점. 빛깔은 셋뿐이고 비치지 않는다 — 초록은 오늘 처음 걸은 길,
-    /// 파랑은 걸어 본 길, 회청은 석 달 넘게 안 밟은 길. 이웃 점과 닿지 않게 칸보다 작게 찍는다.
+    /// 파랑은 걸어 본 길, 옅은 파랑은 석 달 넘게 안 밟은 길. 자주 지난 길은 색이 아니라 크기로만 말한다. 이웃 점과 닿지 않게 칸보다 작게 찍는다.
     private func drawTrail(_ mapRect: MKMapRect, zoomScale: MKZoomScale, in context: CGContext, colors: DotTrail.DotColors) {
         guard let overlay = overlay as? DotGridOverlay else { return }
         let scale = Double(zoomScale)

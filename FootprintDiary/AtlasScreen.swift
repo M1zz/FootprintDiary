@@ -44,8 +44,6 @@ final class AtlasState: ObservableObject {
     @Published private(set) var isReady = false
     /// 고른 기간에 처음 그은 길이(m). 기간을 고르지 않았으면 atlasLength와 같다.
     @Published private(set) var periodLength: CLLocationDistance = 0
-    /// 개척 나침반이 세는 밟은 칸. 새 디자인의 지도 위 한 줄("북쪽이 비었어요")이 쓴다.
-    @Published private(set) var compassCells: Set<GridCell> = []
 
     /// 마지막으로 셈한 하루치 걸음들. 기간을 바꿀 때 다듬기부터 다시 하지 않으려고 들고 있다.
     private var walks: [DayWalk] = []
@@ -126,8 +124,6 @@ final class AtlasState: ObservableObject {
             let drawing = Self.drawing(
                 walks: walks, novelty: novelty, newPoints: newPoints, in: period, calendar: calendar
             )
-            // 나침반 화면(ExplorerCompassScreen)과 같은 재료로 센다 — 걸음 점 전부와 머문 자리
-            let compassCells = ExplorerCompass.walkedCells(track.map(\.coordinate) + stays)
             // 다듬은 뒤의 점으로 담는다. 크게 밀린 점까지 '가 본 자리'로 세면
             // 건물 저편 골목이 걸어 본 곳이 되어, 거기 찍는 자리가 잘못 굳는다.
             let ground = VisitedGround(walked: points.map(\.coordinate), stayed: stays)
@@ -154,7 +150,6 @@ final class AtlasState: ObservableObject {
                 self.walks = walks
                 self.novelty = novelty
                 self.newPoints = newPoints
-                self.compassCells = compassCells
                 if generation == self.drawGeneration { self.apply(drawing) }
                 self.atlasLength = total
                 self.todayLength = todayNew
@@ -286,8 +281,6 @@ struct AtlasScreen: View {
 
     /// 새 디자인(초록은 처음, 파랑은 다시). 설정 ▸ 앞으로 만들 기능의 스위치로 켠다. 기본은 꺼짐. (DotTrail.swift)
     @AppStorage(LeeoPreview.key("design.new")) private var newDesign = false
-    /// 지도 위 한 줄이 가리킬 방위 — 개척 나침반의 '가장 덜 뻗은 쪽'
-    @State private var thinnest: CompassSector?
 
     private var calendar: Calendar { .current }
 
@@ -356,21 +349,7 @@ struct AtlasScreen: View {
 
     var body: some View {
         NavigationStack {
-            Group {
-                if newDesign {
-                    // 새 디자인: 지도 아래에 판을 따로 둔다. 지도를 판 밑으로 깔면 애플 지도 표기가 가린다.
-                    VStack(spacing: 0) {
-                        mapLayer
-                        DotTrailPanel(
-                            todayMeters: state.todayLength,
-                            atlasMeters: state.atlasLength,
-                            onStamp: stampHere
-                        )
-                    }
-                } else {
-                    mapLayer
-                }
-            }
+            mapLayer
             .navigationTitle("내 지도")
             .navigationBarTitleDisplayMode(.inline)
             // 막대는 바탕 없이 단추만 지도 위에 띄운다. 단추는 저마다 유리 바탕을 이미 갖고 있다.
@@ -520,8 +499,6 @@ struct AtlasScreen: View {
                 #endif
             }
             .onChange(of: isMapIdle) { AtlasTips.isMapIdle = isMapIdle }
-            // 새 디자인의 나침반 한 줄. 선 칸이 바뀌거나 걸음이 늘 때만 다시 읽는다.
-            .task(id: compassKey) { readCompass() }
             // Siri · Spotlight 에서 고른 일기 → 일지를 연다. 그날로 넘기는 것은 DiaryScreen 몫이다.
             .onChange(of: FootprintRouter.shared.diaryDay, initial: true) { _, day in
                 if day != nil { showDiary = true }
@@ -587,17 +564,9 @@ struct AtlasScreen: View {
                 }
             )
             // 위로도 끝까지 깐다. 막대 아래에서 지도가 잘리면 종이 위에 까만 띠가 하나 얹힌 꼴이 된다.
-            // (새 디자인에서는 아래에 판이 서므로 아래로는 넘기지 않는다)
-            .ignoresSafeArea(edges: newDesign ? [.top, .horizontal] : .all)
+            .ignoresSafeArea()
 
             VStack(spacing: 8) {
-                // 새 디자인: 나침반의 답 한 줄을 지도 위 오른쪽에 띄워 둔다
-                if newDesign, showsCompassChip {
-                    DotTrailCompassChip(sector: purchases.allows(.compass) ? thinnest : nil) {
-                        showCompass = true
-                    }
-                    .frame(maxWidth: .infinity, alignment: .trailing)
-                }
                 if showsSeventhDay {
                     SeventhDayNudge(atlasMeters: state.atlasLength) {
                         seventhDaySeen = true
@@ -626,7 +595,8 @@ struct AtlasScreen: View {
             // 안내와 단추를 한 줄기에 세운다. 안내는 단추 위 남은 자리에서만 서므로
             // 글자가 아무리 커져도 도장 단추와 꼬리표를 덮지 않는다.
             VStack(spacing: 12) {
-                if isEmptyMap && showsEmptyHint {
+                // 새 디자인의 지도에는 무엇을 하라고 권하는 글을 두지 않는다
+                if isEmptyMap && showsEmptyHint && !newDesign {
                     emptyHint
                         .transition(.opacity)
                 } else {
@@ -751,7 +721,7 @@ struct AtlasScreen: View {
             // 가운데 안내는 내 위치 점을 덮으므로 스스로 비켜난다. 그러고 나면
             // 다시 '무엇을 하지'가 되므로, 할 일 하나를 그 일을 하는 단추 옆에
             // 붙여 둔다 — 여기는 아무것도 가리지 않는 자리다.
-            // 새 디자인에서는 도장 단추가 아래 판의 주 단추다
+            // 새 디자인의 지도에는 도장 단추를 두지 않는다. 도장은 지도를 길게 눌러 찍는다.
             if !newDesign {
             HStack(spacing: 8) {
                 stampButton
@@ -772,12 +742,12 @@ struct AtlasScreen: View {
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(.leading, 16)
         // 애플 지도 저작권 표기를 가리지 않도록 띄운다 (가리면 심사에서 걸린다)
-        .padding(.bottom, newDesign ? 36 : 52)
+        .padding(.bottom, 52)
     }
 
     // MARK: - 새 디자인 (DotTrail.swift)
 
-    /// 위쪽 단추 하나에 접어 둔 길들 — 내가 찍은 곳 · 일지 · 그려지는 것 보기 · 설정
+    /// 위쪽 단추 하나에 접어 둔 길들 — 내가 찍은 곳 · 일지 · 그려지는 것 보기 · 개척 나침반 · 설정
     private var moreMenu: some View {
         Menu {
             Button { showStampList = true } label: {
@@ -788,6 +758,9 @@ struct AtlasScreen: View {
             }
             Button { showFilm = true } label: {
                 Label(AtlasDestination.film.title, systemImage: AtlasDestination.film.symbol)
+            }
+            Button { showCompass = true } label: {
+                Label(AtlasDestination.compass.title, systemImage: AtlasDestination.compass.symbol)
             }
             Button { showSupport = true } label: {
                 Label("설정", systemImage: "gearshape")
@@ -805,43 +778,6 @@ struct AtlasScreen: View {
                 }
         }
         .accessibilityLabel(asking.isEmpty ? "더 보기" : "더 보기, 물어볼 것 있음")
-    }
-
-    /// 나침반 한 줄을 띄울지. Pro 면 읽어 낸 답이 있을 때만, 아니면 나침반으로 가는 길로 늘 둔다.
-    private var showsCompassChip: Bool {
-        purchases.allows(.compass) ? thinnest != nil : state.isReady
-    }
-
-    /// 나침반을 다시 읽어야 하는 때를 가리는 표 — 켜짐, 밟은 칸 수, 지금 선 칸
-    private struct CompassKey: Hashable {
-        let isOn: Bool
-        let walked: Int
-        let cell: GridCell?
-    }
-
-    private var compassKey: CompassKey {
-        guard newDesign, let here = locationManager.currentLocation?.coordinate else {
-            return CompassKey(isOn: false, walked: 0, cell: nil)
-        }
-        return CompassKey(
-            isOn: true,
-            walked: state.compassCells.count,
-            cell: SpatialGrid.cell(
-                latitude: here.latitude,
-                longitude: here.longitude,
-                step: SpatialGrid.step(meters: ExplorerCompass.cellMeters)
-            )
-        )
-    }
-
-    /// 지금 선 자리에서 가장 덜 뻗은 방위. 나침반 화면과 같은 셈(ExplorerCompass.read)이다.
-    private func readCompass() {
-        guard newDesign, let here = locationManager.currentLocation?.coordinate else {
-            thinnest = nil
-            return
-        }
-        let reading = ExplorerCompass.read(at: here, walked: state.compassCells)
-        thinnest = reading.isEmpty ? nil : reading.thinnest
     }
 
     /// 지금 선 자리에 찍는다. 걷는 중에는 지도를 정확히 짚기 어려우므로 이쪽이 빠르다.
