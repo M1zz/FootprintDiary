@@ -16,7 +16,7 @@ https://m1zz.github.io/FootprintDiary/
 
 ### 이름
 
-벅뚜벅뚜: 걸어서 그리는 지도
+벅뚜벅뚜: 걸어서 그리는 지도 · 산책 기록
 
 ### 부제
 
