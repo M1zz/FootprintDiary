@@ -191,7 +191,11 @@ enum StampSeal {
     ///
     /// 크기는 건드리지 않는다. 이 지도에서 자리의 무게는 다 같고, 작게 그리면
     /// '덜 중요한 곳'으로 읽혀 정작 가려던 곳이 눈에서 밀려난다.
-    static func image(for kind: StampKind, unvisited: Bool = false) -> UIImage {
+    ///
+    /// - Parameter dotTrail: 새 디자인으로 찍을 때 넘기는 화면 설정. 붉은 둥근 네모 대신
+    ///   파란 동그라미에 종이빛 그림, 가볼 곳은 파란 점선 동그라미가 된다. (DotTrail.swift)
+    static func image(for kind: StampKind, unvisited: Bool = false, dotTrail: UITraitCollection? = nil) -> UIImage {
+        if let dotTrail { return dotTrailImage(for: kind, unvisited: unvisited, traits: dotTrail) }
         let key = unvisited ? "\(kind.id)|plan" : kind.id
         if let cached = cache[key] { return cached }
 
@@ -222,6 +226,49 @@ enum StampSeal {
             let tint = unvisited ? InkStyle.sealRed.withAlphaComponent(0.85) : .white
             if let glyph = UIImage(systemName: kind.symbolName, withConfiguration: configuration)?
                 .withTintColor(tint, renderingMode: .alwaysOriginal) {
+                glyph.draw(in: CGRect(
+                    x: (size.width - glyph.size.width) / 2,
+                    y: (size.height - glyph.size.height) / 2,
+                    width: glyph.size.width,
+                    height: glyph.size.height
+                ))
+            }
+        }
+        cache[key] = image
+        return image
+    }
+
+    /// 새 디자인의 도장. 크기는 지금 도장과 같다 — 자리의 무게는 바뀌지 않는다.
+    private static func dotTrailImage(for kind: StampKind, unvisited: Bool, traits: UITraitCollection) -> UIImage {
+        let dark = traits.userInterfaceStyle == .dark
+        let high = traits.accessibilityContrast == .high
+        let key = "\(kind.id)|dot|\(dark ? "d" : "l")\(high ? "h" : "")\(unvisited ? "|plan" : "")"
+        if let cached = cache[key] { return cached }
+
+        let blue = DotTrail.again.resolvedColor(with: traits)
+        let paper = DotTrail.paper.resolvedColor(with: traits)
+
+        let image = UIGraphicsImageRenderer(size: size).image { _ in
+            let circle = UIBezierPath(ovalIn: CGRect(origin: .zero, size: size).insetBy(dx: 1.5, dy: 1.5))
+            circle.lineWidth = 1.5
+            if unvisited {
+                // 아직 안 찍힌 칸 — 속은 종이, 테두리는 점선
+                paper.setFill()
+                circle.fill()
+                blue.setStroke()
+                circle.setLineDash([3, 2.5], count: 2, phase: 0)
+                circle.stroke()
+            } else {
+                blue.setFill()
+                circle.fill()
+                // 파란 걸음 점 위에 겹쳐도 도장의 가장자리가 읽히게 종이빛 테를 두른다
+                paper.setStroke()
+                circle.stroke()
+            }
+
+            let configuration = UIImage.SymbolConfiguration(pointSize: 13, weight: .semibold)
+            if let glyph = UIImage(systemName: kind.symbolName, withConfiguration: configuration)?
+                .withTintColor(unvisited ? blue : paper, renderingMode: .alwaysOriginal) {
                 glyph.draw(in: CGRect(
                     x: (size.width - glyph.size.width) / 2,
                     y: (size.height - glyph.size.height) / 2,
@@ -290,7 +337,11 @@ final class StampAnnotationView: MKAnnotationView {
                 stickerView.image = nil
                 stickerView.isHidden = true
                 stickerBaseSize = .zero
-                image = StampSeal.image(for: stamp.kind, unvisited: stamp.isUnvisited)
+                image = StampSeal.image(
+                    for: stamp.kind,
+                    unvisited: stamp.isUnvisited,
+                    dotTrail: DotTrail.isOn ? traitCollection : nil
+                )
             }
             centerOffset = .zero
             canShowCallout = false

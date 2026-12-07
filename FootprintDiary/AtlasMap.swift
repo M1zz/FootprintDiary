@@ -39,6 +39,8 @@ struct AtlasMapView: UIViewRepresentable {
     var showsNeighborhood = true
     /// 스티커를 얼마나 크게 세울지
     var stickerSize: StickerSize = .standard
+    /// 새 디자인(초록은 처음, 파랑은 다시)으로 그릴지. 꺼 두면 지금 그대로다. (DotTrail.swift)
+    var newDesign = false
 
     /// 열자마자 여기를 한가운데 놓는다.
     ///
@@ -84,6 +86,10 @@ struct AtlasMapView: UIViewRepresentable {
             WalkSpotView.self,
             forAnnotationViewWithReuseIdentifier: WalkSpotView.reuseIdentifier
         )
+        mapView.register(
+            DotTrailUserLocationView.self,
+            forAnnotationViewWithReuseIdentifier: DotTrailUserLocationView.reuseIdentifier
+        )
 
         if showsTrackingButton { addTrackingButton(to: mapView) }
         proxy.mapView = mapView
@@ -115,6 +121,7 @@ struct AtlasMapView: UIViewRepresentable {
         }
         coordinator.focus(focus, on: mapView)
         coordinator.syncTheme(on: mapView, scheme: colorScheme)
+        coordinator.syncDesign(on: mapView, newDesign: newDesign)
         coordinator.syncSkin(on: mapView, skin: terrainSkin)
         coordinator.syncPaper(on: mapView, showsBasemap: showsBasemap)
         coordinator.syncNeighborhood(on: mapView, shows: showsNeighborhood)
@@ -252,6 +259,39 @@ struct AtlasMapView: UIViewRepresentable {
             // 테두리는 다 뜬 고리를 그대로 들고 있다가, 점이 다시 올라가면 새 빛깔로 다시 얹는다
             if let neighborhoodOverlay { mapView.removeOverlay(neighborhoodOverlay) }
             neighborhoodOverlay = nil
+
+            // 새 디자인의 도장은 화면 밝기에 맞춰 구운 그림이라 다시 찍는다 (바로 뒤의 syncStamps 가 얹는다)
+            if newDesign { removeStamps(from: mapView) }
+        }
+
+        /// 새 디자인으로 그리고 있는지
+        private var newDesign = false
+
+        /// 새 디자인을 켜고 끌 때 종이 · 점 · 도장 · 내 위치 점을 걷어 낸다.
+        /// 바로 뒤의 sync 들이 새 모양으로 다시 얹는다 (화면 밝기가 바뀔 때와 같은 길).
+        func syncDesign(on mapView: MKMapView, newDesign: Bool) {
+            guard newDesign != self.newDesign else { return }
+            self.newDesign = newDesign
+
+            if let paperOverlay { mapView.removeOverlay(paperOverlay) }
+            paperOverlay = nil
+            paperRect = nil
+
+            if let dotOverlay { mapView.removeOverlay(dotOverlay) }
+            dotOverlay = nil
+            dotSignature = nil
+
+            removeStamps(from: mapView)
+
+            // 내 위치 점은 지도가 한 번 만들면 다시 묻지 않는다. 껐다 켜야 새 모양으로 선다.
+            if mapView.showsUserLocation {
+                mapView.showsUserLocation = false
+                mapView.showsUserLocation = true
+            }
+        }
+
+        private func removeStamps(from mapView: MKMapView) {
+            mapView.removeAnnotations(mapView.annotations.filter { $0 is StampAnnotation })
         }
         var trails: [[CLLocationCoordinate2D]] = []
         var onSelectStamp: (MapStamp) -> Void = { _ in }
@@ -556,7 +596,7 @@ struct AtlasMapView: UIViewRepresentable {
 
         func mapView(_ mapView: MKMapView, rendererFor overlay: MKOverlay) -> MKOverlayRenderer {
             if let dots = overlay as? DotGridOverlay {
-                return DotGridRenderer(overlay: dots, traits: mapView.traitCollection)
+                return DotGridRenderer(overlay: dots, traits: mapView.traitCollection, newDesign: newDesign)
             }
             if let neighborhood = overlay as? NeighborhoodOverlay {
                 return NeighborhoodRenderer(overlay: neighborhood, traits: mapView.traitCollection)
@@ -575,7 +615,8 @@ struct AtlasMapView: UIViewRepresentable {
             }
             if let paper = overlay as? MKPolygon {
                 let renderer = MKPolygonRenderer(polygon: paper)
-                renderer.fillColor = InkStyle.paper.resolvedColor(with: mapView.traitCollection)
+                renderer.fillColor = (newDesign ? DotTrail.paper : InkStyle.paper)
+                    .resolvedColor(with: mapView.traitCollection)
                 renderer.strokeColor = .clear
                 renderer.lineWidth = 0
                 renderer.alpha = coverAlpha
@@ -641,6 +682,14 @@ struct AtlasMapView: UIViewRepresentable {
                 || (annotation as? MKClusterAnnotation)?.memberAnnotations.first is WalkSpotAnnotation {
                 return mapView.dequeueReusableAnnotationView(
                     withIdentifier: WalkSpotView.reuseIdentifier,
+                    for: annotation
+                )
+            }
+            // 새 디자인: 지금 선 자리는 파란 고리 안 초록 점
+            if annotation is MKUserLocation {
+                guard newDesign else { return nil }
+                return mapView.dequeueReusableAnnotationView(
+                    withIdentifier: DotTrailUserLocationView.reuseIdentifier,
                     for: annotation
                 )
             }

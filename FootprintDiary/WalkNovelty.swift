@@ -27,7 +27,19 @@ enum WalkNovelty {
     /// 날짜별 '처음 걷는 거리(m)'.
     /// 오래된 날부터 훑으면서 그때까지 밟은 자리를 쌓아 가므로, 어제 간 길은 오늘 새롭지 않다.
     static func newDistances(for walks: [DayWalk]) -> [Date: CLLocationDistance] {
+        survey(walks).distances
+    }
+
+    /// 날짜별 '처음 걷는 거리'와 함께, `day` 에 처음 걸은 걸음이 닿은 자리들을 돌려준다.
+    ///
+    /// 지도가 '오늘 처음 걸은 길'을 다른 빛깔 점으로 찍을 때 쓴다(새 디자인).
+    /// 거리를 세는 바로 그 판정으로 고른 자리라, 지도의 초록 점과 아래 숫자가 어긋나지 않는다.
+    static func survey(
+        _ walks: [DayWalk],
+        marking day: Date? = nil
+    ) -> (distances: [Date: CLLocationDistance], newPoints: [CLLocationCoordinate2D]) {
         let step = SpatialGrid.step(meters: sameRoadCell)
+        var newPoints: [CLLocationCoordinate2D] = []
         /// 칸마다 마지막으로 밟은 시각
         var lastWalked: [GridCell: Date] = [:]
         var result: [Date: CLLocationDistance] = [:]
@@ -55,13 +67,14 @@ enum WalkNovelty {
                             latitude: point.coordinate.latitude,
                             longitude: point.coordinate.longitude
                         ))
+                        if walk.day == day { newPoints.append(point.coordinate) }
                     }
                     lastWalked[target] = point.timestamp
                 }
             }
             result[walk.day] = newMeters
         }
-        return result
+        return (result, newPoints)
     }
 
     private static func cell(of coordinate: CLLocationCoordinate2D, step: Double) -> GridCell {

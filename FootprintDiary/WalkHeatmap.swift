@@ -35,6 +35,8 @@ struct HeatCell {
     let lastVisit: Date
     /// 그날의 첫 시각(자정). 이것이 오늘의 첫 시각과 같은지로 주묵과 남빛이 갈린다.
     let lastVisitDay: Date
+    /// 오늘 처음 걸은 길 위의 칸인지 (새 디자인의 초록 점). WalkNovelty 가 고른 자리다.
+    var isNew = false
 }
 
 enum WalkHeatmap {
@@ -97,8 +99,15 @@ enum WalkHeatmap {
 
     /// 통과 묶음들을 칸으로 센다.
     /// 한 통과가 같은 칸을 여러 번 밟아도 1로 세야 '몇 번 다닌 길'이 된다.
-    static func cells(passes: [[WalkTrail.Point]], calendar: Calendar = .current) -> [HeatCell] {
+    ///
+    /// - Parameter newPoints: 오늘 처음 걸은 걸음이 닿은 자리들 (`WalkNovelty.survey`). 그 칸에 표시를 남긴다.
+    static func cells(
+        passes: [[WalkTrail.Point]],
+        newPoints: [CLLocationCoordinate2D] = [],
+        calendar: Calendar = .current
+    ) -> [HeatCell] {
         let step = cellMapSize
+        let newCells = Set(newPoints.map { gridCell(at: MKMapPoint($0), step: step) })
         var counts: [GridCell: Int] = [:]
         /// 칸마다 마지막으로 밟은 때. 나중 것이 앞선 것을 덮는다.
         var latest: [GridCell: Date] = [:]
@@ -136,7 +145,8 @@ enum WalkHeatmap {
                 center: center(of: cell, step: step),
                 passes: passes,
                 lastVisit: visit,
-                lastVisitDay: day
+                lastVisitDay: day,
+                isNew: newCells.contains(cell)
             )
         }
     }
@@ -211,8 +221,10 @@ struct DotSheet {
             // 오늘을 따로 앞세우는 까닭: 어젯밤 늦게 걸은 점과 오늘 새벽에 걸은 점은
             // 싱싱함이 소수점 넷째 자리에서야 갈린다. 그 실낱같은 차이에 오늘의 자리를
             // 맡길 수는 없다.
+            // 처음 걸은 길(새 디자인의 초록)은 그 위에 한 번 더 선다.
             flat.append(contentsOf: group.sorted {
-                $0.isToday == $1.isToday ? $0.freshness < $1.freshness : !$0.isToday
+                if $0.isNew != $1.isNew { return !$0.isNew }
+                return $0.isToday == $1.isToday ? $0.freshness < $1.freshness : !$0.isToday
             })
             ranges[key] = start..<flat.count
         }
@@ -241,7 +253,9 @@ struct DotSheet {
                 point: winner.point,
                 heat: max(dot.heat, old.heat),
                 freshness: winner.freshness,
-                isToday: winner.isToday
+                isToday: winner.isToday,
+                // 물러나서 봐도 오늘 처음 걸은 길은 남는다
+                isNew: dot.isNew || old.isNew
             )
         }
         return Array(best.values)
@@ -261,6 +275,8 @@ final class DotGridOverlay: NSObject, MKOverlay {
         /// 눈금이라 오늘과 어제가 거의 붙어 있다. 이 앱에서 가장 자주 묻는 물음이
         /// '오늘 어디를 걸었나'인데, 눈금 하나로는 그 답을 그려 낼 수 없다.
         let isToday: Bool
+        /// 오늘 처음 걸은 길인지 (새 디자인의 초록 점)
+        var isNew = false
     }
 
     /// 촘촘한 판부터 성긴 판까지. 배율에 맞는 것을 골라 쓴다.
@@ -290,7 +306,8 @@ final class DotGridOverlay: NSObject, MKOverlay {
                 point: MKMapPoint(cell.center),
                 heat: min(Double(cell.passes - 1) / Double(WalkHeatmap.hottest - 1), 1),
                 freshness: WalkHeatmap.freshness(lastVisit: cell.lastVisit, now: now),
-                isToday: WalkHeatmap.isToday(lastVisitDay: cell.lastVisitDay, today: today)
+                isToday: WalkHeatmap.isToday(lastVisitDay: cell.lastVisitDay, today: today),
+                isNew: cell.isNew
             )
         }
 
@@ -336,14 +353,42 @@ final class DotGridOverlay: NSObject, MKOverlay {
 
 final class DotGridRenderer: MKOverlayRenderer {
     private let isDark: Bool
+    /// 새 디자인(초록은 처음, 파랑은 다시)의 세 빛깔. nil 이면 지금 빛깔(주묵 · 남빛)로 그린다.
+    private let trail: DotTrail.DotColors?
 
     // 그리는 중에는 화면 설정을 물어볼 수 없으므로 만들 때 미리 갈라 둔다.
-    init(overlay: DotGridOverlay, traits: UITraitCollection) {
+    init(overlay: DotGridOverlay, traits: UITraitCollection, newDesign: Bool = false) {
         isDark = traits.userInterfaceStyle == .dark
+        trail = newDesign ? DotTrail.DotColors(traits: traits) : nil
         super.init(overlay: overlay)
     }
 
+    /// 새 디자인의 점. 빛깔은 셋뿐이고 비치지 않는다 — 초록은 오늘 처음 걸은 길,
+    /// 파랑은 걸어 본 길, 회청은 석 달 넘게 안 밟은 길. 이웃 점과 닿지 않게 칸보다 작게 찍는다.
+    private func drawTrail(_ mapRect: MKMapRect, zoomScale: MKZoomScale, in context: CGContext, colors: DotTrail.DotColors) {
+        guard let overlay = overlay as? DotGridOverlay else { return }
+        let scale = Double(zoomScale)
+        guard scale > 0, scale.isFinite else { return }
+        let sheet = overlay.sheet(for: zoomScale)
+        let cellOnScreen = sheet.cellSize * scale
+        let radius = min(max(cellOnScreen * 0.34, 1.4), 7) / scale
+        let visible = mapRect.insetBy(dx: -sheet.cellSize * 4, dy: -sheet.cellSize * 4)
+        guard visible.size.width.isFinite, visible.size.height.isFinite else { return }
+
+        for index in indices(of: visible, in: sheet) {
+            let dot = sheet.dots[index]
+            guard visible.contains(dot.point) else { continue }
+            let center = point(for: dot.point)
+            let color = dot.isNew ? colors.new : (dot.freshness > 0 ? colors.again : colors.faded)
+            // 처음 걸은 길은 한 치 굵게, 자주 지난 길은 조금 굵게 (닿지는 않게)
+            let size = radius * (dot.isNew ? 1.25 : 1 + 0.2 * dot.heat)
+            context.setFillColor(color)
+            context.fillEllipse(in: CGRect(x: center.x - size, y: center.y - size, width: size * 2, height: size * 2))
+        }
+    }
+
     override func draw(_ mapRect: MKMapRect, zoomScale: MKZoomScale, in context: CGContext) {
+        if let trail { return drawTrail(mapRect, zoomScale: zoomScale, in: context, colors: trail) }
         guard let overlay = overlay as? DotGridOverlay else { return }
         let scale = Double(zoomScale)
         guard scale > 0, scale.isFinite else { return }

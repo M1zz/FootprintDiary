@@ -18,6 +18,8 @@ import LeeoKit
 extension FootprintDiarySpec {
     static var roadmap: [LeeoRoadmapItem] {[
         // MARK: 만들고 있어요
+        // 새 디자인 "초록은 처음, 파랑은 다시" — 지금은 지도 화면만. 스위치를 켠 사람에게만 보인다. (DotTrail.swift)
+        .newDesign(),
         .init(id: "a11y.voiceover", status: .building,
               title: NSLocalizedString("VoiceOver로 더 편하게", comment: "Roadmap item: better VoiceOver support"),
               detail: NSLocalizedString("VoiceOver가 지도와 기록의 단추와 내용을 빠짐없이, 알맞은 순서로 읽어 줘요.", comment: "Roadmap item detail: better VoiceOver support")),
