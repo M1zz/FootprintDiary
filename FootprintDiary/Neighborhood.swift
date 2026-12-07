@@ -379,7 +379,10 @@ final class NeighborhoodRenderer: MKOverlayRenderer {
 
     init(overlay: NeighborhoodOverlay, traits: UITraitCollection) {
         let dark = traits.userInterfaceStyle == .dark
-        colors = Self.palette.map { dark ? $0.dark : $0.light }
+        // 새 디자인: 흙빛 · 풀빛 대신 옅은 파랑 한 빛으로만 두른다 (DotTrailPalette.swift)
+        colors = DotTrail.isOn
+            ? [DotTrail.faded.resolvedColor(with: traits)]
+            : Self.palette.map { dark ? $0.dark : $0.light }
         halo = InkStyle.paper.resolvedColor(with: traits).withAlphaComponent(0.75)
         super.init(overlay: overlay)
     }

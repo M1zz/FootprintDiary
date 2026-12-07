@@ -236,6 +236,8 @@ struct AtlasScreen: View {
     @State private var showCompass = false
     @State private var showTimeline = false
     @State private var showWhatsNew = false
+    /// 새 디자인에서 고른 탭
+    @State private var tab: Tab = .map
     /// 설정·새 기능 안내에서 고른 화면. 그 장이 다 닫힌 뒤에 연다 —
     /// 닫히는 중인 시트 위에 다른 시트를 올리면 SwiftUI가 둘 중 하나를 버린다.
     @State private var pendingDestination: AtlasDestination?
@@ -348,50 +350,10 @@ struct AtlasScreen: View {
     }
 
     var body: some View {
-        NavigationStack {
-            mapLayer
-            .navigationTitle("내 지도")
-            .navigationBarTitleDisplayMode(.inline)
-            // 막대는 바탕 없이 단추만 지도 위에 띄운다. 단추는 저마다 유리 바탕을 이미 갖고 있다.
-            .toolbarBackground(.hidden, for: .navigationBar)
-            // 새 디자인에서는 막대를 아예 세우지 않는다. 바탕을 숨겨도 시스템 막대는 단추 뒤로
-            // 지도를 흐리는 띠를 깔아, 지도가 화면 맨 위까지 맑게 보이지 않는다. 단추는 지도 위에 직접 띄운다(moreMenu).
-            .toolbar(newDesign ? .hidden : .automatic, for: .navigationBar)
-            .toolbar {
-                // 지도 위 단추는 고정이다. 날마다 여는 둘은 왼쪽에, 나머지는 설정의 '모아 보기'에.
-                ToolbarItemGroup(placement: .topBarLeading) {
-                    Button {
-                        showDiary = true
-                    } label: {
-                        Image(systemName: "book.closed")
-                    }
-                    .accessibilityLabel("일지")
-                    Button {
-                        showStampList = true
-                    } label: {
-                        Image(systemName: "list.bullet")
-                            // 물어볼 자리가 있으면 작은 점 하나로만 알린다.
-                            // 알림을 띄우면 걷는 중에 끼어들고, 아무 표시도 없으면 영영 안 본다.
-                            .overlay(alignment: .topTrailing) {
-                                if !asking.isEmpty {
-                                    Circle()
-                                        .fill(Color(InkStyle.sealRed))
-                                        .frame(width: 7, height: 7)
-                                        .offset(x: 5, y: -3)
-                                }
-                            }
-                    }
-                    .accessibilityLabel(asking.isEmpty ? "내가 찍은 곳" : "내가 찍은 곳, 물어볼 것 있음")
-                }
-                ToolbarItem(placement: .topBarTrailing) {
-                    Button {
-                        showSupport = true
-                    } label: {
-                        Image(systemName: "gearshape")
-                    }
-                    .accessibilityLabel("설정")
-                }
-            }
+        Group {
+            // 새 디자인: 지도 · 도장 · 일지 탭 셋. 꺼 두면 지금처럼 지도 한 장이다.
+            if newDesign { tabs } else { mapStack }
+        }
             .sheet(isPresented: $showDiary) {
                 // DiaryScreen이 NavigationStack을 자체적으로 갖는다 (여기서 또 감싸면 바가 두 개가 된다)
                 DiaryScreen()
@@ -442,9 +404,11 @@ struct AtlasScreen: View {
             }
             .sheet(isPresented: $showStampList) {
                 // 목록에서 고른 자리로 지도를 데려간다. 목록은 이미 제 손으로 닫힌 뒤다.
-                StampListScreen { coordinate in
+                // 새 디자인에서는 갈래별 목록을 도장 탭이 맡으므로 여기는 오늘 줄만 보인다.
+                StampListScreen(onShowOnMap: { coordinate in
+                    tab = .map
                     mapProxy.show(coordinate)
-                }
+                }, todayOnly: newDesign)
             }
             .sheet(item: $pendingCoordinate) { spot in
                 StampPicker(isHere: spot.isHere) { kind in
@@ -490,16 +454,22 @@ struct AtlasScreen: View {
                 #if DEBUG
                 switch DemoSeed.screen {
                 case "compass": showCompass = true
-                case "stamps": showStampList = true
-                case "diary": showDiary = true
+                case "stamps": openStampList()
+                case "diary": openDiary()
                 default: break
                 }
                 #endif
             }
             .onChange(of: isMapIdle) { AtlasTips.isMapIdle = isMapIdle }
+            // 새 디자인: 가볼 곳 근처에 닿으면 묻지 않고 가본 곳으로 바꾸고 한 번 센다.
+            // 잘못 세어졌으면 도장 상세의 '마지막 방문 지우기'로 되돌린다.
+            .task(id: newDesign ? arriving?.persistentModelID : nil) {
+                guard newDesign, let arriving else { return }
+                confirmArrival(arriving)
+            }
             // Siri · Spotlight 에서 고른 일기 → 일지를 연다. 그날로 넘기는 것은 DiaryScreen 몫이다.
             .onChange(of: FootprintRouter.shared.diaryDay, initial: true) { _, day in
-                if day != nil { showDiary = true }
+                if day != nil { openDiary() }
             }
             .onChange(of: period) { showPeriod() }
             // '이번 주'처럼 지금을 기준으로 잡는 기간은 날이 바뀌면 범위도 바뀐다
@@ -532,7 +502,94 @@ struct AtlasScreen: View {
                 guard !Task.isCancelled else { return }
                 withAnimation(.easeOut(duration: 0.4)) { showsEmptyHint = false }
             }
+    }
+
+    /// 지도 한 장과 위쪽 막대
+    private var mapStack: some View {
+        NavigationStack {
+            mapLayer
+            .navigationTitle("내 지도")
+            .navigationBarTitleDisplayMode(.inline)
+            // 막대는 바탕 없이 단추만 지도 위에 띄운다. 단추는 저마다 유리 바탕을 이미 갖고 있다.
+            .toolbarBackground(.hidden, for: .navigationBar)
+            // 새 디자인에서는 막대를 아예 세우지 않는다. 바탕을 숨겨도 시스템 막대는 단추 뒤로
+            // 지도를 흐리는 띠를 깔아, 지도가 화면 맨 위까지 맑게 보이지 않는다. 단추들은 탭으로 옮겨 갔다.
+            .modifier(HiddenBar(isOn: newDesign))
+            .toolbar {
+                // 지도 위 단추는 고정이다. 날마다 여는 둘은 왼쪽에, 나머지는 설정의 '모아 보기'에.
+                ToolbarItemGroup(placement: .topBarLeading) {
+                    Button {
+                        showDiary = true
+                    } label: {
+                        Image(systemName: "book.closed")
+                    }
+                    .accessibilityLabel("일지")
+                    Button {
+                        showStampList = true
+                    } label: {
+                        Image(systemName: "list.bullet")
+                            // 물어볼 자리가 있으면 작은 점 하나로만 알린다.
+                            // 알림을 띄우면 걷는 중에 끼어들고, 아무 표시도 없으면 영영 안 본다.
+                            .overlay(alignment: .topTrailing) {
+                                if !asking.isEmpty {
+                                    Circle()
+                                        .fill(Color(InkStyle.sealRed))
+                                        .frame(width: 7, height: 7)
+                                        .offset(x: 5, y: -3)
+                                }
+                            }
+                    }
+                    .accessibilityLabel(asking.isEmpty ? "내가 찍은 곳" : "내가 찍은 곳, 물어볼 것 있음")
+                }
+                ToolbarItem(placement: .topBarTrailing) {
+                    Button {
+                        showSupport = true
+                    } label: {
+                        Image(systemName: "gearshape")
+                    }
+                    .accessibilityLabel("설정")
+                }
+            }
         }
+    }
+
+    // MARK: - 새 디자인의 탭 (DotStampBook.swift · DiaryScreen.swift)
+
+    private enum Tab: Hashable { case map, stamps, diary }
+
+    /// 지도 · 도장 · 일지. 지도 위에 있던 단추들이 탭으로 옮겨 온다 —
+    /// 내가 찍은 곳은 도장 탭, 일지는 일지 탭, 필름 · 나침반 · 설정은 일지 탭의 오른쪽 위 메뉴.
+    private var tabs: some View {
+        TabView(selection: $tab) {
+            mapStack
+                .tabItem { Label("지도", systemImage: "map") }
+                .tag(Tab.map)
+            DotStampBook(
+                onShowOnMap: { coordinate in
+                    tab = .map
+                    mapProxy.show(coordinate)
+                },
+                onOpenToday: { showStampList = true }
+            )
+            .tabItem { Label("도장", systemImage: "seal") }
+            .tag(Tab.stamps)
+            DiaryScreen(tab: .init(
+                film: { showFilm = true },
+                compass: { showCompass = true },
+                settings: { showSupport = true }
+            ))
+            .tabItem { Label("일지", systemImage: "book.closed") }
+            .tag(Tab.diary)
+        }
+        .tint(Color(DotTrail.againText))
+    }
+
+    private func openDiary() {
+        if newDesign { tab = .diary } else { showDiary = true }
+    }
+
+    private func openStampList() {
+        if newDesign { tab = .stamps } else { showStampList = true }
     }
 
     /// 지도와 그 위에 뜨는 것들 (알림 줄기, 안내, 왼쪽 아래 단추)
@@ -565,12 +622,8 @@ struct AtlasScreen: View {
             .ignoresSafeArea()
 
             VStack(spacing: 8) {
-                // 새 디자인: 위쪽 단추 셋을 하나로 접어 지도 위에 띄운다. 가는 길은 그대로 다 있다.
-                if newDesign {
-                    moreMenu
-                        .frame(maxWidth: .infinity, alignment: .trailing)
-                }
-                if showsSeventhDay {
+                // 새 디자인의 지도는 아무것도 권하지 않는다. 요금제로 가는 길은 설정의 '요금제 보기'에 있다.
+                if showsSeventhDay && !newDesign {
                     SeventhDayNudge(atlasMeters: state.atlasLength) {
                         seventhDaySeen = true
                         showPlans = true
@@ -585,7 +638,8 @@ struct AtlasScreen: View {
                 }
                 // 가볼 곳으로 찍어 둔 자리에 닿았을 때만 선다. 지도를 가리지 않도록
                 // 요약 바로 아래, 한 자리에만.
-                if let arriving {
+                // 새 디자인에서는 묻지 않고 조용히 가본 곳으로 바꾼다 (아래 task).
+                if let arriving, !newDesign {
                     arrivalCard(arriving)
                         .transition(.move(edge: .top).combined(with: .opacity))
                 }
@@ -628,12 +682,15 @@ struct AtlasScreen: View {
         guard let destination = pendingDestination else { return }
         pendingDestination = nil
         switch destination {
-        case .diary: showDiary = true
-        case .stampList: showStampList = true
+        case .diary: openDiary()
+        case .stampList: openStampList()
         case .timeline: showTimeline = true
         case .compass: showCompass = true
         case .film: showFilm = true
-        case .period: showPeriodPicker = true
+        case .period:
+            // 기간은 지도를 좁혀 보는 것이라 지도 탭으로 돌아가서 고른다
+            tab = .map
+            showPeriodPicker = true
         }
     }
 
@@ -749,43 +806,6 @@ struct AtlasScreen: View {
     }
 
     // MARK: - 새 디자인 (DotTrail.swift)
-
-    /// 위쪽 단추 하나에 접어 둔 길들 — 내가 찍은 곳 · 일지 · 그려지는 것 보기 · 개척 나침반 · 설정
-    private var moreMenu: some View {
-        Menu {
-            Button { showStampList = true } label: {
-                Label(AtlasDestination.stampList.title, systemImage: AtlasDestination.stampList.symbol)
-            }
-            Button { showDiary = true } label: {
-                Label(AtlasDestination.diary.title, systemImage: AtlasDestination.diary.symbol)
-            }
-            Button { showFilm = true } label: {
-                Label(AtlasDestination.film.title, systemImage: AtlasDestination.film.symbol)
-            }
-            Button { showCompass = true } label: {
-                Label(AtlasDestination.compass.title, systemImage: AtlasDestination.compass.symbol)
-            }
-            Button { showSupport = true } label: {
-                Label("설정", systemImage: "gearshape")
-            }
-        } label: {
-            // 비춰보기 단추와 같은 모양 — 뒤에 판 없이 둥근 단추 하나만 뜬다
-            Image(systemName: "ellipsis")
-                .font(.title3)
-                .foregroundStyle(.primary)
-                .frame(width: 44, height: 44)
-                .background(.ultraThinMaterial, in: Circle())
-                // 물어볼 자리가 있으면 작은 점 하나로만 알린다 (지금 화면의 목록 단추와 같은 뜻)
-                .overlay(alignment: .topTrailing) {
-                    if !asking.isEmpty {
-                        Circle()
-                            .fill(Color(DotTrail.again))
-                            .frame(width: 9, height: 9)
-                    }
-                }
-        }
-        .accessibilityLabel(asking.isEmpty ? "더 보기" : "더 보기, 물어볼 것 있음")
-    }
 
     /// 지금 선 자리에 찍는다. 걷는 중에는 지도를 정확히 짚기 어려우므로 이쪽이 빠르다.
     private func stampHere() {
@@ -920,5 +940,14 @@ struct AtlasScreen: View {
                 .fixedSize(horizontal: false, vertical: true)
             Spacer(minLength: 0)
         }
+    }
+}
+
+/// 새 디자인에서만 위쪽 막대를 숨긴다. 꺼져 있으면 아무것도 덧붙이지 않아 지금 화면과 똑같다.
+private struct HiddenBar: ViewModifier {
+    let isOn: Bool
+
+    func body(content: Content) -> some View {
+        if isOn { content.toolbar(.hidden, for: .navigationBar) } else { content }
     }
 }

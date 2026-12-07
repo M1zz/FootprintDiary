@@ -31,7 +31,17 @@ final class DiaryFeedState: ObservableObject {
     }
 }
 
+/// 새 디자인의 일지 탭에서 오른쪽 위 메뉴로 여는 화면들. 여는 일은 지도(AtlasScreen)가 맡는다.
+struct DiaryTabActions {
+    let film: () -> Void
+    let compass: () -> Void
+    let settings: () -> Void
+}
+
 struct DiaryScreen: View {
+
+    /// 새 디자인의 일지 탭으로 섰을 때만 있다. 있으면 날마다 점 한 줄로 보이고 오른쪽 위에 메뉴가 선다.
+    var tab: DiaryTabActions? = nil
 
     /// 일지를 보는 두 가지 방법.
     ///
@@ -72,13 +82,33 @@ struct DiaryScreen: View {
         NavigationStack {
             Group {
                 switch layout {
-                case .list: listBody
+                case .list:
+                    if tab != nil { dotListBody } else { listBody }
                 case .calendar: calendarBody
                 }
             }
-            .background(Color(.systemGroupedBackground))
-            .navigationTitle("탐험 일지")
+            .background(tab != nil ? Color(DotTrail.paper) : Color(.systemGroupedBackground))
+            .navigationTitle(tab != nil ? "일지" : "탐험 일지")
+            .navigationBarTitleDisplayMode(tab != nil ? .inline : .automatic)
             .toolbar {
+                if let tab {
+                    ToolbarItem(placement: .topBarTrailing) {
+                        Menu {
+                            Button(action: tab.film) {
+                                Label(AtlasDestination.film.title, systemImage: AtlasDestination.film.symbol)
+                            }
+                            Button(action: tab.compass) {
+                                Label(AtlasDestination.compass.title, systemImage: AtlasDestination.compass.symbol)
+                            }
+                            Button(action: tab.settings) {
+                                Label("설정", systemImage: "gearshape")
+                            }
+                        } label: {
+                            Image(systemName: "ellipsis")
+                        }
+                        .accessibilityLabel("더 보기")
+                    }
+                }
                 ToolbarItem(placement: .principal) {
                     Picker("보기", selection: $layoutRaw) {
                         ForEach(Layout.allCases, id: \.rawValue) { option in
@@ -133,6 +163,63 @@ struct DiaryScreen: View {
         }
     }
 
+    // MARK: - 새 디자인의 목록 (점 한 줄)
+
+    /// 이번 주에 처음 걸은 길(m). 숫자는 지도에 두지 않고 여기서만 본다.
+    private var newThisWeek: Double {
+        guard let week = calendar.dateInterval(of: .weekOfYear, for: .now) else { return 0 }
+        return feed.entries
+            .filter { week.contains($0.walk.day) }
+            .reduce(0) { $0 + $1.newDistance }
+    }
+
+    /// 날마다 큰 동그라미 그래프 대신 점 한 줄. 한 화면에 한 주가 들어온다.
+    private var dotListBody: some View {
+        ScrollView {
+            LazyVStack(alignment: .leading, spacing: 0) {
+                VStack(alignment: .leading, spacing: 0) {
+                    Text("이번 주 처음 걸은 길")
+                        .font(.footnote)
+                        .foregroundStyle(.secondary)
+                    Text(DayTimeline.distanceText(newThisWeek))
+                        .font(.system(.largeTitle, weight: .bold))
+                        .monospacedDigit()
+                        .foregroundStyle(Color(DotTrail.newText))
+                }
+                .accessibilityElement(children: .combine)
+                .padding(.bottom, 14)
+
+                ForEach(days) { entry in
+                    Divider()
+                    NavigationLink {
+                        DiaryDayView(day: entry.walk.day, walk: entry.walk)
+                    } label: {
+                        DotDayRow(
+                            entry: entry,
+                            title: dayTitle(entry.walk.day),
+                            note: note(for: entry.walk.day)
+                        )
+                    }
+                    .buttonStyle(.plain)
+                }
+                Divider()
+
+                HStack(spacing: 6) {
+                    Circle().fill(Color(DotTrail.new)).frame(width: 8, height: 8)
+                    Text("처음 걷는 길")
+                    Circle().fill(Color(DotTrail.again)).frame(width: 8, height: 8).padding(.leading, 8)
+                    Text("걸어 본 길")
+                }
+                .font(.caption)
+                .foregroundStyle(.secondary)
+                .padding(.top, 12)
+                .accessibilityHidden(true)
+            }
+            .padding(.horizontal, 20)
+            .padding(.vertical, 12)
+        }
+    }
+
     private var calendarBody: some View {
         WalkCalendarScreen(entries: feed.entries, stampsByDay: stampsByDay) { day in
             pickedDay = calendar.startOfDay(for: day)
@@ -178,6 +265,73 @@ struct DiaryScreen: View {
         formatter.locale = .current
         formatter.setLocalizedDateFormatFromTemplate("MMMdE")
         return formatter.string(from: day)
+    }
+}
+
+// MARK: - 새 디자인의 하루 한 줄
+
+/// 그날 걸은 길을 점 한 줄로. 초록 점이 처음 걸은 몫, 파란 점이 걸어 본 길이다.
+private struct DotDayRow: View {
+    let entry: DayEntry
+    let title: String
+    /// 그날 쓴 글 (없으면 비어 있고, 빈 자리에 권하는 말을 두지 않는다)
+    let note: String
+
+    private static let dotCount = 18
+
+    /// 초록으로 칠할 점 수. 처음 걸은 길이 조금이라도 있으면 하나는 남긴다.
+    private var newDots: Int {
+        guard entry.newDistance >= 1 else { return 0 }
+        return max(1, Int((entry.novelty * Double(Self.dotCount)).rounded()))
+    }
+
+    private var walked: Bool { entry.walk.distance > 0 }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            ViewThatFits(in: .horizontal) {
+                HStack(alignment: .firstTextBaseline) {
+                    titleText
+                    Spacer(minLength: 12)
+                    summary
+                }
+                VStack(alignment: .leading, spacing: 2) {
+                    titleText
+                    summary
+                }
+            }
+            HStack(spacing: 4) {
+                ForEach(0..<Self.dotCount, id: \.self) { index in
+                    Circle()
+                        .fill(Color(!walked ? DotTrail.faded : index < newDots ? DotTrail.new : DotTrail.again))
+                        .frame(width: 8, height: 8)
+                }
+            }
+            .accessibilityHidden(true)
+            if !note.isEmpty {
+                Text(note)
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
+                    .lineLimit(1)
+            }
+        }
+        .padding(.vertical, 12)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .contentShape(Rectangle())
+        .accessibilityElement(children: .combine)
+    }
+
+    private var titleText: some View {
+        Text(title).font(.body.weight(.semibold))
+    }
+
+    @ViewBuilder
+    private var summary: some View {
+        if walked {
+            Text("\(Text(DayTimeline.distanceText(entry.walk.distance))) 중 \(Text(DayTimeline.distanceText(entry.newDistance)).fontWeight(.semibold).foregroundColor(Color(DotTrail.newText)))가 처음")
+                .font(.subheadline)
+                .foregroundStyle(.secondary)
+        }
     }
 }
 

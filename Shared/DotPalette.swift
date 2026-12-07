@@ -57,6 +57,11 @@ enum DotPalette {
     ///
     /// - Parameter dark: 어두운 종이인지. 그리는 중에는 화면 설정을 물어볼 수 없어 미리 받는다.
     static func color(isToday: Bool, freshness: Double, dark: Bool) -> UIColor {
+        // 새 디자인: 오늘과 지난날을 가르지 않는다. 걸어 본 길은 파랑, 석 달 넘으면 옅은 파랑. (DotTrailPalette.swift)
+        if DotTrail.isOn {
+            return (freshness > 0 ? DotTrail.again : DotTrail.faded)
+                .resolvedColor(with: UITraitCollection(userInterfaceStyle: dark ? .dark : .light))
+        }
         let alive = CGFloat(min(max(freshness, 0), 1))
         let fresh = dark ? freshBrightness.dark : freshBrightness.light
         let faded = dark ? fadedBrightness.dark : fadedBrightness.light

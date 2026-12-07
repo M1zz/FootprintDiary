@@ -475,6 +475,13 @@ struct StampEditor: View {
             }
             visitButton
             visitHistory
+            // 새 디자인에서는 가볼 곳에 닿으면 묻지 않고 세므로, 잘못 센 것을 되돌릴 길을 둔다.
+            if DotTrail.isOn, stamp.canRemoveLastVisit {
+                Button("마지막 방문 지우기", role: .destructive) {
+                    if let removed = stamp.removeLastVisit() { modelContext.delete(removed) }
+                    try? modelContext.save()
+                }
+            }
         } header: {
             Text(stamp.isUnvisited ? "가볼 곳" : "방문")
         } footer: {

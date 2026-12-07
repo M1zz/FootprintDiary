@@ -21,7 +21,10 @@ struct StampSymbolBadge: View {
     var corner: CGFloat = 8
 
     var body: some View {
-        if let data = stamp.sticker, let image = StickerMaker.displayImage(from: data) {
+        if DotTrail.isOn {
+            // 새 디자인: 붉은 둥근 네모 대신 파란 동그라미 (DotStampBook.swift)
+            DotStampSeal(stamp: stamp, side: side)
+        } else if let data = stamp.sticker, let image = StickerMaker.displayImage(from: data) {
             // 배경이 지워진 그림이라 그대로 얹는다. 뒤에 색을 깔면 목록에서만
             // 네모가 되어, 지도에서 보던 것과 다른 물건처럼 보인다.
             // 흰 테두리가 흰 바탕에 묻히지 않도록 그림자만 옅게 준다.

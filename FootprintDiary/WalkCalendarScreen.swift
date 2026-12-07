@@ -234,8 +234,13 @@ struct WalkCalendarScreen: View {
 
     private var legend: some View {
         HStack(spacing: 14) {
-            swatch(Color(DotPalette.today), String(localized: "오늘"))
-            swatch(Color(DotPalette.past), String(localized: "지난 걸음"))
+            // 새 디자인은 오늘과 지난날을 색으로 가르지 않는다 (둘 다 파랑)
+            if DotTrail.isOn {
+                swatch(Color(DotPalette.past), String(localized: "걸어 본 길"))
+            } else {
+                swatch(Color(DotPalette.today), String(localized: "오늘"))
+                swatch(Color(DotPalette.past), String(localized: "지난 걸음"))
+            }
             swatch(Color(DotPalette.color(isToday: false, freshness: 0, dark: false)), String(localized: "석 달 넘음"))
         }
         .font(.caption2)

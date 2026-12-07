@@ -268,6 +268,22 @@ final class MapStamp {
         }
         revisits = (revisits ?? []) + [StampVisit(date: date)]
     }
+
+    /// 지울 수 있는 방문이 있는지. 그 자리에 서서 찍은 첫 방문(찍은 때)은 도장 자체라 지우지 않는다.
+    var canRemoveLastVisit: Bool {
+        !(revisits ?? []).isEmpty || (isPlanned && arrivedAt != nil)
+    }
+
+    /// 가장 나중 방문 하나를 되돌린다. 다시 다녀온 기록이 있으면 그것을 돌려주고(부르는 쪽이 지운다),
+    /// 없으면 미리 찍어 둔 자리의 도착을 거둬 다시 가볼 곳으로 돌린다.
+    func removeLastVisit() -> StampVisit? {
+        if let last = revisitsInOrder.last {
+            revisits?.removeAll { $0 === last }
+            return last
+        }
+        if isPlanned { arrivedAt = nil }
+        return nil
+    }
 }
 
 /// 스탬프를 찍은 뒤에 다시 다녀왔다고 남긴 한 번.

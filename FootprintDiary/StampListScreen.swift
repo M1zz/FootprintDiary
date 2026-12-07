@@ -23,6 +23,8 @@ import CoreLocation
 struct StampListScreen: View {
     /// 고른 자리를 지도에서 보여 준다 (이 화면은 닫힌다)
     let onShowOnMap: (CLLocationCoordinate2D) -> Void
+    /// 오늘 줄만 보인다. 새 디자인에서는 갈래별 목록을 도장 탭(DotStampBook)이 맡아서, 여기는 오늘만 남는다.
+    var todayOnly = false
 
     @Environment(\.dismiss) private var dismiss
     @Environment(\.modelContext) private var modelContext
@@ -49,8 +51,8 @@ struct StampListScreen: View {
     var body: some View {
         NavigationStack {
             VStack(spacing: 0) {
-                modePicker
-                switch mode {
+                if !todayOnly { modePicker }
+                switch todayOnly ? .today : mode {
                 case .group: groupSide
                 case .today: TodayTimeline(
                     stamps: todayStamps,
@@ -67,7 +69,7 @@ struct StampListScreen: View {
                 }
             }
             .background(Color(.systemGroupedBackground))
-            .navigationTitle("내가 찍은 곳")
+            .navigationTitle(todayOnly ? "오늘" : "내가 찍은 곳")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .topBarLeading) {
