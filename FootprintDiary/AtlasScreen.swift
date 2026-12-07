@@ -354,11 +354,10 @@ struct AtlasScreen: View {
             .navigationBarTitleDisplayMode(.inline)
             // 막대는 바탕 없이 단추만 지도 위에 띄운다. 단추는 저마다 유리 바탕을 이미 갖고 있다.
             .toolbarBackground(.hidden, for: .navigationBar)
+            // 새 디자인에서는 막대를 아예 세우지 않는다. 바탕을 숨겨도 시스템 막대는 단추 뒤로
+            // 지도를 흐리는 띠를 깔아, 지도가 화면 맨 위까지 맑게 보이지 않는다. 단추는 지도 위에 직접 띄운다(moreMenu).
+            .toolbar(newDesign ? .hidden : .automatic, for: .navigationBar)
             .toolbar {
-                if newDesign {
-                    // 새 디자인: 위쪽 단추 셋을 하나로 접는다. 가는 길은 그대로 다 있다.
-                    ToolbarItem(placement: .topBarTrailing) { moreMenu }
-                } else {
                 // 지도 위 단추는 고정이다. 날마다 여는 둘은 왼쪽에, 나머지는 설정의 '모아 보기'에.
                 ToolbarItemGroup(placement: .topBarLeading) {
                     Button {
@@ -391,7 +390,6 @@ struct AtlasScreen: View {
                         Image(systemName: "gearshape")
                     }
                     .accessibilityLabel("설정")
-                }
                 }
             }
             .sheet(isPresented: $showDiary) {
@@ -567,6 +565,11 @@ struct AtlasScreen: View {
             .ignoresSafeArea()
 
             VStack(spacing: 8) {
+                // 새 디자인: 위쪽 단추 셋을 하나로 접어 지도 위에 띄운다. 가는 길은 그대로 다 있다.
+                if newDesign {
+                    moreMenu
+                        .frame(maxWidth: .infinity, alignment: .trailing)
+                }
                 if showsSeventhDay {
                     SeventhDayNudge(atlasMeters: state.atlasLength) {
                         seventhDaySeen = true
@@ -766,14 +769,18 @@ struct AtlasScreen: View {
                 Label("설정", systemImage: "gearshape")
             }
         } label: {
+            // 비춰보기 단추와 같은 모양 — 뒤에 판 없이 둥근 단추 하나만 뜬다
             Image(systemName: "ellipsis")
+                .font(.title3)
+                .foregroundStyle(.primary)
+                .frame(width: 44, height: 44)
+                .background(.ultraThinMaterial, in: Circle())
                 // 물어볼 자리가 있으면 작은 점 하나로만 알린다 (지금 화면의 목록 단추와 같은 뜻)
                 .overlay(alignment: .topTrailing) {
                     if !asking.isEmpty {
                         Circle()
                             .fill(Color(DotTrail.again))
-                            .frame(width: 7, height: 7)
-                            .offset(x: 5, y: -3)
+                            .frame(width: 9, height: 9)
                     }
                 }
         }
