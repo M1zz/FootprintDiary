@@ -78,6 +78,8 @@ struct FootprintDiaryApp: App {
         AppDependencyManager.shared.add(dependency: container)
         let manager = LocationManager()
         manager.modelContainer = container
+        // Siri 의 '걷기 기록 켜기 · 끄기' 가 화면과 같은 스위치를 만지게 한다 (→ WalkIntents.swift)
+        AppDependencyManager.shared.add(dependency: manager)
         // 백그라운드에서 위치 이벤트로 앱이 다시 실행됐을 때도
         // 모니터링이 즉시 재개되도록 초기화 시점에 시작한다.
         manager.startMonitoringIfAuthorized()
