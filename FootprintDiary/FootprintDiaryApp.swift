@@ -19,8 +19,9 @@ struct FootprintDiaryApp: App {
     @StateObject private var cloudSync = CloudSync()
 
     init() {
-        // 백업 금고 — 예약된 복원 적용 · 매일/업데이트 직전 백업. 저장소를 열기 전에 먼저.
-        LeeoVault.start(FootprintDiarySpec.self)
+        // 저장소를 열기 전에 먼저: 백업 금고(예약된 복원 · 매일/업데이트 직전 백업) · 실행 횟수 · 크래시 진단 (LeeoKit).
+        // 사용 통계는 FootprintUsage 가 직접 보내므로 여기서는 끈다 — 두 번 보내지 않게.
+        LeeoKit.bootstrap(FootprintDiarySpec.self, usageReporting: false)
         // 페이월이 생긴 버전을 처음 켤 때, 이미 쓰던 사람이면 적어 둔다(Pro 평생 → PurchaseManager).
         // 안내 화면을 거치기 전, 아무것도 묻기 전에 한 번.
         ProEntitlement.noteUseBeforePaywall()
@@ -40,7 +41,6 @@ struct FootprintDiaryApp: App {
         // 저장 자리는 앱 그룹이 아니라 앱 폴더다 (→ StoreLocation.swift).
         let container: ModelContainer
         let demoContainer = Self.demoContainer(schema: schema)
-        let demo = demoContainer != nil
         if let demoContainer {
             container = demoContainer
             CloudSync.isAttached = false
@@ -84,7 +84,6 @@ struct FootprintDiaryApp: App {
         // 모니터링이 즉시 재개되도록 초기화 시점에 시작한다.
         manager.startMonitoringIfAuthorized()
         _locationManager = StateObject(wrappedValue: manager)
-        if !demo { LeeoEngagement.shared.registerLaunch() }
         // 지도 단추 안내는 하루에 하나만 (AtlasTips.swift)
         try? Tips.configure([.displayFrequency(.daily)])
     }
