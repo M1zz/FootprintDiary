@@ -3,6 +3,176 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.50.1
+
+### 앱스토어 (한국어, ko)
+
+Siri로 산책 기록을 켜고 끌 수 있어요
+오늘 걸은 거리를 Siri에게 물어볼 수 있어요
+걷는 동안 앱이 뒤에서 꺼지던 문제를 고쳤어요
+앱이 더 안정적으로 열려요
+
+### App Store (영어, en)
+
+Start and stop walk tracking with Siri
+Ask Siri how far you walked today
+Fixed the app closing in the background on walks
+The app opens more reliably
+
+### App Store (영어(영국), en-GB)
+
+Start and stop walk tracking with Siri
+Ask Siri how far you've walked today
+Fixed the app closing in the background on walks
+The app opens more reliably
+
+### App Store (일본어, ja)
+
+Siriで散歩の記録をオン・オフできます
+今日歩いた距離をSiriに聞けます
+散歩中にアプリが裏で終了する問題を修正
+アプリがより安定して開きます
+
+### App Store (중국어 간체, zh-Hans)
+
+可以用 Siri 开始或停止散步记录
+可以问 Siri 今天走了多远
+修复了散步时 App 在后台被关闭的问题
+App 打开更稳定
+
+### App Store (중국어 번체, zh-Hant)
+
+可以用 Siri 開始或停止散步記錄
+可以問 Siri 今天走了多遠
+修正散步時 App 在背景被關閉的問題
+App 開啟更穩定
+
+### App Store (스페인어, es)
+
+Inicia y detén el registro de paseos con Siri
+Pregunta a Siri cuánto caminaste hoy
+Corregido el cierre en segundo plano al caminar
+La app se abre de forma más fiable
+
+### App Store (독일어, de)
+
+Spaziergänge per Siri aufzeichnen und beenden
+Frag Siri, wie weit du heute gelaufen bist
+App schließt sich beim Gehen nicht mehr im Hintergrund
+Die App startet zuverlässiger
+
+### App Store (프랑스어, fr)
+
+Lancez et arrêtez l'enregistrement de balade avec Siri
+Demandez à Siri la distance marchée aujourd'hui
+L'app ne se ferme plus en arrière-plan en marchant
+L'app s'ouvre de façon plus fiable
+
+### App Store (이탈리아어, it)
+
+Avvia e ferma la registrazione delle passeggiate con Siri
+Chiedi a Siri quanto hai camminato oggi
+Risolta la chiusura in background durante le passeggiate
+L'app si apre in modo più affidabile
+
+### App Store (포르투갈어(브라질), pt-BR)
+
+Inicie e pare o registro de caminhada com a Siri
+Pergunte à Siri quanto você andou hoje
+Corrigimos o app fechando em segundo plano ao caminhar
+O app abre de forma mais estável
+
+### App Store (러시아어, ru)
+
+Включайте и выключайте запись прогулки через Siri
+Спросите Siri, сколько вы прошли сегодня
+Приложение больше не закрывается в фоне на прогулке
+Приложение открывается стабильнее
+
+### App Store (태국어, th)
+
+เปิดและปิดการบันทึกการเดินด้วย Siri ได้
+ถาม Siri ได้ว่าวันนี้เดินไปไกลแค่ไหน
+แก้ปัญหาแอปปิดเองเบื้องหลังระหว่างเดิน
+แอปเปิดได้เสถียรขึ้น
+
+### App Store (베트남어, vi)
+
+Bật và tắt ghi lại đi bộ bằng Siri
+Hỏi Siri hôm nay bạn đã đi bao xa
+Sửa lỗi ứng dụng tự tắt khi chạy nền lúc đi bộ
+Ứng dụng mở ổn định hơn
+
+### App Store (체코어, cs)
+
+Záznam procházky zapnete a vypnete přes Siri
+Zeptejte se Siri, kolik jste dnes ušli
+Opraveno zavírání aplikace na pozadí při chůzi
+Aplikace se otevírá spolehlivěji
+
+### App Store (덴마크어, da)
+
+Start og stop gåturs-optagelse med Siri
+Spørg Siri, hvor langt du har gået i dag
+Rettet at appen lukkede i baggrunden på gåture
+Appen åbner mere stabilt
+
+### App Store (그리스어, el)
+
+Ξεκινήστε και σταματήστε την καταγραφή βόλτας με Siri
+Ρωτήστε το Siri πόσο περπατήσατε σήμερα
+Η εφαρμογή δεν κλείνει πια στο παρασκήνιο
+Η εφαρμογή ανοίγει πιο αξιόπιστα
+
+### App Store (핀란드어, fi)
+
+Käynnistä ja lopeta kävelyn tallennus Sirillä
+Kysy Siriltä, kuinka pitkälle kävelit tänään
+Korjattu sovelluksen sulkeutuminen taustalla kävellessä
+Sovellus aukeaa luotettavammin
+
+### App Store (인도네시아어, id)
+
+Mulai dan hentikan rekam jalan kaki lewat Siri
+Tanya Siri seberapa jauh kamu berjalan hari ini
+Perbaikan app tertutup di latar saat berjalan
+App terbuka lebih stabil
+
+### App Store (노르웨이어, nb)
+
+Start og stopp turopptak med Siri
+Spør Siri hvor langt du har gått i dag
+Rettet at appen lukket seg i bakgrunnen på tur
+Appen åpner seg mer stabilt
+
+### App Store (네덜란드어, nl)
+
+Start en stop het vastleggen van wandelingen met Siri
+Vraag Siri hoe ver je vandaag hebt gelopen
+App sluit niet meer op de achtergrond tijdens wandelen
+De app opent betrouwbaarder
+
+### App Store (폴란드어, pl)
+
+Włączaj i wyłączaj zapis spaceru przez Siri
+Zapytaj Siri, ile dziś przeszedłeś
+Aplikacja nie zamyka się już w tle podczas spaceru
+Aplikacja otwiera się stabilniej
+
+### App Store (스웨덴어, sv)
+
+Starta och stoppa promenadinspelning med Siri
+Fråga Siri hur långt du har gått i dag
+Åtgärdat att appen stängdes i bakgrunden på promenader
+Appen öppnas stabilare
+
+### App Store (튀르키예어, tr)
+
+Yürüyüş kaydını Siri ile başlatıp durdurun
+Bugün ne kadar yürüdüğünüzü Siri'ye sorun
+Yürürken uygulamanın arka planda kapanması düzeltildi
+Uygulama daha güvenilir açılıyor
+
 ## 2026.49.1
 
 ### 앱스토어 (한국어, ko)
