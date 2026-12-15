@@ -39,6 +39,18 @@ enum FootprintDiarySpec: LeeoAppSpec {
             // 위젯과 함께 읽는 그 통.
             cacheSuiteName: "group.com.leeo.FootprintDiary",
             // 개발자 응원 팁. 소모성 세 가지, 작은 것부터. 기능을 열지 않는다(→ `tipJar`).
+            // 선물하기 — 칸(Plus · Pro) × 기간(1개월 · 1년) 구독 선물. 보내는 사람이 소모성 선물 상품을 사면
+            // 허브 공개 DB 의 오퍼 코드 묶음에서 한 장을 App Store 사용 링크로 보낸다. 여는 것은 App Store 다(지침 3.1.1).
+            moreGifts: [
+                (ProEntitlement.giftPlusMonthlyID, ProEntitlement.plusMonthlyID, "Plus", LeeoGiftTerm.month),
+                (ProEntitlement.giftPlusYearlyID, ProEntitlement.plusYearlyID, "Plus", .year),
+                (ProEntitlement.giftProMonthlyID, ProEntitlement.proMonthlyID, "Pro", .month),
+                (ProEntitlement.giftProYearlyID, ProEntitlement.proYearlyID, "Pro", .year),
+            ].map { gift, grants, tier, term in
+                LeeoGiftConfig(productID: gift, grantsProductID: grants,
+                               containerIdentifier: "iCloud.com.Ysoup.FeedbackHub",
+                               sellsGifts: true, tierName: tier, term: term)
+            },
             tipJar: LeeoTipJarConfig(productIDs: ProEntitlement.tipProductIDs)))
 
     /// 게이트 열쇠말.
