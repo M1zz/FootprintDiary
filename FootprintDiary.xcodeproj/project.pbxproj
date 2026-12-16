@@ -7,11 +7,19 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		65A765151EEB40CE42798118 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AD3A1CF17791E78605952DD1 /* Foundation.framework */; };
 		A10000000000000000000021 /* FootprintWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A10000000000000000000020 /* FootprintWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		F99CB4F99151C223726D632B /* LeeoKit in Frameworks */ = {isa = PBXBuildFile; productRef = BBA4968938A8F667BEBB35DA /* LeeoKit */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
+		489A39D1E683C283512C215E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A1000000000000000000000A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A10000000000000000000006;
+			remoteInfo = FootprintDiary;
+		};
 		A1000000000000000000002A /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = A1000000000000000000000A /* Project object */;
@@ -36,30 +44,53 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		047AD96E60379E6FC71FDFC3 /* FootprintDiaryUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FootprintDiaryUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		A10000000000000000000005 /* FootprintDiary.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FootprintDiary.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A10000000000000000000020 /* FootprintWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = FootprintWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		A10000000000000000000030 /* Version.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Version.xcconfig; sourceTree = "<group>"; };
+		AD3A1CF17791E78605952DD1 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		A10000000000000000000001 /* FootprintDiary */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
 			path = FootprintDiary;
 			sourceTree = "<group>";
 		};
 		A10000000000000000000022 /* Shared */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
 			path = Shared;
 			sourceTree = "<group>";
 		};
 		A10000000000000000000023 /* FootprintWidget */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
 			path = FootprintWidget;
+			sourceTree = "<group>";
+		};
+		C31744342206E32642554770 /* FootprintDiaryUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
+			path = FootprintDiaryUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		96E266892EDC86CB4A0751C4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				65A765151EEB40CE42798118 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A10000000000000000000002 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -78,6 +109,14 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		7ABC96F9F9066734631E3FA2 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				AD3A1CF17791E78605952DD1 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
 		A10000000000000000000003 = {
 			isa = PBXGroup;
 			children = (
@@ -86,6 +125,8 @@
 				A10000000000000000000023 /* FootprintWidget */,
 				A10000000000000000000022 /* Shared */,
 				A10000000000000000000004 /* Products */,
+				E7908F3C6357B4C57E4C004D /* Frameworks */,
+				C31744342206E32642554770 /* FootprintDiaryUITests */,
 			);
 			sourceTree = "<group>";
 		};
@@ -94,13 +135,43 @@
 			children = (
 				A10000000000000000000005 /* FootprintDiary.app */,
 				A10000000000000000000020 /* FootprintWidgetExtension.appex */,
+				047AD96E60379E6FC71FDFC3 /* FootprintDiaryUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		E7908F3C6357B4C57E4C004D /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				7ABC96F9F9066734631E3FA2 /* iOS */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		7CD2048C89139229928FB6FF /* FootprintDiaryUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5A02A54E845ADF69BA67B1DB /* Build configuration list for PBXNativeTarget "FootprintDiaryUITests" */;
+			buildPhases = (
+				9AB2B38328C7E6D8B0BCD8CE /* Sources */,
+				96E266892EDC86CB4A0751C4 /* Frameworks */,
+				3D0801A4B225B0DDFC53C269 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BF7F35A5DA3EF46928D25630 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				C31744342206E32642554770 /* FootprintDiaryUITests */,
+			);
+			name = FootprintDiaryUITests;
+			productName = FootprintDiaryUITests;
+			productReference = 047AD96E60379E6FC71FDFC3 /* FootprintDiaryUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 		A10000000000000000000006 /* FootprintDiary */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = A1000000000000000000000C /* Build configuration list for PBXNativeTarget "FootprintDiary" */;
@@ -144,8 +215,6 @@
 				A10000000000000000000023 /* FootprintWidget */,
 			);
 			name = FootprintWidgetExtension;
-			packageProductDependencies = (
-			);
 			productName = FootprintWidgetExtension;
 			productReference = A10000000000000000000020 /* FootprintWidgetExtension.appex */;
 			productType = "com.apple.product-type.app-extension";
@@ -210,11 +279,19 @@
 			targets = (
 				A10000000000000000000006 /* FootprintDiary */,
 				A1000000000000000000001F /* FootprintWidgetExtension */,
+				7CD2048C89139229928FB6FF /* FootprintDiaryUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		3D0801A4B225B0DDFC53C269 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A10000000000000000000009 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -232,6 +309,13 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		9AB2B38328C7E6D8B0BCD8CE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A10000000000000000000008 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -254,9 +338,52 @@
 			target = A1000000000000000000001F /* FootprintWidgetExtension */;
 			targetProxy = A1000000000000000000002A /* PBXContainerItemProxy */;
 		};
+		BF7F35A5DA3EF46928D25630 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = FootprintDiary;
+			target = A10000000000000000000006 /* FootprintDiary */;
+			targetProxy = 489A39D1E683C283512C215E /* PBXContainerItemProxy */;
+		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		6955534CF2A0CD5539C186BE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.FootprintDiary.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = FootprintDiary;
+			};
+			name = Debug;
+		};
+		7BF382530C2A89DA591BA3C8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.FootprintDiary.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = FootprintDiary;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 		A1000000000000000000000D /* Debug */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = A10000000000000000000030 /* Version.xcconfig */;
@@ -506,6 +633,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		5A02A54E845ADF69BA67B1DB /* Build configuration list for PBXNativeTarget "FootprintDiaryUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7BF382530C2A89DA591BA3C8 /* Release */,
+				6955534CF2A0CD5539C186BE /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		A1000000000000000000000B /* Build configuration list for PBXProject "FootprintDiary" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
