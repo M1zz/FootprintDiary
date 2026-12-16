@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-16",
+  "commit": "29fd70d",
+  "verdict": "fail",
+  "passed": 19,
+  "failed": 7,
+  "device": "iPhone 16 Plus (실기기, 00008140-001143310113001C)",
+  "locales": ["ko", "en-US"],
+  "bugs": [
+    {"id": "B1", "title": "먼 곳을 길게 눌러 찍은 도장이 가볼 곳이 아니라 이미 다녀온 곳(1번)으로 잡힌다", "severity": "high", "locale": "ko", "test": "QAButtonsTests/test04_FarPlannedPlaceIsNotVisited"},
+    {"id": "B2", "title": "일지를 달력으로 한 번 바꾸면 목록/달력 전환 칸이 사라져 목록으로 돌아갈 수 없다", "severity": "high", "locale": "ko,en-US", "test": "QACoreTests/test08_JournalListCalendarToggle"},
+    {"id": "B3", "title": "GPX · CSV 내보내기를 누르면 설정만 닫히고 공유 창도 안내도 뜨지 않는다", "severity": "medium", "locale": "ko", "test": "QAButtonsTests/test05_ExportShowsShareSheet"},
+    {"id": "B4", "title": "새로 생긴 것에 이번 버전이 아니라 버전 1.0.7 소식이 나온다", "severity": "low", "locale": "ko", "test": ""},
+    {"id": "B5", "title": "영어 도장 상세의 방문 횟수가 '1 times' 로 나온다", "severity": "low", "locale": "en-US", "test": "QALocalizationTests/testEnglishScreens"}
+  ],
+  "suspects": [
+    {"id": "S1", "title": "다시 설치하면 온보딩이 다시 기준점을 찍게 해 아이클라우드에서 돌아온 '집'과 겹친다", "severity": "low", "locale": "en-US", "test": ""},
+    {"id": "S2", "title": "개척 나침반이 Pro 잠금(요금제 화면)이다 — 스토어 설명 본문엔 유료 표시가 없다", "severity": "low", "locale": "ko", "test": "QACoreTests/test06_FeatureScreensOpen"}
+  ],
+  "notChecked": [
+    "실제로 걸었을 때 길 그리기 · 차/지하철 제외 · 앱을 끈 채 기록",
+    "3개월 지난 자리 잿빛 · 자주 간 곳 짙어짐",
+    "가볼 곳 근처에 실제로 가면 가본 곳으로 바뀌는지",
+    "걸은 기록이 있을 때 GPX · CSV · 필름 영상 내보내기",
+    "카메라 간판 스티커, 사진 실제 고르기",
+    "홈 · 잠금화면 위젯, Siri 단축어",
+    "실제 결제 · 구매 복원 · 리뷰 · 바깥 링크",
+    "아이클라우드로 다른 기기에 따라오는지",
+    "다른 22개 언어(en-GB, ja, zh-Hans, zh-Hant, es, de, fr, it, pt-BR, ru, th, vi, cs, da, el, fi, id, nb, nl, pl, sv, tr)"
+  ],
+  "checks": [
+    {"area": "핵심 기능", "feature": "처음 켜서 첫 도장 찍기", "what": "새로 설치해 시작 → 위치 허용 → 첫 기준점 도장 → 내 지도까지 가고, 다시 켠 목록에 도장이 있었다", "result": "pass", "test": "QACoreTests/test01_OnboardingFirstStamp"},
+    {"area": "핵심 기능", "feature": "지금 자리에 도장 찍기", "what": "지금 자리 찍기로 자연 도장을 고르니 목록 '오늘'에 나타났다", "result": "pass", "test": "QACoreTests/test02_StampHere_Rename_Persist_Delete"},
+    {"area": "핵심 기능", "feature": "지도 길게 눌러 도장 찍기", "what": "지도를 길게 눌러 먹을 곳 도장을 고르니 목록에 나타났다", "result": "pass", "test": "QACoreTests/test03_LongPressPlaceToVisit"},
+    {"area": "핵심 기능", "feature": "가볼 곳 도장", "what": "멀리 떨어진 곳을 길게 눌러 찍었는데 다녀온 횟수 1번 · 오늘 이미 남김으로 잡혔다", "result": "fail", "test": "QAButtonsTests/test04_FarPlannedPlaceIsNotVisited"},
+    {"area": "핵심 기능", "feature": "날마다 일기 쓰기", "what": "오늘 일기에 한 줄을 쓰고 돌아왔다", "result": "pass", "test": "QACoreTests/test04_DiaryPersists"},
+    {"area": "핵심 기능", "feature": "걸은 모양 달력", "what": "일지에서 달력을 여니 이번 달과 오늘 날짜가 보였다", "result": "pass", "test": "QACoreTests/test05_CalendarOpens"},
+    {"area": "핵심 기능", "feature": "일지 목록/달력 바꾸기", "what": "달력으로 바꾼 뒤 다시 연 일지에 전환 칸이 없어 목록으로 돌아갈 수 없었다", "result": "fail", "locale": "ko", "test": "QACoreTests/test08_JournalListCalendarToggle"},
+    {"area": "핵심 기능", "feature": "오늘의 발자취", "what": "설정에서 열리고 '아직 머문 자리 없음' 안내가 보였으며 닫고 돌아왔다", "result": "pass", "test": "QACoreTests/test06_FeatureScreensOpen"},
+    {"area": "핵심 기능", "feature": "개척 나침반", "what": "누르니 Pro 요금제 화면이 열렸고 닫고 돌아왔다(나침반 자체는 결제가 필요해 못 봄)", "result": "pass", "test": "QACoreTests/test06_FeatureScreensOpen"},
+    {"area": "핵심 기능", "feature": "지도가 그려지는 영상", "what": "열리고 기간 고르기와 '그린 길 없음' 안내가 보였다", "result": "pass", "test": "QACoreTests/test06_FeatureScreensOpen"},
+    {"area": "핵심 기능", "feature": "기간으로 좁혀 보기", "what": "전체 · 이번 주 · 이번 달 · 올해 고르는 창이 열렸다", "result": "pass", "test": "QACoreTests/test06_FeatureScreensOpen"},
+    {"area": "핵심 기능", "feature": "GPX로 내보내기", "what": "눌렀더니 설정만 닫히고 공유 창도 안내도 뜨지 않았다", "result": "fail", "test": "QAButtonsTests/test05_ExportShowsShareSheet"},
+    {"area": "핵심 기능", "feature": "CSV로 내보내기", "what": "눌렀더니 설정만 닫히고 공유 창도 안내도 뜨지 않았다", "result": "fail", "test": "QAButtonsTests/test05_ExportShowsShareSheet"},
+    {"area": "저장", "feature": "도장 이름 바꾸기", "what": "이름을 바꾸고 강제로 끈 뒤 다시 켠 목록에서 새 이름으로 찾았다", "result": "pass", "test": "QACoreTests/test02_StampHere_Rename_Persist_Delete"},
+    {"area": "저장", "feature": "도장 지우기", "what": "도장을 지우고 강제로 끈 뒤 다시 켠 목록에 없었다", "result": "pass", "test": "QACoreTests/test02_StampHere_Rename_Persist_Delete"},
+    {"area": "저장", "feature": "길게 눌러 찍은 도장", "what": "강제로 끈 뒤 다시 켠 목록에 그대로 있었다", "result": "pass", "test": "QACoreTests/test03_LongPressPlaceToVisit"},
+    {"area": "저장", "feature": "일기 글", "what": "강제로 끈 뒤 다시 연 오늘 일기에 쓴 글이 그대로 있었다", "result": "pass", "test": "QACoreTests/test04_DiaryPersists"},
+    {"area": "저장", "feature": "기록 방식 설정", "what": "배터리 아끼기로 바꾸고 다시 켜도 바뀐 채였다", "result": "pass", "test": "QACoreTests/test07_SettingsPersist"},
+    {"area": "저장", "feature": "내 동네 테두리 설정", "what": "스위치를 끄고 다시 켜도 꺼진 채였다", "result": "pass", "test": "QACoreTests/test07_SettingsPersist"},
+    {"area": "다국어", "feature": "영어 화면 번역", "what": "영어로 15개 화면을 돌았는데 한글 · 번역 키 · 잘린 글자가 없었다", "result": "pass", "locale": "en-US", "test": "QALocalizationTests/testEnglishScreens"},
+    {"area": "다국어", "feature": "영어 일지 목록/달력 바꾸기", "what": "영어로 켠 일지에도 전환 칸이 없어 목록으로 갈 수 없었다", "result": "fail", "locale": "en-US", "test": "QALocalizationTests/testEnglishScreens"},
+    {"area": "다국어", "feature": "영어 방문 횟수 표기", "what": "도장 상세에 'Visits 1 times' 로 나왔다", "result": "fail", "locale": "en-US", "test": ""},
+    {"area": "버튼", "feature": "설정 버튼 13개", "what": "요금제 · 평생 · 기록 상태 · 피드백 · Siri · 백업 · 새로 생긴 것 · 로드맵 · 소개 · 선물 · 응원 · 지도 모양 · 스티커 크기를 눌러 모두 반응하고 꺼지지 않았다", "result": "pass", "test": "QAButtonsTests/test01_SettingsButtons"},
+    {"area": "버튼", "feature": "지도 화면 버튼", "what": "배경 지도 · 추적이 켜짐/꺼짐으로 바뀌고 일지 · 목록 · 설정을 닫고 지도로 돌아왔다(두 번째 실행에 통과)", "result": "pass", "test": "QAButtonsTests/test02_MapButtons"},
+    {"area": "버튼", "feature": "도장 상세 버튼", "what": "스티커 추가(Plus 잠금 화면) · 이미지 추가 · 지도에서 보기가 모두 반응했다", "result": "pass", "test": "QAButtonsTests/test03_StampDetailButtons"},
+    {"area": "버튼", "feature": "새로 생긴 것", "what": "열리긴 하지만 이번 버전이 아닌 버전 1.0.7 소식이 나왔다", "result": "fail", "locale": "ko", "test": ""}
+  ],
+  "failures": [
+    {"feature": "가볼 곳 도장", "what": "멀리 길게 눌러 찍은 도장이 가볼 곳이 아니라 다녀온 곳(1번)으로 잡혔다", "test": "QAButtonsTests/test04_FarPlannedPlaceIsNotVisited", "locale": "ko"},
+    {"feature": "일지 목록/달력 바꾸기", "what": "달력으로 한 번 바꾸면 전환 칸이 사라져 목록으로 돌아갈 수 없다", "test": "QACoreTests/test08_JournalListCalendarToggle", "locale": "ko"},
+    {"feature": "GPX로 내보내기", "what": "눌렀더니 설정만 닫히고 아무것도 뜨지 않았다", "test": "QAButtonsTests/test05_ExportShowsShareSheet", "locale": "ko"},
+    {"feature": "CSV로 내보내기", "what": "눌렀더니 설정만 닫히고 아무것도 뜨지 않았다", "test": "QAButtonsTests/test05_ExportShowsShareSheet", "locale": "ko"},
+    {"feature": "영어 일지 목록/달력 바꾸기", "what": "영어 일지에도 전환 칸이 없었다", "test": "QALocalizationTests/testEnglishScreens", "locale": "en-US"},
+    {"feature": "영어 방문 횟수 표기", "what": "'Visits 1 times' 로 나왔다", "test": "", "locale": "en-US"},
+    {"feature": "새로 생긴 것", "what": "이번 버전이 아닌 1.0.7 소식이 나왔다", "test": "", "locale": "ko"}
+  ]
+}
