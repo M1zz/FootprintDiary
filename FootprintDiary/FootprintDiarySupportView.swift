@@ -122,12 +122,6 @@ struct FootprintDiarySupportView: View {
                     .foregroundStyle(.primary)
                     NavigationLink(LeeoRoadmapText.entry) { RoadmapScreen() }
                     LeeoShareAppLink<FootprintDiarySpec>()
-                    if let first = PurchaseManager.shared.store.gifts.first, let last = PurchaseManager.shared.store.gifts.last {
-                        GiftLink(first: first, last: last, gifts: PurchaseManager.shared.store.gifts)
-                    }
-                    if let tipJar = FootprintDiarySpec.tipJar {
-                        LeeoTipJarLink<FootprintDiarySpec>(tipJar: tipJar)
-                    }
                     if devMode {
                         NavigationLink {
                             LeeoUsageStatsView<FootprintDiarySpec>()
@@ -261,8 +255,9 @@ struct FootprintDiarySupportView: View {
         }
     }
 
-    // MARK: 요금제
+    // MARK: 요금제와 응원
 
+    /// 요금제 · 응원 · 선물을 맨 위 한 칸에. 복원은 칸 끝에.
     private var planSection: some View {
         Section {
             HStack {
@@ -283,6 +278,12 @@ struct FootprintDiarySupportView: View {
             if purchases.hasSubscription {
                 Button("구독 관리") { managingSubscription = true }
             }
+            if let tipJar = FootprintDiarySpec.tipJar {
+                LeeoTipJarLink<FootprintDiarySpec>(tipJar: tipJar)
+            }
+            if let first = PurchaseManager.shared.store.gifts.first, let last = PurchaseManager.shared.store.gifts.last {
+                GiftLink(first: first, last: last, gifts: PurchaseManager.shared.store.gifts)
+            }
             Button("구매 복원") { Task { await purchases.restore() } }
                 .disabled(purchases.isWorking)
             if let message = purchases.failureMessage {
@@ -290,7 +291,7 @@ struct FootprintDiarySupportView: View {
                     .foregroundStyle(.secondary)
             }
         } header: {
-            Text("요금제")
+            Text(LeeoTipText.planSection)
         } footer: {
             Text("걸음 기록 · 지도 · 일기 · 아이클라우드 보관은 어느 칸이든 무료예요.")
         }
