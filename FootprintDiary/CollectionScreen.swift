@@ -335,7 +335,7 @@ struct CollectionScreen: View {
                         HStack(spacing: 12) {
                             Text("#\(visit.discoveryIndex)")
                                 .font(.caption.bold())
-                                .foregroundStyle(.orange)
+                                .foregroundStyle(Color("OrangeText"))
                                 .frame(width: 44, alignment: .leading)
                             VStack(alignment: .leading, spacing: 2) {
                                 Text(visit.displayName)

@@ -107,7 +107,7 @@ struct DiscoveryReviewView: View {
                 }
                 Text("\(visit.discoveryIndex)번째 발견")
                     .font(.title2.bold())
-                    .foregroundStyle(.orange)
+                    .foregroundStyle(Color("OrangeText"))
                 Text("처음 밟아 본 자리예요")
                     .font(.subheadline)
                     .foregroundStyle(.secondary)

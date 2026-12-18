@@ -293,7 +293,7 @@ struct PlaceDetailSheet: View {
                 if place.isDiscovered {
                     Text("\(place.discoveryIndex)번째 발견")
                         .font(.caption.bold())
-                        .foregroundStyle(.orange)
+                        .foregroundStyle(Color("OrangeText"))
                         .padding(.horizontal, 10)
                         .padding(.vertical, 4)
                         .background(Capsule().fill(Color.orange.opacity(0.15)))
@@ -313,7 +313,7 @@ struct PlaceDetailSheet: View {
                 if place.isFavorite {
                     Label("단골로 등록된 자리예요", systemImage: "star.fill")
                         .font(.caption)
-                        .foregroundStyle(.yellow)
+                        .foregroundStyle(Color("YellowText"))
                 }
 
                 Spacer()
