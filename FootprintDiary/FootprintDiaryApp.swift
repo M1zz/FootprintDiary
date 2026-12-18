@@ -55,6 +55,7 @@ struct FootprintDiaryApp: App {
                 )
             )
             CloudSync.isAttached = true
+            StoreRecovery.run(into: container, opened: StoreLocation.url, group: StoreLocation.groupURL)
         } catch {
             do {
                 container = try ModelContainer(
@@ -66,6 +67,7 @@ struct FootprintDiaryApp: App {
                     )
                 )
                 CloudSync.isAttached = false
+                StoreRecovery.run(into: container, opened: StoreLocation.url, group: StoreLocation.groupURL)
             } catch {
                 container = StoreFallback.memoryContainer(schema: schema, after: error)
                 CloudSync.isAttached = false
