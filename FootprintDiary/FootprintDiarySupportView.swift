@@ -104,6 +104,11 @@ struct FootprintDiarySupportView: View {
 
                 cloud
 
+                // 주말 아침, 안 가 본 길 알림 — 무료 (→ ComebackReminder.swift)
+                Section {
+                    ComebackReminderRows(title: "주말 아침 산책 알림")
+                }
+
                 WalkExportSection()
 
                 Section {

@@ -51,7 +51,7 @@ extension FootprintDiarySpec {
         .init(id: "lock.faceid", status: .planned,
               title: NSLocalizedString("Face ID 잠금", comment: "Roadmap item: Face ID lock"),
               detail: NSLocalizedString("Face ID나 Touch ID로 앱을 잠가 내가 걸은 곳과 일기를 지켜요.", comment: "Roadmap item detail: Face ID lock")),
-        .init(id: "notifications", status: .planned,
+        .init(id: "notifications", status: .building,
               title: NSLocalizedString("산책 알림", comment: "Roadmap item: notifications"),
               detail: NSLocalizedString("하루를 마칠 때 오늘 걸은 길을 알림으로 알려 줘요.", comment: "Roadmap item detail: notifications")),
         .init(id: "fold", status: .planned,

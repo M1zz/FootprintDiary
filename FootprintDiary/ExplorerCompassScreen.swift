@@ -296,6 +296,8 @@ struct ExplorerCompassScreen: View {
             let result = ExplorerCompass.read(at: center, walked: walked)
             await MainActor.run {
                 reading = result
+                // 주말 아침 알림이 '어느 쪽이 아직 얕은가'를 말하게 남겨 둔다.
+                ComebackReminder.remember(result)
                 isReading = false
             }
         }

@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import UserNotifications
 import SwiftData
 import AppIntents
 import LeeoKit
@@ -25,6 +26,8 @@ struct FootprintDiaryApp: App {
         // 페이월이 생긴 버전을 처음 켤 때, 이미 쓰던 사람이면 적어 둔다(Pro 평생 → PurchaseManager).
         // 안내 화면을 거치기 전, 아무것도 묻기 전에 한 번.
         ProEntitlement.noteUseBeforePaywall()
+        // 앱이 앞에 있을 때도 주말 아침 알림을 배너로 보인다 (→ ComebackReminder.swift).
+        UNUserNotificationCenter.current().delegate = ComebackReminderDelegate.shared
 
         // 걸음·스탬프·일기를 내 아이클라우드(개인 데이터베이스)에 함께 둔다.
         // 이 스키마의 모든 속성에 기본값이 있고 관계마다 짝이 있는 것은 그 조건을 맞추기
@@ -123,6 +126,8 @@ struct FootprintDiaryApp: App {
                 .task { await DiaryLibrary.reindex(container) }
                 .onChange(of: scenePhase) { _, phase in
                     if phase == .background { Task { await DiaryLibrary.reindex(container) } }
+                    // 주말 아침 알림을 나침반이 마지막으로 읽은 방위로 다시 쓴다 (→ ComebackReminder.swift).
+                    if phase == .background { ComebackReminder.refresh() }
                     if phase == .active { Task { await PurchaseManager.shared.refresh() } }
                 }
         }
