@@ -3388,9 +3388,21 @@
           }
         },
         "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld gange"
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld gang"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld gange"
+                }
+              }
+            }
           }
         },
         "de" : {
@@ -3400,33 +3412,93 @@
           }
         },
         "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld φορές"
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld φορά"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld φορές"
+                }
+              }
+            }
           }
         },
         "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld times"
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld time"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld times"
+                }
+              }
+            }
           }
         },
         "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld times"
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld time"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld times"
+                }
+              }
+            }
           }
         },
         "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld veces"
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld vez"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld veces"
+                }
+              }
+            }
           }
         },
         "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld kertaa"
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld kerta"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld kertaa"
+                }
+              }
+            }
           }
         },
         "fr" : {
@@ -3442,9 +3514,21 @@
           }
         },
         "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld volte"
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld volta"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld volte"
+                }
+              }
+            }
           }
         },
         "ja" : {
@@ -3460,9 +3544,21 @@
           }
         },
         "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld ganger"
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld gang"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld ganger"
+                }
+              }
+            }
           }
         },
         "nl" : {
@@ -3472,27 +3568,99 @@
           }
         },
         "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld razy"
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld raz"
+                }
+              },
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld razy"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld razy"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld razy"
+                }
+              }
+            }
           }
         },
         "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld vezes"
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld vez"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld vezes"
+                }
+              }
+            }
           }
         },
         "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld раз"
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld раз"
+                }
+              },
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld раза"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld раз"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld раза"
+                }
+              }
+            }
           }
         },
         "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld gånger"
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld gång"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld gånger"
+                }
+              }
+            }
           }
         },
         "th" : {
@@ -10794,154 +10962,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "開拓羅盤按鈕"
-          }
-        }
-      }
-    },
-    "개척 나침반, 그려지는 것 보기, 오늘의 발자취를 설정의 '모아 보기'에서 열 수 있어요." : {
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kompas průkopníka, Sledovat kreslení a Dnešní stopy otevřeš v Nastavení v části „Zobrazit vše“."
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pionerkompas, Se det blive tegnet og Dagens fodspor kan åbnes under „Se alt samlet“ i Indstillinger."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pionierkompass, „Zusehen, wie es gezeichnet wird“ und „Heutige Fußspuren“ öffnest du in den Einstellungen unter „Alles im Überblick“."
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Την Πυξίδα πρωτοπόρου, το «Δείτε πώς σχεδιάζεται» και τα Σημερινά αποτυπώματα μπορείτε να τα ανοίξετε από την «Προβολή όλων μαζί» στις Ρυθμίσεις."
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Open Pioneer Compass, Watch It Being Drawn and Today's Footprints from \"Browse\" in Settings."
-          }
-        },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Open Pioneer Compass, Watch It Being Drawn and Today's Footprints from \"Browse\" in Settings."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Abre Brújula de pioneros, Ver cómo se dibuja y Huellas de hoy desde «Ver todo junto» en Ajustes."
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pioneerin kompassin, piirtymisen katselun ja Päivän jalanjäljet voi avata Asetusten kohdasta ”Näytä kaikki yhdessä”."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ouvrez la Boussole des pionniers, Voir comment elle se dessine et Empreintes du jour depuis « Tout voir » dans les Réglages."
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kompas Perintis, Lihat Cara Digambar, dan Jejak Kaki Hari Ini bisa dibuka dari \"Lihat Semua Sekaligus\" di Pengaturan."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Apri Bussola dei pionieri, Guarda come si disegna e Impronte di oggi da «Vedi tutto insieme» nelle Impostazioni."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開拓コンパス、描かれる様子を見る、今日の足あとは、設定の「まとめて見る」から開けます。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "개척 나침반, 그려지는 것 보기, 오늘의 발자취를 설정의 '모아 보기'에서 열 수 있어요."
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pionerkompass, Se hvordan det tegnes og Dagens fotspor kan åpnes under «Se alt samlet» i Innstillinger."
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pionierskompas, Zien hoe het getekend wordt en Voetafdrukken van vandaag open je via ‘Alles samen bekijken’ in Instellingen."
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kompas pioniera, „Zobacz, jak powstaje” i „Dzisiejsze ślady” otworzysz w sekcji „Pokaż wszystko razem” w Ustawieniach."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Abra a Bússola dos pioneiros, Ver sendo desenhado e Pegadas de hoje em «Ver tudo junto», nos Ajustes."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "«Компас первопроходца», «Смотреть, как рисуется» и «Следы сегодня» открываются из раздела «Смотреть всё вместе» в настройках."
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pionjärkompass, Se hur den ritas och Dagens fotspår kan öppnas under ”Visa allt samlat” i Inställningar."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เปิดเข็มทิศนักบุกเบิก ดูการวาด และรอยเท้าวันนี้ได้จาก \"ดูรวม\" ในการตั้งค่า"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Öncü Pusulası, Çizilişini Gör ve Bugünün Ayak İzleri'ni Ayarlar'daki “Hepsini Birlikte Gör” bölümünden açabilirsin."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bạn có thể mở La bàn tiên phong, Xem cách được vẽ và Dấu chân hôm nay từ \"Xem gộp\" trong Cài đặt."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "开拓罗盘、查看绘制过程和今日足迹，都可以在设置的“汇总查看”中打开。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開拓羅盤、查看繪製過程和今日足跡，都可以在設定的「彙整檢視」中開啟。"
           }
         }
       }
@@ -30605,154 +30625,6 @@
         }
       }
     },
-    "단추가 무슨 일을 하는지 한 번씩 짚어 드려요." : {
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Jednou ti ukážeme, co které tlačítko dělá."
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vi viser én gang, hvad hver knap gør."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ein einmaliger Hinweis zeigt, was jeder Knopf macht."
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Σας δείχνουμε μία φορά τι κάνει κάθε κουμπί."
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "A one-time tip shows what each button does."
-          }
-        },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "A one-time tip shows what each button does."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Te explicamos una vez qué hace cada botón."
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kerromme kerran, mitä kukin painike tekee."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Une petite explication de chaque bouton, une seule fois."
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Setiap tombol dijelaskan sekali apa fungsinya."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ti spieghiamo una volta cosa fa ogni pulsante."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ボタンの役割を一度ずつご案内します。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "단추가 무슨 일을 하는지 한 번씩 짚어 드려요."
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vi viser én gang hva hver knapp gjør."
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "We laten één keer zien wat elke knop doet."
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Raz pokażemy, do czego służy każdy przycisk."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mostramos uma vez o que cada botão faz."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Один раз покажем, что делает каждая кнопка."
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vi visar en gång vad varje knapp gör."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "จะบอกให้รู้ทีละปุ่มว่าแต่ละปุ่มทำอะไร"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Her düğmenin ne işe yaradığını bir kez gösteririz."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mỗi nút sẽ được giải thích một lần xem nó làm gì."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "每个按钮的作用都会提示一次。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "每個按鈕的作用都會提示一次。"
-          }
-        }
-      }
-    },
     "단풍" : {
       "comment" : "Stamp name: a kind of place/thing a walker marks on their map (short label under an icon)",
       "extractionState" : "manual",
@@ -47296,154 +47168,6 @@
         }
       }
     },
-    "산과 나무, 물결을 그려 넣은 지도로 바꿔 볼 수 있어요. 걸은 자리에는 숲 사이로 오솔길이 트여요." : {
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Můžeš přepnout na mapu s nakreslenými horami, stromy a vlnami. Kudy jsi chodil, tam se lesem otevřou pěšiny."
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Du kan skifte til et kort tegnet med bjerge, træer og vand. Hvor du har gået, åbner der sig en sti gennem skoven."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wechsle zu einer Karte mit Bergen, Bäumen und Wasser. Wo du gegangen bist, öffnen sich Pfade durch den Wald."
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Μπορείτε να αλλάξετε σε χάρτη με ζωγραφισμένα βουνά, δέντρα και νερά. Όπου περπατήσατε, ανοίγουν μονοπάτια μέσα στο δάσος."
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Switch to a map drawn with mountains, trees and water. Where you've walked, trails open up through the forest."
-          }
-        },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Switch to a map drawn with mountains, trees and water. Where you've walked, trails open up through the forest."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cambia a un mapa dibujado con montañas, árboles y olas. Donde caminaste se abre un sendero entre el bosque."
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Voit vaihtaa karttaan, johon on piirretty vuoria, puita ja vettä. Kulkemiisi paikkoihin aukeaa polku metsän läpi."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Passez à une carte dessinée de montagnes, d’arbres et de vagues. Là où vous avez marché, un sentier s’ouvre entre les arbres."
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kamu bisa beralih ke peta bergambar gunung, pohon, dan air. Di tempat yang kamu lalui, jalan setapak terbuka di antara hutan."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Passa a una mappa disegnata con montagne, alberi e onde. Dove hai camminato si apre un sentiero tra gli alberi."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "山や木、水の流れを描き込んだ地図に切り替えられます。歩いた場所には、森の間に小道が開けます。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "산과 나무, 물결을 그려 넣은 지도로 바꿔 볼 수 있어요. 걸은 자리에는 숲 사이로 오솔길이 트여요."
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Du kan bytte til et kart tegnet med fjell, trær og vann. Der du har gått, åpner det seg en sti gjennom skogen."
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kies een kaart met getekende bergen, bomen en water. Waar je liep, ontstaan paadjes door het bos."
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Możesz przełączyć się na mapę z narysowanymi górami, drzewami i falami. Tam, gdzie chodziłeś, przez las prowadzą ścieżki."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mude para um mapa desenhado com montanhas, árvores e ondas. Onde você andou, trilhas se abrem pela floresta."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Можно переключиться на карту с нарисованными горами, деревьями и волнами. Там, где вы ходили, сквозь лес пролегают тропинки."
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Byt till en karta med ritade berg, träd och vatten. Där du gått öppnar sig stigar genom skogen."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เปลี่ยนเป็นแผนที่ที่วาดภูเขา ต้นไม้ และสายน้ำลงไปได้ ที่ที่คุณเดินจะมีทางเดินเล็กๆ เปิดขึ้นท่ามกลางป่า"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dağlar, ağaçlar ve dalgalar çizilmiş bir haritaya geçebilirsin. Yürüdüğün yerlerde ormanın içinden patikalar açılır."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bạn có thể đổi sang bản đồ vẽ núi, cây và sóng nước. Ở nơi bạn đã đi, lối mòn sẽ mở ra giữa rừng."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "可以换成画有山、树和水波的地图。走过的地方，会在林间开出小径。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "可以換成畫有山、樹和水波的地圖。走過的地方，會在林間開出小徑。"
-          }
-        }
-      }
-    },
     "산책 알림" : {
       "comment" : "Roadmap item: notifications",
       "localizations" : {
@@ -49373,154 +49097,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在設定中開啟權限"
-          }
-        }
-      }
-    },
-    "설정에서 바로 열기" : {
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Otevřít přímo z Nastavení"
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Åbn direkte fra Indstillinger"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Direkt aus den Einstellungen öffnen"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Άνοιγμα από τις Ρυθμίσεις"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Open Right from Settings"
-          }
-        },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Open Right from Settings"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Abrir desde Ajustes"
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Avaa suoraan Asetuksista"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ouvrir depuis les Réglages"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Buka Langsung dari Pengaturan"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Apri dalle Impostazioni"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "設定からすぐ開く"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "설정에서 바로 열기"
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Åpne direkte fra Innstillinger"
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Direct openen via Instellingen"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Otwieraj wprost z Ustawień"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Abra direto dos Ajustes"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Открывайте прямо из настроек"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Öppna direkt från Inställningar"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เปิดจากการตั้งค่าได้ทันที"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Doğrudan Ayarlar'dan Aç"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mở ngay từ Cài đặt"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "从设置直接打开"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "從設定直接開啟"
           }
         }
       }
@@ -53696,154 +53272,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "鞋店"
-          }
-        }
-      }
-    },
-    "신호에 걸려 서 있던 차가 산책길로 남던 것을 고쳤어요." : {
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Opravili jsme, že se auto stojící na semaforu zaznamenalo jako procházka."
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vi har rettet en fejl, hvor en bil, der holdt for rødt, blev gemt som en gåtur."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Behoben: Autos, die an der Ampel warteten, wurden als Spaziergang gespeichert."
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Διορθώθηκε το αυτοκίνητο που περίμενε σε φανάρι και καταγραφόταν ως βόλτα."
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fixed an issue where cars waiting at traffic lights were saved as walks."
-          }
-        },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fixed an issue where cars waiting at traffic lights were saved as walks."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Corregido: un coche parado en un semáforo ya no se guarda como paseo."
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Korjasimme virheen, jossa liikennevaloissa seissyt auto jäi kävelyreitiksi."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Correction : une voiture arrêtée au feu ne laisse plus de trace de balade."
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Memperbaiki mobil yang berhenti di lampu merah tercatat sebagai jalur jalan kaki."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Corretto: un’auto ferma al semaforo non viene più registrata come passeggiata."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "信号待ちで止まっていた車が散歩道として残っていた問題を直しました。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "신호에 걸려 서 있던 차가 산책길로 남던 것을 고쳤어요."
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vi har rettet en feil der en bil som sto for rødt lys, ble lagret som en gåtur."
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Opgelost: een auto die voor rood stond, werd als wandeling vastgelegd."
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Naprawiliśmy błąd, przez który postój auta na światłach zapisywał się jako spacer."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Corrigimos o problema em que um carro parado no semáforo virava caminhada."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Исправлено: остановка машины на светофоре больше не записывается как прогулка."
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Åtgärdat att en bil som stod vid rödljus sparades som promenad."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "แก้ปัญหาที่รถซึ่งจอดติดไฟแดงถูกบันทึกเป็นทางเดินเล่น"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kırmızı ışıkta bekleyen arabanın yürüyüş olarak kaydedilmesi düzeltildi."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Đã sửa lỗi xe dừng đèn đỏ bị lưu thành đường dạo bộ."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "修复了等红灯时停着的车被记成散步路线的问题。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "修正了等紅燈時停著的車被記成散步路線的問題。"
           }
         }
       }
@@ -75814,154 +75242,6 @@
         }
       }
     },
-    "이번 주, 이번 달, 올해처럼 기간을 골라 그때 걸은 길과 도장만 볼 수 있어요." : {
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vyber období, třeba tento týden, měsíc nebo rok, a uvidíš jen cesty a razítka z té doby."
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vælg en periode som denne uge, måned eller år, og se kun veje og stempler fra den tid."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wähle einen Zeitraum wie diese Woche, diesen Monat oder dieses Jahr und sieh nur die Wege und Stempel aus dieser Zeit."
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Επιλέξτε περίοδο, όπως αυτή την εβδομάδα, τον μήνα ή φέτος, και δείτε μόνο τις διαδρομές και τις σφραγίδες της."
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pick a period like this week, this month or this year to see only the paths and stamps from that time."
-          }
-        },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pick a period like this week, this month or this year to see only the paths and stamps from that time."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Elige un periodo, como esta semana, este mes o este año, y ve solo los caminos y sellos de entonces."
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Valitse jakso, kuten tämä viikko, kuukausi tai vuosi, ja näe vain silloin kävellyt tiet ja leimat."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Choisissez une période, comme cette semaine, ce mois-ci ou cette année, pour ne voir que les chemins et tampons de ce moment-là."
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pilih periode seperti minggu ini, bulan ini, atau tahun ini untuk melihat jalan yang kamu lalui dan stempel pada periode itu saja."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Scegli un periodo, come questa settimana, questo mese o quest’anno, e vedi solo i percorsi e i timbri di quel momento."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "今週、今月、今年のように期間を選んで、その間に歩いた道とスタンプだけを見られます。"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "이번 주, 이번 달, 올해처럼 기간을 골라 그때 걸은 길과 도장만 볼 수 있어요."
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Velg en periode som denne uken, måneden eller året, og se bare veiene og stemplene fra den tiden."
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kies een periode zoals deze week, deze maand of dit jaar en zie alleen de wegen en stempels van toen."
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wybierz okres, np. ten tydzień, miesiąc lub rok, i zobacz tylko drogi i pieczątki z tego czasu."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Escolha um período, como esta semana, este mês ou este ano, e veja só os caminhos e carimbos dessa época."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Выберите период — эта неделя, месяц или год — и смотрите только пути и штампы за это время."
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Välj en period, som den här veckan, månaden eller året, och se bara vägarna du gick och stämplarna du satte då."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เลือกช่วงเวลา เช่น สัปดาห์นี้ เดือนนี้ ปีนี้ แล้วดูเฉพาะเส้นทางที่เดินและตราประทับในช่วงนั้น"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bu hafta, bu ay, bu yıl gibi bir dönem seçip yalnızca o dönemde yürüdüğün yolları ve damgaları görebilirsin."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chọn khoảng thời gian như tuần này, tháng này, năm nay để chỉ xem đường đã đi và con dấu trong khoảng đó."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "选择本周、本月、今年等时间段，只看那段时间走过的路和盖下的图章。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "選擇本週、本月、今年等期間，只看那段期間走過的路和蓋下的印章。"
-          }
-        }
-      }
-    },
     "이전 달" : {
       "localizations" : {
         "cs" : {
@@ -92171,154 +91451,6 @@
         }
       }
     },
-    "차 안에서 멈춘 자리는 그리지 않아요" : {
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Místa, kde stálo auto, se nekreslí"
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Stop i bil tegnes ikke"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Stopps im Auto werden nicht gezeichnet"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Οι στάσεις μέσα σε όχημα δεν σχεδιάζονται"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Stops in a Car Aren't Drawn"
-          }
-        },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Stops in a Car Aren't Drawn"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ya no se dibujan las paradas en coche"
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pysähdyksiä autossa ei piirretä"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Les arrêts en voiture ne sont plus dessinés"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Titik Berhenti di Mobil Tidak Digambar"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Le soste in auto non vengono più disegnate"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "車内で止まった場所は描きません"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "차 안에서 멈춘 자리는 그리지 않아요"
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Stopp i bil tegnes ikke"
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Stilstaan in de auto wordt niet getekend"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Postoje w aucie nie są rysowane"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Paradas dentro do carro não são desenhadas"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Остановки в машине не рисуются"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Platser där bilen stod still ritas inte"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ไม่วาดจุดที่หยุดอยู่ในรถ"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Araç içinde durulan yerler çizilmez"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Không vẽ chỗ dừng khi ở trong xe"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "不再画出车内停下的位置"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "不再畫出車內停下的位置"
-          }
-        }
-      }
-    },
     "차·자전거로 판정됐어요" : {
       "localizations" : {
         "cs" : {
@@ -94411,154 +93543,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "這是你第一次踏足的地方"
-          }
-        }
-      }
-    },
-    "처음 보는 단추에 작은 안내" : {
-      "localizations" : {
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Malé nápovědy u nových tlačítek"
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Små tips til nye knapper"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kurze Hinweise zu neuen Knöpfen"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Μικρές συμβουλές για νέα κουμπιά"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Quick Tips for New Buttons"
-          }
-        },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Quick Tips for New Buttons"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ayuda para los botones nuevos"
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pieni opastus uusille painikkeille"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Une aide pour les nouveaux boutons"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Petunjuk Kecil untuk Tombol Baru"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Un aiuto per i pulsanti nuovi"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "はじめてのボタンにちょっとした案内"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "처음 보는 단추에 작은 안내"
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Små tips om nye knapper"
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Korte uitleg bij nieuwe knoppen"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wskazówki przy nowych przyciskach"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dicas para botões novos"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Подсказки для новых кнопок"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Små tips för nya knappar"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "คำแนะนำสั้นๆ สำหรับปุ่มที่เพิ่งเห็น"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Yeni düğmelerde küçük ipuçları"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gợi ý nhỏ cho nút mới thấy"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "新按钮附上小提示"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "新按鈕附上小提示"
           }
         }
       }
@@ -120636,6 +119620,450 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "地圖上還有空白。去沒走過的路上繞一圈吧。"
+          }
+        }
+      }
+    },
+    "설정에서 켜 두면 토 · 일 아침에 아직 안 가 본 쪽으로 걸어 보자고 알려 드려요." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zapněte v nastavení a v sobotu a v neděli ráno vás pozveme na procházku tam, kde jste ještě nebyli."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slå det til i indstillingerne, så foreslår vi lørdag og søndag morgen en tur derhen, hvor du ikke har gået endnu."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In den Einstellungen aktivieren, dann erinnert dich die App samstags und sonntags morgens an Wege, die du noch nicht gegangen bist."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ενεργοποιήστε την στις ρυθμίσεις και τα πρωινά του Σαββατοκύριακου θα σας προτείνουμε βόλτα προς μέρη που δεν έχετε πάει ακόμα."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turn it on in Settings for a nudge on Saturday and Sunday mornings toward places you haven’t walked yet."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turn it on in Settings for a nudge on Saturday and Sunday mornings towards places you haven’t walked yet."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Actívalo en Ajustes y los sábados y domingos por la mañana te animaremos a pasear hacia donde aún no has ido."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ota käyttöön asetuksista, niin lauantai- ja sunnuntaiaamuisin ehdotamme kävelyä suuntaan, jossa et ole vielä käynyt."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activez-le dans les réglages pour être invité, le samedi et le dimanche matin, à marcher là où vous n’êtes pas encore allé."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktifkan di Pengaturan, dan setiap Sabtu dan Minggu pagi Anda akan diajak berjalan ke arah yang belum pernah dilalui."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Attivalo nelle impostazioni: il sabato e la domenica mattina ti inviteremo a camminare dove non sei ancora stato."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "設定でオンにすると、土日の朝に、まだ歩いていない方へのお散歩をお知らせします。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "설정에서 켜 두면 토 · 일 아침에 아직 안 가 본 쪽으로 걸어 보자고 알려 드려요."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slå det på i innstillingene, så foreslår vi lørdag og søndag morgen en tur dit du ikke har gått ennå."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zet dit aan in de instellingen en we stellen op zaterdag- en zondagochtend een wandeling voor naar plekken waar je nog niet bent geweest."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Włącz w ustawieniach, a w soboty i niedziele rano zaproponujemy spacer tam, gdzie jeszcze nie byłeś."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ative nos Ajustes e, nas manhãs de sábado e domingo, sugerimos caminhar para onde você ainda não foi."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Включите в настройках, и утром в субботу и воскресенье мы предложим прогуляться туда, где вы ещё не были."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slå på det i inställningarna så föreslår vi på lördags- och söndagsmorgnar en promenad dit du inte har gått än."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดไว้ในการตั้งค่า แล้วเช้าวันเสาร์และอาทิตย์เราจะชวนคุณเดินไปทางที่ยังไม่เคยไป"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ayarlardan açın; cumartesi ve pazar sabahları henüz yürümediğiniz yönlere doğru yürüyüş önerelim."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bật trong Cài đặt, sáng thứ Bảy và Chủ nhật bạn sẽ được nhắc đi dạo về hướng chưa từng đến."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在设置中开启后，周六、周日早上会提醒你去还没走过的方向散步。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在設定中開啟後，週六、週日早上會提醒你往還沒走過的方向散步。"
+          }
+        }
+      }
+    },
+    "Siri로 산책 기록을 켜고 끌 수 있어요" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Záznam procházky zapnete a vypnete přes Siri"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start og stop gåturs-optagelse med Siri"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spaziergänge per Siri aufzeichnen und beenden"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ξεκινήστε και σταματήστε την καταγραφή βόλτας με Siri"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start and stop walk tracking with Siri"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start and stop walk tracking with Siri"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inicia y detén el registro de paseos con Siri"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Käynnistä ja lopeta kävelyn tallennus Sirillä"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lancez et arrêtez l'enregistrement de balade avec Siri"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mulai dan hentikan rekam jalan kaki lewat Siri"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Avvia e ferma la registrazione delle passeggiate con Siri"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Siriで散歩の記録をオン・オフできます"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Siri로 산책 기록을 켜고 끌 수 있어요"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start og stopp turopptak med Siri"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start en stop het vastleggen van wandelingen met Siri"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Włączaj i wyłączaj zapis spaceru przez Siri"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inicie e pare o registro de caminhada com a Siri"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Включайте и выключайте запись прогулки через Siri"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Starta och stoppa promenadinspelning med Siri"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดและปิดการบันทึกการเดินด้วย Siri ได้"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yürüyüş kaydını Siri ile başlatıp durdurun"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bật và tắt ghi lại đi bộ bằng Siri"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可以用 Siri 开始或停止散步记录"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可以用 Siri 開始或停止散步記錄"
+          }
+        }
+      }
+    },
+    "오늘 걸은 거리를 Siri에게 물어볼 수 있어요" : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zeptejte se Siri, kolik jste dnes ušli"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spørg Siri, hvor langt du har gået i dag"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Frag Siri, wie weit du heute gelaufen bist"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ρωτήστε το Siri πόσο περπατήσατε σήμερα"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ask Siri how far you walked today"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ask Siri how far you've walked today"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pregunta a Siri cuánto caminaste hoy"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kysy Siriltä, kuinka pitkälle kävelit tänään"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Demandez à Siri la distance marchée aujourd'hui"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tanya Siri seberapa jauh kamu berjalan hari ini"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chiedi a Siri quanto hai camminato oggi"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "今日歩いた距離をSiriに聞けます"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "오늘 걸은 거리를 Siri에게 물어볼 수 있어요"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spør Siri hvor langt du har gått i dag"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vraag Siri hoe ver je vandaag hebt gelopen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zapytaj Siri, ile dziś przeszedłeś"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pergunte à Siri quanto você andou hoje"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Спросите Siri, сколько вы прошли сегодня"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fråga Siri hur långt du har gått i dag"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ถาม Siri ได้ว่าวันนี้เดินไปไกลแค่ไหน"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bugün ne kadar yürüdüğünüzü Siri'ye sorun"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hỏi Siri hôm nay bạn đã đi bao xa"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可以问 Siri 今天走了多远"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可以問 Siri 今天走了多遠"
           }
         }
       }

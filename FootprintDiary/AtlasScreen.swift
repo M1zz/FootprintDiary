@@ -315,11 +315,15 @@ struct AtlasScreen: View {
 
     /// 이 좌표를 걸어 본 적이 있는지.
     ///
-    /// 아직 한 걸음도 그려지지 않았으면 묻지 않는다. 그때는 어디를 찍든 '안 가본 곳'이
-    /// 되는데, 앱을 처음 켠 날 지금 선 자리를 짚은 것까지 가볼 곳으로 남으면
-    /// 시작부터 지도가 거짓말을 한다.
+    /// 지금 선 자리는 걸음이 아직 안 그려졌어도 와 본 자리다. 앱을 처음 켠 날 지금 선 자리를
+    /// 짚은 것까지 가볼 곳으로 남으면 시작부터 지도가 거짓말을 한다.
+    /// 걸음을 아직 셈하는 중이거나, 걸음도 지금 자리도 모르면 가릴 수 없으니 묻지 않는다.
     private func hasBeenThere(_ coordinate: CLLocationCoordinate2D) -> Bool {
-        guard !state.ground.isEmpty else { return true }
+        let here = locationManager.currentLocation
+        if let here, here.distance(from: CLLocation(latitude: coordinate.latitude, longitude: coordinate.longitude)) <= MapStamp.visitRadius {
+            return true
+        }
+        guard state.isReady, here != nil || !state.ground.isEmpty else { return true }
         return state.ground.hasBeen(at: coordinate)
     }
 

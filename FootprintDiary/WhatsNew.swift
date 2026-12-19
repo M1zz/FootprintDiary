@@ -16,7 +16,7 @@ import SwiftUI
 
 enum WhatsNew {
     /// 이 장이 말하는 판. 내용을 고치면 이 값도 올려야 이미 본 사람에게 다시 뜬다.
-    static let version = "1.0.7"
+    static let version = "2026.51.1"
 
     /// 마지막으로 본 판
     static let seenKey = "footprint.whatsNewSeen"
@@ -30,29 +30,19 @@ enum WhatsNew {
 
     static let items: [Item] = [
         Item(
-            symbol: "mountain.2",
-            title: String(localized: "그림지도"),
-            detail: String(localized: "산과 나무, 물결을 그려 넣은 지도로 바꿔 볼 수 있어요. 걸은 자리에는 숲 사이로 오솔길이 트여요.")
+            symbol: "bell",
+            title: String(localized: "주말 아침 산책 알림"),
+            detail: String(localized: "설정에서 켜 두면 토 · 일 아침에 아직 안 가 본 쪽으로 걸어 보자고 알려 드려요.")
         ),
         Item(
-            symbol: "calendar",
-            title: String(localized: "기간으로 좁혀 보기"),
-            detail: String(localized: "이번 주, 이번 달, 올해처럼 기간을 골라 그때 걸은 길과 도장만 볼 수 있어요.")
+            symbol: "mic",
+            title: String(localized: "Siri로 산책 기록을 켜고 끌 수 있어요"),
+            detail: String(localized: "오늘 걸은 거리를 Siri에게 물어볼 수 있어요")
         ),
         Item(
-            symbol: "square.grid.2x2",
-            title: String(localized: "설정에서 바로 열기"),
-            detail: String(localized: "개척 나침반, 그려지는 것 보기, 오늘의 발자취를 설정의 '모아 보기'에서 열 수 있어요.")
-        ),
-        Item(
-            symbol: "car",
-            title: String(localized: "차 안에서 멈춘 자리는 그리지 않아요"),
-            detail: String(localized: "신호에 걸려 서 있던 차가 산책길로 남던 것을 고쳤어요.")
-        ),
-        Item(
-            symbol: "lightbulb",
-            title: String(localized: "처음 보는 단추에 작은 안내"),
-            detail: String(localized: "단추가 무슨 일을 하는지 한 번씩 짚어 드려요.")
+            symbol: "square.and.arrow.up",
+            title: String(localized: "내 기록 내보내기"),
+            detail: String(localized: "GPX는 걸은 길과 찍은 도장을 다른 지도 앱에서 열어요. CSV는 받은 위치를 표로 담아요.")
         ),
     ]
 

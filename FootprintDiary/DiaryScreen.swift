@@ -221,8 +221,12 @@ struct DiaryScreen: View {
     }
 
     private var calendarBody: some View {
-        WalkCalendarScreen(entries: feed.entries, stampsByDay: stampsByDay) { day in
-            pickedDay = calendar.startOfDay(for: day)
+        // 스크롤 안에 둔다. 스크롤이 없으면 큰 제목만 남고 막대 가운데의 '목록 | 달력' 칸이 사라져
+        // 목록으로 돌아갈 길이 없어진다.
+        ScrollView {
+            WalkCalendarScreen(entries: feed.entries, stampsByDay: stampsByDay) { day in
+                pickedDay = calendar.startOfDay(for: day)
+            }
         }
         // 달력을 열어 본 것 자체를 센다. 화면을 새로 만들 때 가장 알고 싶은 것이
         // '이걸 아예 안 쓰는가'인데, 그 답은 이 한 줄로만 나온다.

@@ -108,10 +108,28 @@ enum WalkExport {
 
 // MARK: - 설정의 한 칸
 
-/// 설정 ▸ 내 기록 내보내기. 고른 형식으로 파일을 만들어 공유 시트에 넘긴다.
+/// 설정 ▸ 내 기록 내보내기.
 struct WalkExportSection: View {
+    var body: some View {
+        Section {
+            ForEach(WalkExport.Format.allCases) { WalkExportRow(format: $0) }
+        } header: {
+            Text("내 기록 내보내기")
+        } footer: {
+            Text("GPX는 걸은 길과 찍은 도장을 다른 지도 앱에서 열어요. CSV는 받은 위치를 표로 담아요.")
+        }
+    }
+}
+
+/// 누르면 파일을 만들어 공유 시트에 넘기는 한 줄.
+///
+/// 시트와 알림은 줄에 단다. Section 에 달면 그 안의 줄마다 하나씩 붙어, 여럿이 한꺼번에 뜨려다
+/// 공유 시트는 안 뜨고 설정만 닫힌다.
+private struct WalkExportRow: View {
+    let format: WalkExport.Format
+
     @Environment(\.modelContext) private var modelContext
-    @State private var working: WalkExport.Format?
+    @State private var isWorking = false
     @State private var file: ExportedFile?
     @State private var failure: String?
 
@@ -121,25 +139,15 @@ struct WalkExportSection: View {
     }
 
     var body: some View {
-        Section {
-            ForEach(WalkExport.Format.allCases) { format in
-                Button {
-                    export(format)
-                } label: {
-                    HStack {
-                        Label(format.title, systemImage: format.symbol)
-                        Spacer()
-                        if working == format { ProgressView() }
-                    }
-                }
-                .foregroundStyle(.primary)
-                .disabled(working != nil)
+        Button(action: export) {
+            HStack {
+                Label(format.title, systemImage: format.symbol)
+                Spacer()
+                if isWorking { ProgressView() }
             }
-        } header: {
-            Text("내 기록 내보내기")
-        } footer: {
-            Text("GPX는 걸은 길과 찍은 도장을 다른 지도 앱에서 열어요. CSV는 받은 위치를 표로 담아요.")
         }
+        .foregroundStyle(.primary)
+        .disabled(isWorking)
         .sheet(item: $file) { file in
             ShareSheet(items: [file.url])
         }
@@ -151,8 +159,8 @@ struct WalkExportSection: View {
         }
     }
 
-    private func export(_ format: WalkExport.Format) {
-        working = format
+    private func export() {
+        isWorking = true
         let container = modelContext.container
         Task {
             do {
@@ -160,7 +168,7 @@ struct WalkExportSection: View {
             } catch {
                 failure = error.localizedDescription
             }
-            working = nil
+            isWorking = false
         }
     }
 }
