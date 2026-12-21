@@ -283,6 +283,8 @@ struct FootprintDiarySupportView: View {
             if purchases.hasSubscription {
                 Button("구독 관리") { managingSubscription = true }
             }
+            // 내 회원 카드 — 등급(요금제 · 응원)이 있을 때만 선다
+            LeeoMemberCardRow<FootprintDiarySpec>()
             if let tipJar = FootprintDiarySpec.tipJar {
                 LeeoTipJarLink<FootprintDiarySpec>(tipJar: tipJar)
             }

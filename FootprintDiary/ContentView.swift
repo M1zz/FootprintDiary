@@ -37,6 +37,8 @@ struct ContentView: View {
                     hasOnboarded = true
                 }
                 .foldConfined()
+                // 화면을 갈아 끼우는 온보딩은 LeeoKit 이 알아채지 못한다 — 이번 실행에는 리뷰 · 응원 같은 물음을 띄우지 않는다.
+                .onAppear { LeeoPromptStage.shared.quietAsks() }
             }
         }
         // 시트 · 알림창이 접힌 선을 비킨다. 접혀 있으면 아무것도 바뀌지 않는다.
