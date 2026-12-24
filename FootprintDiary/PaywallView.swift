@@ -516,3 +516,16 @@ private struct PaywallCard: ViewModifier {
 private extension View {
     func paywallCard() -> some View { modifier(PaywallCard()) }
 }
+
+// MARK: - 회원 카드 화면에 넘길 지금 요금제 (→ LeeoPlanLink)
+
+extension ProTier {
+    /// 무료면 nil. 새로 열린 것부터, 아래 칸에서 열린 것까지 적는다.
+    var plan: LeeoPlan? {
+        guard self > .free else { return nil }
+        return LeeoPlan(id: self == .pro ? "pro" : "plus", name: self == .pro ? "Pro" : "Plus",
+                        features: Self.allCases.reversed().filter { $0 <= self }
+                            .flatMap(ProFeature.opened(by:))
+                            .map { .init(icon: $0.systemImage, title: $0.title, detail: $0.note) })
+    }
+}
