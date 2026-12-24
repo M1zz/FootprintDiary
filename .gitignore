@@ -19,3 +19,5 @@ xcuserdata/
 
 # macOS
 .DS_Store
+__pycache__/
+*.xcresult
