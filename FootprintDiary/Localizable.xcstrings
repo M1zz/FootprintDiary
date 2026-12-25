@@ -69089,7 +69089,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "움직임 줄이기"
+            "value" : "동작 줄이기"
           }
         },
         "nb" : {
@@ -69238,7 +69238,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "움직임 줄이기를 켜면 지도와 화면 효과가 차분해져요."
+            "value" : "동작 줄이기를 켜면 지도와 화면 효과가 차분해져요."
           }
         },
         "nb" : {
