@@ -180,7 +180,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld件"
+            "value" : "%lldか所"
           }
         },
         "ko" : {
@@ -578,7 +578,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Yürünen %@"
+            "value" : "Yürünen mesafe %@"
           }
         },
         "vi" : {
@@ -1400,7 +1400,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jalan yang Ditarik Hari Ini"
+            "value" : "Jalur Hari Ini"
           }
         },
         "it" : {
@@ -1536,7 +1536,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Näyttää tämän päivän matkan lukitusnäytöllä."
+            "value" : "Näyttää tämän päivän matkan lukitulla näytöllä."
           }
         },
         "fr" : {
@@ -1572,13 +1572,13 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Viser dagens distanse på låseskjermen."
+            "value" : "Viser dagens distanse på låst skjerm."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toont op het toegangsscherm hoe ver je vandaag tekende."
+            "value" : "Toont de lengte van de weg van vandaag op het toegangsscherm."
           }
         },
         "pl" : {
@@ -1614,7 +1614,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bugün çizdiğin yolun uzunluğunu kilit ekranında gösterir."
+            "value" : "Bugün çizdiğin yolun uzunluğunu Kilitli Ekran'da gösterir."
           }
         },
         "vi" : {
@@ -1840,7 +1840,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "初めて %lld件"
+            "value" : "はじめて %lldか所"
           }
         },
         "ko" : {
@@ -2090,7 +2090,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "İlk Kez Basılan Yerler"
+            "value" : "Yeni Yerler"
           }
         },
         "vi" : {
@@ -2316,7 +2316,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "はじめて歩いた場所 %lld件"
+            "value" : "はじめて歩いた場所 %lldか所"
           }
         },
         "ko" : {
@@ -2482,7 +2482,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Abrir con Pro"
+            "value" : "Desbloquear con Pro"
           }
         },
         "fi" : {
@@ -2572,7 +2572,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mở bằng Pro"
+            "value" : "Mở khóa bằng Pro"
           }
         },
         "zh-Hans" : {
@@ -2714,7 +2714,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Widget'lar Buktu Buktu Pro ile açılır"
+            "value" : "Araç takımları Buktu Buktu Pro ile açılır"
           }
         },
         "vi" : {

@@ -178,13 +178,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "用于拍下当地的照片，并把拍到的物体抠出来，做成可放在地图上的贴纸，因此需要使用相机。"
+            "value" : "需要使用相机来拍下那个地方的照片，并把拍到的东西抠出来，做成可放在地图上的贴纸。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "用於拍下當地的照片，並把拍到的物體去背，製作可放在地圖上的貼圖，因此需要使用相機。"
+            "value" : "用於拍下當地的照片，並把拍到的物體去背，製作可放在地圖上的貼紙，因此需要使用相機。"
           }
         },
         "es" : {
@@ -202,7 +202,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "L’appareil photo sert à garder une photo du lieu et à détourer ce que vous photographiez pour en faire un sticker à poser sur la carte."
+            "value" : "L’appareil photo sert à garder une photo du lieu et à détourer ce que vous photographiez pour en faire un autocollant à poser sur la carte."
           }
         },
         "it" : {
@@ -268,7 +268,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kameraet brukes til å arkivere et bilde av stedet og klippe ut det du fotograferer som et klistremerke til kartet."
+            "value" : "Kameraet brukes til å ta vare på et bilde av stedet og klippe ut det du fotograferer, som et klistremerke til kartet."
           }
         },
         "nl" : {
@@ -292,7 +292,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kamera, yerin fotoğrafını kaydetmek ve çektiğin nesneyi haritaya koyabileceğin bir çıkartmaya dönüştürmek için kullanılır."
+            "value" : "Kamera, bulunduğun yerin fotoğrafını kaydetmek ve çektiğin nesneyi haritaya koyabileceğin bir çıkartmaya dönüştürmek için kullanılır."
           }
         }
       }
@@ -646,13 +646,13 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Les données de mouvement servent à vérifier si vous vous êtes déplacé en marchant ou en courant, afin de ne pas enregistrer les trajets en véhicule."
+            "value" : "Les données de mouvement servent à vérifier si le déplacement se fait en marchant ou en courant, afin de ne pas enregistrer les trajets en véhicule."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Usa i dati di movimento per capire se ti sei spostato a piedi o correndo, così da non registrare gli spostamenti in veicolo."
+            "value" : "Usa i dati di movimento per capire se ti sposti a piedi o di corsa, così da non registrare gli spostamenti in veicolo."
           }
         },
         "pt-BR" : {
@@ -682,13 +682,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Údaje o pohybu slouží ke zjištění, zda ses pohyboval pěšky nebo během, aby se nezaznamenávaly jízdy vozidlem."
+            "value" : "Údaje o pohybu slouží ke zjištění, zda šlo o chůzi nebo běh, aby se nezaznamenávaly jízdy vozidlem."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bevægelsesdata bruges til at se, om du bevægede dig til fods eller løbende, så færd i køretøj ikke registreres."
+            "value" : "Bevægelsesdata bruges til at se, om du bevægede dig til fods eller løbende, så ture i køretøj ikke registreres."
           }
         },
         "el" : {
@@ -700,7 +700,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Liiketietoja käytetään tunnistamaan, liikuitko kävellen vai juosten, jotta ajoneuvolla kuljettuja matkoja ei tallenneta."
+            "value" : "Liiketietojen avulla tunnistetaan, kuljitko jalan (kävellen tai juosten), jotta ajoneuvolla kuljettuja matkoja ei tallenneta."
           }
         },
         "id" : {
@@ -712,7 +712,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bevegelsesdata brukes for å se om du beveget deg til fots eller løpende, slik at kjøring i kjøretøy ikke registreres."
+            "value" : "Bevegelsesdata brukes for å se om du gikk eller løp, slik at turer i kjøretøy ikke registreres."
           }
         },
         "nl" : {
@@ -724,7 +724,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dane o ruchu służą do sprawdzenia, czy poruszałeś się pieszo, czy biegiem, aby nie zapisywać jazdy pojazdem."
+            "value" : "Dane o ruchu służą do sprawdzenia, czy przemieszczasz się pieszo lub biegiem, aby nie zapisywać jazdy pojazdem."
           }
         },
         "sv" : {
@@ -736,7 +736,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Taşıtla yapılan yolculukları kaydetmemek için yürüyerek mi koşarak mı hareket ettiğini anlamak amacıyla hareket verileri kullanılır."
+            "value" : "Taşıtla yapılan yolculukları kaydetmemek için yürüyerek ya da koşarak hareket edip etmediğini anlamak amacıyla hareket verileri kullanılır."
           }
         }
       }
