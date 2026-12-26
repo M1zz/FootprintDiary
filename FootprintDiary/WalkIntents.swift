@@ -206,6 +206,7 @@ struct FootprintShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: TodayWalkIntent(),
             phrases: [
+                "How much have I walked today in \(.applicationName)",
                 "How far did I walk today in \(.applicationName)",
                 "\(.applicationName) today"
             ],
@@ -215,6 +216,7 @@ struct FootprintShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: StartWalkRecordingIntent(),
             phrases: [
+                "Start tracking my walk with \(.applicationName)",
                 "Start walk tracking in \(.applicationName)",
                 "Turn on walk tracking in \(.applicationName)",
                 "\(.applicationName) start walk"
@@ -225,6 +227,7 @@ struct FootprintShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: StopWalkRecordingIntent(),
             phrases: [
+                "Stop tracking my walk with \(.applicationName)",
                 "Stop walk tracking in \(.applicationName)",
                 "Turn off walk tracking in \(.applicationName)",
                 "\(.applicationName) end walk"
@@ -235,6 +238,7 @@ struct FootprintShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: OpenDiaryIntent(),
             phrases: [
+                "Show me my diary in \(.applicationName)",
                 "Open the \(\.$target) diary in \(.applicationName)",
                 "Open my diary in \(.applicationName)"
             ],
