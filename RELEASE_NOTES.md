@@ -3,6 +3,104 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.53.1
+
+### 앱스토어 (한국어, ko)
+
+무료 한도에 닿으면 계속 쓰는 길을 알려 줘요
+
+### App Store (영어, en)
+
+At the free limit? See how to keep going
+
+### App Store (영어(영국), en-GB)
+
+At the free limit? See how to keep going
+
+### App Store (일본어, ja)
+
+無料の上限に達したとき、続け方を案内します
+
+### App Store (중국어 간체, zh-Hans)
+
+达到免费上限时，会告诉你如何继续使用
+
+### App Store (중국어 번체, zh-Hant)
+
+達到免費上限時，會告訴你如何繼續使用
+
+### App Store (스페인어, es)
+
+En el límite gratis verás cómo seguir
+
+### App Store (독일어, de)
+
+Am Gratis-Limit: so geht es weiter
+
+### App Store (프랑스어, fr)
+
+À la limite gratuite, voyez la suite
+
+### App Store (이탈리아어, it)
+
+Al limite gratuito vedi come continuare
+
+### App Store (포르투갈어(브라질), pt-BR)
+
+No limite gratuito, veja como continuar
+
+### App Store (러시아어, ru)
+
+У бесплатного лимита подскажем путь
+
+### App Store (태국어, th)
+
+ถึงขีดจำกัดฟรีแล้วจะบอกวิธีใช้ต่อ
+
+### App Store (베트남어, vi)
+
+Hết mức miễn phí? Xem cách dùng tiếp
+
+### App Store (체코어, cs)
+
+U bezplatného limitu poradíme, jak dál
+
+### App Store (덴마크어, da)
+
+Ved gratisgrænsen ser du vejen videre
+
+### App Store (그리스어, el)
+
+Στο δωρεάν όριο βλέπεις πώς συνεχίζεις
+
+### App Store (핀란드어, fi)
+
+Ilmaisrajalla näet, miten jatkaa
+
+### App Store (인도네시아어, id)
+
+Di batas gratis, lihat cara melanjutkan
+
+### App Store (노르웨이어, nb)
+
+Ved gratisgrensen ser du veien videre
+
+### App Store (네덜란드어, nl)
+
+Bij de gratis limiet: zo ga je verder
+
+### App Store (폴란드어, pl)
+
+Przy darmowym limicie widać, co dalej
+
+### App Store (스웨덴어, sv)
+
+Vid gratisgränsen: så fortsätter du
+
+### App Store (튀르키예어, tr)
+
+Ücretsiz sınırda nasıl devam edilir?
+
 ## 2026.50.1
 
 ### 앱스토어 (한국어, ko)

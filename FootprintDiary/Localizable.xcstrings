@@ -120067,6 +120067,155 @@
           }
         }
       }
+    },
+    "찍어 둔 도장을 지우면 그만큼 무료로 새로 찍을 수 있어요." : {
+      "comment" : "Paywall, shown when the free stamp limit (30) is reached: deleting stamps frees slots",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odeberte některé z razítek a nové můžete dát zdarma."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fjern et stempel, du har sat, så kan du sætte et nyt gratis."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entfernst du einen gesetzten Stempel, kannst du kostenlos einen neuen setzen."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αφαιρέστε μια σφραγίδα που έχετε βάλει και βάλτε μια νέα δωρεάν."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remove a stamp you've placed and you can place a new one for free."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remove a stamp you've placed and you can place a new one for free."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quita un sello que ya pusiste y podrás poner otro gratis."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poista asettamasi leima, niin voit lisätä uuden maksutta."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retirez un tampon déjà posé pour en poser un nouveau gratuitement."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hapus satu stempel yang sudah kamu pasang, lalu pasang yang baru secara gratis."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rimuovi un timbro già messo e potrai metterne uno nuovo gratis."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "押したスタンプを消せば、その分は無料で新しく押せます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "찍어 둔 도장을 지우면 그만큼 무료로 새로 찍을 수 있어요."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fjern et stempel du har satt, så kan du sette et nytt gratis."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haal een geplaatste stempel weg en je kunt gratis een nieuwe zetten."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usuń jedną z postawionych pieczątek, a nową postawisz za darmo."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remova um carimbo que você já colocou e coloque outro de graça."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Уберите один из поставленных штампов, и новый можно поставить бесплатно."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ta bort en stämpel du har satt, så kan du sätta en ny utan kostnad."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลบตราประทับที่เคยประทับไว้ ก็ประทับอันใหม่ได้ฟรี"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bastığın bir damgayı kaldırırsan yenisini ücretsiz basabilirsin."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gỡ một con dấu đã đóng để đóng con dấu mới miễn phí."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "删掉已盖的图章，就能免费再盖同样数量的新图章。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "刪掉已蓋的印章，就能免費再蓋同樣數量的新印章。"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"
