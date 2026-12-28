@@ -65,6 +65,7 @@ https://m1zz.github.io/FootprintDiary/
 익명 사용 통계에는 위치 좌표, 일기 글, 장소 이름, 사진을 보내지 않습니다.
 
 구독 안내
+걸어서 그리는 지도, 도장 30곳, 필름 보기, 달력과 일기는 무료입니다. Plus는 도장 수 제한을 없애고 간판 스티커 카메라, 그림지도, 기간 직접 정하기를 엽니다. Pro는 Plus의 모든 것에 홈 화면과 잠금화면 위젯, 필름 영상 내보내기, 개척 나침반을 더합니다.
 벅뚜벅뚜 Plus와 Pro 구독은 자동 갱신 구독입니다. 갱신일 24시간 전까지 해지하지 않으면 Apple 계정으로 자동 결제되며, 설정의 구독 관리에서 언제든 해지할 수 있습니다.
 이용약관(EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 개인정보처리방침: https://m1zz.github.io/FootprintDiary/privacy.html
@@ -134,6 +135,7 @@ Steps, stamps, diary entries, and photos are kept in your own private iCloud and
 Anonymous usage statistics never include location coordinates, diary text, place names, or photos.
 
 Subscriptions
+The walked map, 30 stamps, watching films, the calendar and the diary are free. Plus removes the stamp limit and opens the Shop Sign Sticker Camera, the Illustrated Map and choosing your own dates. Pro adds Home Screen and Lock Screen widgets, exporting films as videos and the Pioneer Compass on top of everything in Plus.
 Buktu Buktu Plus and Pro are auto-renewing subscriptions. Payment is charged to your Apple Account, and the subscription renews unless canceled at least 24 hours before the period ends. Manage or cancel anytime in Settings.
 Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy Policy: https://m1zz.github.io/FootprintDiary/en/privacy.html
@@ -203,6 +205,7 @@ Steps, stamps, diary entries, and photos are kept in your own private iCloud and
 Anonymous usage statistics never include location coordinates, diary text, place names, or photos.
 
 Subscriptions
+The walked map, 30 stamps, watching films, the calendar and the diary are free. Plus removes the stamp limit and opens the Shop Sign Sticker Camera, the Illustrated Map and choosing your own dates. Pro adds Home Screen and Lock Screen widgets, exporting films as videos and the Pioneer Compass on top of everything in Plus.
 Buktu Buktu Plus and Pro are auto-renewing subscriptions. Payment is charged to your Apple Account, and the subscription renews unless cancelled at least 24 hours before the period ends. Manage or cancel anytime in Settings.
 Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy Policy: https://m1zz.github.io/FootprintDiary/en/privacy.html
@@ -272,6 +275,7 @@ Buktu Buktu: 散歩マップ
 匿名の利用統計には、位置座標、日記の文章、場所の名前、写真は含まれません。
 
 サブスクリプションについて
+歩いて描く地図、スタンプ30か所、フィルムの再生、カレンダーと日記は無料です。Plusではスタンプ数の制限がなくなり、看板ステッカーカメラ、絵地図、期間の自由指定が使えます。ProではPlusのすべてに加えて、ホーム画面・ロック画面ウィジェット、フィルムの動画書き出し、開拓コンパスが使えます。
 Buktu BuktuのPlusとProは自動更新のサブスクリプションです。期間終了の24時間前までに解約しない限り、Apple Accountに自動で請求されます。設定のサブスクリプション管理からいつでも解約できます。
 利用規約（EULA）: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 プライバシーポリシー: https://m1zz.github.io/FootprintDiary/ja/privacy.html
@@ -341,6 +345,7 @@ Buktu Buktu：散步足迹地图
 匿名使用统计不会发送位置坐标、日记文字、地点名称和照片。
 
 订阅说明
+步行绘制的地图、30 处图章、观看影片、日历和日记均可免费使用。Plus 取消图章数量限制，并开放招牌贴纸相机、绘本地图和自选时间段。Pro 在 Plus 的基础上增加主屏幕和锁定屏幕小组件、把影片导出为视频，以及开拓罗盘。
 Buktu Buktu Plus 和 Pro 均为自动续期订阅。费用从你的 Apple 账户扣除，除非在当期结束前至少 24 小时取消，否则将自动续期。可随时在“设置”中管理或取消。
 使用条款（EULA）: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 隐私政策: https://m1zz.github.io/FootprintDiary/zh-Hans/privacy.html
@@ -410,6 +415,7 @@ Buktu Buktu：散步足跡地圖
 匿名使用統計不會傳送位置座標、日記文字、地點名稱和照片。
 
 訂閱說明
+步行繪製的地圖、30 處印章、觀看影片、月曆和日記皆可免費使用。Plus 取消印章數量限制，並開放招牌貼紙相機、繪本地圖和自訂期間。Pro 在 Plus 的基礎上增加主畫面與鎖定畫面小工具、匯出地圖繪製影片，以及開拓羅盤。
 Buktu Buktu Plus 與 Pro 皆為自動續訂訂閱。費用會從你的 Apple 帳號扣款，除非在當期結束前至少 24 小時取消，否則將自動續訂。可隨時在「設定」中管理或取消。
 使用條款（EULA）: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 隱私權政策: https://m1zz.github.io/FootprintDiary/zh-Hant/privacy.html
@@ -479,6 +485,7 @@ Tus pasos, sellos, diario y fotos se guardan en tu iCloud personal y te siguen c
 Las estadísticas de uso anónimas nunca incluyen coordenadas de ubicación, texto del diario, nombres de lugares ni fotos.
 
 Suscripciones
+El mapa que dibujas al caminar, 30 sellos, ver las películas, el calendario y el diario son gratis. Plus elimina el límite de sellos y abre la cámara de pegatinas de letreros, el mapa ilustrado y la elección de tus propias fechas. Pro añade a todo lo de Plus los widgets de pantalla de inicio y de bloqueo, la exportación de películas como vídeo y la brújula de pioneros.
 Buktu Buktu Plus y Pro son suscripciones de renovación automática. El cargo se realiza en tu cuenta de Apple y la suscripción se renueva salvo que la canceles al menos 24 horas antes de que termine el periodo. Puedes gestionarla o cancelarla cuando quieras en Ajustes.
 Términos de uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Política de privacidad: https://m1zz.github.io/FootprintDiary/es/privacy.html
@@ -548,6 +555,7 @@ Schritte, Stempel, Tagebuch und Fotos liegen in deiner persönlichen iCloud und 
 Die anonyme Nutzungsstatistik enthält keine Standortkoordinaten, keine Tagebuchtexte, keine Ortsnamen und keine Fotos.
 
 Abonnements
+Die erlaufene Karte, 30 Stempel, das Ansehen der Filme, der Kalender und das Tagebuch sind kostenlos. Plus hebt das Stempellimit auf und öffnet die Ladenschild-Stickerkamera, die Bildkarte und frei wählbare Zeiträume. Pro ergänzt alles aus Plus um Widgets für Home- und Sperrbildschirm, den Videoexport der Filme und den Pionierkompass.
 Buktu Buktu Plus und Pro sind Abos mit automatischer Verlängerung. Die Zahlung erfolgt über deinen Apple Account. Das Abo verlängert sich, sofern du nicht mindestens 24 Stunden vor Ablauf des Zeitraums kündigst. Verwalten oder kündigen kannst du es jederzeit in den Einstellungen.
 Nutzungsbedingungen (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Datenschutzerklärung: https://m1zz.github.io/FootprintDiary/de/privacy.html
@@ -617,6 +625,7 @@ Vos pas, tampons, journal et photos sont conservés dans votre iCloud personnel 
 Les statistiques d’usage anonymes n’incluent jamais de coordonnées de position, de texte de journal, de noms de lieux ni de photos.
 
 Abonnements
+La carte tracée à pied, 30 tampons, la lecture des films, le calendrier et le journal sont gratuits. Plus supprime la limite de tampons et ouvre l’appareil photo d’autocollants d’enseignes, la carte illustrée et le choix de vos propres dates. Pro ajoute à tout le contenu de Plus les widgets d’écran d’accueil et de verrouillage, l’export des films en vidéo et la boussole des pionniers.
 Buktu Buktu Plus et Pro sont des abonnements à renouvellement automatique. Le paiement est débité sur votre compte Apple, et l’abonnement se renouvelle sauf résiliation au moins 24 heures avant la fin de la période. Gérez-le ou résiliez-le à tout moment dans Réglages.
 Conditions d'utilisation (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Politique de confidentialité: https://m1zz.github.io/FootprintDiary/fr/privacy.html
@@ -686,6 +695,7 @@ Passi, timbri, diario e foto sono conservati nel tuo iCloud personale e ti seguo
 Le statistiche d’uso anonime non includono mai coordinate di posizione, testi del diario, nomi di luoghi o foto.
 
 Abbonamenti
+La mappa disegnata camminando, 30 timbri, la visione dei film, il calendario e il diario sono gratuiti. Plus elimina il limite di timbri e apre la fotocamera adesivi delle insegne, la mappa illustrata e la scelta delle date. Pro aggiunge a tutto ciò che offre Plus i widget per schermata Home e di blocco, l’esportazione dei film come video e la bussola dei pionieri.
 Buktu Buktu Plus e Pro sono abbonamenti a rinnovo automatico. Il pagamento viene addebitato sul tuo Apple Account e l’abbonamento si rinnova se non lo disdici almeno 24 ore prima della scadenza. Puoi gestirlo o disdirlo in qualsiasi momento in Impostazioni.
 Condizioni d'uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Informativa sulla privacy: https://m1zz.github.io/FootprintDiary/it/privacy.html
@@ -755,6 +765,7 @@ Passos, carimbos, diário e fotos ficam no seu iCloud pessoal e acompanham você
 As estatísticas de uso anônimas nunca incluem coordenadas de localização, texto do diário, nomes de lugares nem fotos.
 
 Assinaturas
+O mapa desenhado a pé, 30 carimbos, assistir aos filmes, o calendário e o diário são gratuitos. O Plus remove o limite de carimbos e libera a câmera de adesivos de letreiros, o mapa ilustrado e a escolha das próprias datas. O Pro acrescenta a tudo do Plus os widgets da Tela de Início e da Tela Bloqueada, a exportação de filmes em vídeo e a bússola dos pioneiros.
 Buktu Buktu Plus e Pro são assinaturas com renovação automática. A cobrança é feita na sua Conta Apple e a assinatura é renovada, a menos que você cancele pelo menos 24 horas antes do fim do período. Gerencie ou cancele quando quiser em Ajustes.
 Termos de Uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Política de Privacidade: https://m1zz.github.io/FootprintDiary/pt-BR/privacy.html
@@ -824,6 +835,7 @@ Buktu Buktu: карта прогулок
 Анонимная статистика использования никогда не включает координаты, тексты дневника, названия мест и фото.
 
 Подписки
+Карта, нарисованная шагами, 30 штампов, просмотр фильмов, календарь и дневник бесплатны. Plus снимает ограничение на штампы и открывает камеру для стикеров из вывесок, карту-рисунок и свой период. Pro добавляет ко всему, что есть в Plus, виджеты для экрана «Домой» и экрана блокировки, экспорт фильма в видео и компас первопроходца.
 Buktu Buktu Plus и Pro — подписки с автопродлением. Оплата списывается с вашего Apple Account, а подписка продлевается, если не отменить её минимум за 24 часа до конца периода. Управлять подпиской и отменить её можно в Настройках.
 Условия использования (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Политика конфиденциальности: https://m1zz.github.io/FootprintDiary/ru/privacy.html
@@ -893,6 +905,7 @@ Buktu Buktu: แผนที่เดินเล่น
 สถิติการใช้งานแบบไม่ระบุตัวตนไม่มีพิกัดตำแหน่ง ข้อความไดอารี่ ชื่อสถานที่ หรือรูปภาพ
 
 การสมัครสมาชิก
+แผนที่จากการเดิน ตราประทับ 30 จุด การดูฟิล์ม ปฏิทิน และไดอารี่ใช้ได้ฟรี Plus ยกเลิกขีดจำกัดตราประทับ และเปิดกล้องสติกเกอร์ป้ายร้าน แผนที่ภาพวาด กับการเลือกช่วงวันที่เอง Pro เพิ่มวิดเจ็ตหน้าจอโฮมและหน้าจอล็อค การส่งออกฟิล์มเป็นวิดีโอ และเข็มทิศนักบุกเบิก จากทุกอย่างใน Plus
 Buktu Buktu Plus และ Pro เป็นการสมัครสมาชิกที่ต่ออายุอัตโนมัติ ระบบจะเรียกเก็บเงินจากบัญชี Apple ของคุณและต่ออายุเว้นแต่จะยกเลิกอย่างน้อย 24 ชั่วโมงก่อนสิ้นสุดรอบ จัดการหรือยกเลิกได้ทุกเมื่อในการตั้งค่า
 ข้อกำหนดการใช้งาน (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 นโยบายความเป็นส่วนตัว: https://m1zz.github.io/FootprintDiary/th/privacy.html
@@ -962,6 +975,7 @@ Bước chân, con dấu, nhật ký và ảnh được lưu trong iCloud cá nh
 Thống kê sử dụng ẩn danh không bao gồm tọa độ vị trí, nội dung nhật ký, tên địa điểm hay ảnh.
 
 Gói đăng ký
+Bản đồ vẽ bằng bước chân, 30 con dấu, xem phim, lịch và nhật ký đều miễn phí. Plus bỏ giới hạn con dấu, mở máy ảnh nhãn dán biển hiệu, bản đồ tranh vẽ và tự chọn khoảng ngày. Pro bổ sung vào mọi thứ của Plus tiện ích Màn hình chính và Màn hình khóa, xuất phim thành video và la bàn tiên phong.
 Buktu Buktu Plus và Pro là các gói đăng ký tự động gia hạn. Phí được tính vào Tài khoản Apple của bạn và tự gia hạn trừ khi bạn hủy ít nhất 24 giờ trước khi kỳ hạn kết thúc. Bạn có thể quản lý hoặc hủy bất cứ lúc nào trong Cài đặt.
 Điều khoản sử dụng (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Chính sách quyền riêng tư: https://m1zz.github.io/FootprintDiary/vi/privacy.html
@@ -1031,6 +1045,7 @@ Kroky, razítka, deník a fotky jsou uložené v tvém osobním iCloudu a při v
 Anonymní statistiky používání nikdy neobsahují souřadnice polohy, text deníku, názvy míst ani fotky.
 
 Předplatné
+Mapa nakreslená chůzí, 30 razítek, přehrávání filmů, kalendář a deník jsou zdarma. Plus ruší limit razítek a otevírá fotoaparát na nálepky z vývěsních štítů, kreslenou mapu a vlastní období. Pro přidává ke všemu z Plus widgety na plochu a zamčenou obrazovku, export filmu jako videa a kompas průkopníka.
 Buktu Buktu Plus a Pro jsou automaticky obnovovaná předplatná. Platba se strhává z vašeho účtu Apple a předplatné se obnoví, pokud ho nezrušíte alespoň 24 hodin před koncem období. Spravovat nebo zrušit ho můžete kdykoli v Nastavení.
 Podmínky použití (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Zásady ochrany osobních údajů: https://m1zz.github.io/FootprintDiary/cs/privacy.html
@@ -1100,6 +1115,7 @@ Skridt, stempler, dagbog og fotos gemmes i din personlige iCloud og følger med,
 Anonym brugsstatistik indeholder aldrig positionskoordinater, dagbogstekst, stednavne eller fotos.
 
 Abonnementer
+Kortet, du tegner ved at gå, 30 stempler, afspilning af film, kalenderen og dagbogen er gratis. Plus fjerner grænsen for stempler og åbner klistermærkekameraet til butiksskilte, det tegnede kort og valg af egen periode. Pro lægger widgets til hjemmeskærm og låseskærm, eksport af film som video og pionerkompasset oven i alt fra Plus.
 Buktu Buktu Plus og Pro er abonnementer, der fornyes automatisk. Betalingen trækkes på din Apple-konto, og abonnementet fornyes, medmindre du opsiger det mindst 24 timer før perioden slutter. Administrer eller opsig når som helst i Indstillinger.
 Brugsvilkår (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privatlivspolitik: https://m1zz.github.io/FootprintDiary/da/privacy.html
@@ -1169,6 +1185,7 @@ Widget
 Τα ανώνυμα στατιστικά χρήσης δεν περιλαμβάνουν ποτέ συντεταγμένες τοποθεσίας, κείμενο ημερολογίου, ονόματα μερών ή φωτογραφίες.
 
 Συνδρομές
+Ο χάρτης που σχεδιάζεται περπατώντας, 30 σφραγίδες, η προβολή ταινιών, το ημερολόγιο και οι σημειώσεις ημέρας είναι δωρεάν. Το Plus καταργεί το όριο σφραγίδων και ανοίγει την κάμερα αυτοκόλλητων από ταμπέλες, τον ζωγραφισμένο χάρτη και τις δικές σας ημερομηνίες. Το Pro προσθέτει σε όλα όσα έχει το Plus τα widget οθόνης Αφετηρίας και κλειδώματος, την εξαγωγή ταινίας σε βίντεο και την πυξίδα πρωτοπόρου.
 Οι συνδρομές Buktu Buktu Plus και Pro ανανεώνονται αυτόματα. Η χρέωση γίνεται στον λογαριασμό Apple σας και η συνδρομή ανανεώνεται, εκτός αν την ακυρώσετε τουλάχιστον 24 ώρες πριν λήξει η περίοδος. Μπορείτε να τη διαχειριστείτε ή να την ακυρώσετε οποτεδήποτε από τις Ρυθμίσεις.
 Όροι χρήσης (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Πολιτική απορρήτου: https://m1zz.github.io/FootprintDiary/el/privacy.html
@@ -1238,6 +1255,7 @@ Askeleet, leimat, päiväkirja ja kuvat säilyvät omassa iCloudissasi ja seuraa
 Anonyymit käyttötilastot eivät koskaan sisällä sijaintikoordinaatteja, päiväkirjatekstejä, paikannimiä tai kuvia.
 
 Tilaukset
+Kävellen piirtyvä kartta, 30 leimaa, filmien katselu, kalenteri ja päiväkirja ovat ilmaisia. Plus poistaa leimarajan ja avaa kylttitarrakameran, kuvakartan ja omien päivien valinnan. Pro lisää kaiken Plus-sisällön päälle Koti-valikon ja lukitun näytön widgetit, filmin viennin videoksi ja löytökompassin.
 Buktu Buktu Plus ja Pro ovat automaattisesti uusiutuvia tilauksia. Maksu veloitetaan Apple-tililtäsi, ja tilaus uusiutuu, ellei sitä peruta vähintään 24 tuntia ennen jakson päättymistä. Hallitse tai peru tilaus milloin tahansa Asetuksissa.
 Käyttöehdot (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Tietosuojakäytäntö: https://m1zz.github.io/FootprintDiary/fi/privacy.html
@@ -1307,6 +1325,7 @@ Langkah, stempel, catatan harian, dan foto tersimpan di iCloud pribadimu dan iku
 Statistik penggunaan anonim tidak pernah menyertakan koordinat lokasi, teks catatan harian, nama tempat, atau foto.
 
 Langganan
+Peta dari langkah kaki, 30 stempel, menonton film, kalender, dan buku harian tersedia gratis. Plus menghapus batas stempel serta membuka Kamera Stiker Papan Nama, Peta Gambar, dan pilihan tanggal sendiri. Pro menambahkan widget Layar Utama dan Layar Terkunci, ekspor film sebagai video, dan Kompas Perintis di atas semua isi Plus.
 Buktu Buktu Plus dan Pro adalah langganan yang diperpanjang otomatis. Pembayaran ditagihkan ke Akun Apple Anda dan langganan diperpanjang kecuali dibatalkan paling lambat 24 jam sebelum periode berakhir. Kelola atau batalkan kapan saja di Pengaturan.
 Ketentuan Penggunaan (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Kebijakan Privasi: https://m1zz.github.io/FootprintDiary/id/privacy.html
@@ -1376,6 +1395,7 @@ Skritt, stempler, dagbok og bilder lagres i din personlige iCloud og følger med
 Anonym bruksstatistikk inneholder aldri posisjonskoordinater, dagbokstekst, stedsnavn eller bilder.
 
 Abonnementer
+Kartet du tegner ved å gå, 30 stempler, avspilling av film, kalenderen og dagboken er gratis. Plus fjerner grensen for stempler og åpner klistremerkekameraet for butikkskilt, det illustrerte kartet og valg av egne datoer. Pro legger widgeter for Hjem-skjerm og låst skjerm, eksport av film som video og pionerkompasset på toppen av alt i Plus.
 Buktu Buktu Plus og Pro er abonnementer som fornyes automatisk. Betalingen belastes Apple-kontoen din, og abonnementet fornyes med mindre du sier det opp minst 24 timer før perioden er over. Administrer eller si opp når som helst i Innstillinger.
 Bruksvilkår (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Personvernerklæring: https://m1zz.github.io/FootprintDiary/nb/privacy.html
@@ -1445,6 +1465,7 @@ Stappen, stempels, dagboek en foto's worden bewaard in je persoonlijke iCloud en
 Anonieme gebruiksstatistieken bevatten nooit locatiecoördinaten, dagboekteksten, plaatsnamen of foto's.
 
 Abonnementen
+De kaart die je al lopend tekent, 30 stempels, films bekijken, de kalender en het dagboek zijn gratis. Plus haalt de stempellimiet weg en opent de stickercamera voor uithangborden, de getekende kaart en zelf je periode kiezen. Pro voegt aan alles van Plus widgets voor beginscherm en toegangsscherm, het exporteren van films als video en het pionierskompas toe.
 Buktu Buktu Plus en Pro zijn automatisch verlengende abonnementen. De betaling loopt via je Apple Account en het abonnement wordt verlengd tenzij je minstens 24 uur voor het einde van de periode opzegt. Beheer of zeg op wanneer je wilt in Instellingen.
 Gebruiksvoorwaarden (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacybeleid: https://m1zz.github.io/FootprintDiary/nl/privacy.html
@@ -1514,6 +1535,7 @@ Kroki, pieczątki, dziennik i zdjęcia są przechowywane w Twoim osobistym iClou
 Anonimowe statystyki użycia nigdy nie zawierają współrzędnych lokalizacji, tekstów dziennika, nazw miejsc ani zdjęć.
 
 Subskrypcje
+Mapa rysowana krokami, 30 pieczątek, oglądanie filmów, kalendarz i dziennik są darmowe. Plus znosi limit pieczątek i otwiera aparat naklejek z szyldów, mapę rysunkową oraz własny zakres dat. Pro dodaje do wszystkiego z Plus widżety ekranu głównego i blokady, eksport filmu jako wideo oraz kompas pioniera.
 Buktu Buktu Plus i Pro to subskrypcje odnawiane automatycznie. Opłata jest pobierana z Twojego konta Apple, a subskrypcja odnawia się, jeśli nie anulujesz jej co najmniej 24 godziny przed końcem okresu. Zarządzaj nią lub anuluj ją w dowolnej chwili w Ustawieniach.
 Warunki korzystania (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Polityka prywatności: https://m1zz.github.io/FootprintDiary/pl/privacy.html
@@ -1583,6 +1605,7 @@ Steg, stämplar, dagbok och foton sparas i din personliga iCloud och följer med
 Anonym användningsstatistik innehåller aldrig positionskoordinater, dagbokstext, platsnamn eller foton.
 
 Prenumerationer
+Kartan du ritar genom att gå, 30 stämplar, att titta på filmer, kalendern och dagboken är gratis. Plus tar bort gränsen för stämplar och öppnar klistermärkeskameran för butiksskyltar, den ritade kartan och egna datum. Pro lägger till widgetar för hemskärm och låsskärm, export av filmen som video och pionjärkompassen utöver allt i Plus.
 Buktu Buktu Plus och Pro är prenumerationer som förnyas automatiskt. Betalningen dras från ditt Apple-konto och prenumerationen förnyas om du inte avslutar den minst 24 timmar innan perioden slutar. Hantera eller avsluta när som helst i Inställningar.
 Användarvillkor (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Integritetspolicy: https://m1zz.github.io/FootprintDiary/sv/privacy.html
@@ -1652,6 +1675,7 @@ Adımlar, damgalar, günlük ve fotoğraflar kişisel iCloud'unda saklanır ve c
 Anonim kullanım istatistikleri konum koordinatlarını, günlük yazılarını, yer adlarını ve fotoğrafları asla içermez.
 
 Abonelikler
+Yürüyerek çizilen harita, 30 damga, filmleri izleme, takvim ve günlük ücretsizdir. Plus, damga sınırını kaldırır ve Tabela Çıkartması Kamerası’nı, Resimli Harita’yı ve tarihleri kendin seçmeyi açar. Pro, Plus’taki her şeye Ana Ekran ve Kilitli Ekran araç takımlarını, filmi video olarak dışa aktarmayı ve Öncü Pusulası’nı ekler.
 Buktu Buktu Plus ve Pro otomatik yenilenen aboneliklerdir. Ödeme Apple Hesabınızdan alınır ve dönem bitmeden en az 24 saat önce iptal edilmezse abonelik yenilenir. Ayarlar'dan istediğiniz zaman yönetebilir veya iptal edebilirsiniz.
 Kullanım Koşulları (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Gizlilik Politikası: https://m1zz.github.io/FootprintDiary/tr/privacy.html

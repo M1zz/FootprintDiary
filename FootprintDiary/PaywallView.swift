@@ -37,6 +37,13 @@ struct PaywallView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 18) {
                     header
+                    // 도장 서른 곳에 막힌 사람이 돈을 내지 않고 계속 쓰는 길. 도장을 지우면 수가 줄어 다시 찍힌다
+                    // (→ StampPicker.canPlace).
+                    if highlight == .unlimitedStamps, !purchases.allows(.unlimitedStamps) {
+                        Label("찍어 둔 도장을 지우면 그만큼 무료로 새로 찍을 수 있어요.", systemImage: "arrow.uturn.backward")
+                            .foregroundStyle(.secondary)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
                     plansStatus
                     ForEach(tierOrder, id: \.self) { tierCard($0) }
                     PlanComparisonTable()
