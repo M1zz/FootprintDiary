@@ -82,6 +82,8 @@ struct DotStampBook: View {
 
     @State private var query = ""
     @State private var path: [MapStamp] = []
+    /// 다가가기: 누른 도장이 그대로 그 자리의 화면이 된다
+    @Namespace private var pushIn
 
     /// 글자를 크게 쓰면 두 줄로 줄여 이름이 잘리지 않게 한다
     private var columns: [GridItem] {
@@ -158,6 +160,7 @@ struct DotStampBook: View {
                         try? modelContext.save()
                     }
                 )
+                .leeoPushIn(id: stamp.persistentModelID, in: pushIn)
             }
         }
     }
@@ -172,6 +175,7 @@ struct DotStampBook: View {
                 ForEach(stamps) { stamp in
                     NavigationLink(value: stamp) { cell(stamp) }
                         .buttonStyle(.plain)
+                        .leeoPushInSource(id: stamp.persistentModelID, in: pushIn)
                 }
             }
         }

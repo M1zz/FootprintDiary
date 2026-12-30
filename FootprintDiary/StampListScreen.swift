@@ -53,21 +53,25 @@ struct StampListScreen: View {
         NavigationStack {
             VStack(spacing: 0) {
                 if !todayOnly { modePicker }
-                switch todayOnly ? .today : mode {
-                case .group: groupSide
-                case .today: TodayTimeline(
-                    stamps: todayStamps,
-                    visits: todayVisits,
-                    asking: asking,
-                    onShowOnMap: { coordinate in
-                        dismiss()
-                        onShowOnMap(coordinate)
-                    },
-                    onDelete: delete,
-                    onMark: { marking = $0 },
-                    onLetGo: letGo
-                )
+                Group {
+                    switch todayOnly ? .today : mode {
+                    case .group: groupSide
+                    case .today: TodayTimeline(
+                        stamps: todayStamps,
+                        visits: todayVisits,
+                        asking: asking,
+                        onShowOnMap: { coordinate in
+                            dismiss()
+                            onShowOnMap(coordinate)
+                        },
+                        onDelete: delete,
+                        onMark: { marking = $0 },
+                        onLetGo: letGo
+                    )
+                    }
                 }
+                // 옆으로 돌리기: 갈래별과 오늘은 같은 기록의 옆자리다
+                .leeoPan(Mode.allCases.firstIndex(of: mode) ?? 0)
             }
             .background(Color(.systemGroupedBackground))
             .navigationTitle(todayOnly ? "오늘" : "내가 찍은 곳")
