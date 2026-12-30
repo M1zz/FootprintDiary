@@ -243,7 +243,7 @@ struct WalkCalendarScreen: View {
             }
             swatch(Color(DotPalette.color(isToday: false, freshness: 0, dark: false)), String(localized: "석 달 넘음"))
         }
-        .font(.caption2)
+        .font(.body)
         .foregroundStyle(.secondary)
         .padding(.top, 2)
     }

@@ -69,7 +69,7 @@ struct WhatsNewView: View {
                         Text("새로 생긴 것")
                             .font(.system(.title, design: .serif, weight: .bold))
                         Text("버전 \(WhatsNew.version)")
-                            .font(.subheadline)
+                            .font(.body)
                             .foregroundStyle(.secondary)
                     }
 
@@ -94,9 +94,9 @@ struct WhatsNewView: View {
                                             .foregroundStyle(Color(InkStyle.sealRed))
                                         VStack(alignment: .leading, spacing: 2) {
                                             Text(destination.title)
-                                                .font(.subheadline.weight(.semibold))
+                                                .font(.body.weight(.semibold))
                                             Text(destination.summary)
-                                                .font(.caption)
+                                                .font(.body)
                                                 .foregroundStyle(.secondary)
                                         }
                                         Spacer(minLength: 0)
@@ -144,7 +144,7 @@ struct WhatsNewView: View {
                 Text(title)
                     .font(.body.weight(.semibold))
                 Text(detail)
-                    .font(.subheadline)
+                    .font(.body)
                     .foregroundStyle(.secondary)
                     .fixedSize(horizontal: false, vertical: true)
             }

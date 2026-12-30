@@ -51,13 +51,14 @@ struct TodayWalkView: View {
         ZStack(alignment: .bottomLeading) {
             map(dotRadius: 1.7)
 
-            if !entry.isUnavailable {
+            // 걸음이 없는 날은 그림 자리의 안내 글이 전부다. 0m 딱지를 얹으면 그 글을 가린다.
+            if !entry.isUnavailable && !snapshot.isEmpty {
                 VStack(alignment: .leading, spacing: 0) {
                     Text(WalkFormat.distance(snapshot.newMeters))
                         .font(.system(size: 22, weight: .bold, design: .serif))
                         .foregroundStyle(Color(DotPalette.today))
                     Text(subtitle)
-                        .font(.system(size: 11))
+                        .font(.body)
                         .foregroundStyle(.secondary)
                 }
                 // 그림 위에 글씨가 바로 얹히면 점과 획이 섞여 둘 다 안 읽힌다.
@@ -77,7 +78,7 @@ struct TodayWalkView: View {
 
             VStack(alignment: .leading, spacing: 0) {
                 Text("오늘 그은 길")
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
                 Text(WalkFormat.distance(snapshot.newMeters))
                     .font(.system(size: 30, weight: .bold, design: .serif))
@@ -89,7 +90,7 @@ struct TodayWalkView: View {
 
                 if entry.isUnavailable {
                     Text("앱을 한 번 열어 주세요")
-                        .font(.caption)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                 } else {
                     detail(String(localized: "걸은 거리"), WalkFormat.distance(snapshot.walkedMeters))
@@ -101,14 +102,21 @@ struct TodayWalkView: View {
     }
 
     private func detail(_ title: String, _ value: String) -> some View {
-        HStack(spacing: 4) {
-            Text(title)
-                .font(.caption2)
-                .foregroundStyle(.secondary)
+        // 이름표와 값이 한 줄에 다 들어가지 않는 언어에서는 값만 보인다.
+        ViewThatFits(in: .horizontal) {
+            HStack(spacing: 4) {
+                Text(title)
+                    .font(.body)
+                    .foregroundStyle(.secondary)
+                Text(value)
+                    .font(.body.weight(.semibold))
+                    .foregroundStyle(Color(InkStyle.ink))
+            }
             Text(value)
-                .font(.caption.weight(.semibold))
+                .font(.body.weight(.semibold))
                 .foregroundStyle(Color(InkStyle.ink))
         }
+        .lineLimit(1)
     }
 
     // MARK: 함께 쓰는 것
@@ -121,7 +129,7 @@ struct TodayWalkView: View {
                 RoundedRectangle(cornerRadius: 10)
                     .fill(Color(InkStyle.hill))
                 Text(entry.isUnavailable ? "앱을 한 번 열어 주세요" : "아직 오늘 걸음이 없어요")
-                    .font(.caption2)
+                    .font(.body)
                     .multilineTextAlignment(.center)
                     .foregroundStyle(.secondary)
                     .padding(6)
@@ -161,7 +169,7 @@ struct WidgetLockedView: View {
             case .accessoryRectangular:
                 VStack(alignment: .leading, spacing: 1) {
                     Label("오늘 그은 길", systemImage: "shoeprints.fill")
-                        .font(.caption2)
+                        .font(.body)
                         .widgetAccentable()
                     Label("Pro로 열기", systemImage: "lock.fill")
                         .font(.headline)

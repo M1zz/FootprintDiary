@@ -526,13 +526,13 @@ Eine Karte, die als leeres Blatt Papier beginnt. Nur was du mit deinen eigenen F
 Wege mit Auto oder U-Bahn werden nicht gezeichnet, und auch wenn du hundertmal denselben Weg gehst, wächst die Karte nicht. Um sie zu erweitern, musst du neue Wege gehen.
 
 Heute und frühere Schritte in unterschiedlichen Farben
-Wo du heute gegangen bist, wird in roter Tusche gestempelt, frühere Schritte in Indigo. Je öfter du an einer Stelle vorbeikommst, desto dunkler wird sie – so zeigt sich dein Alltagsradius von selbst.
+Wo du heute gegangen bist, wird in roter Tusche gestempelt, frühere Schritte in Indigo. Je öfter du an einer Stelle vorbeikommst, desto dunkler wird sie, und so zeigt sich dein Alltagsradius von selbst.
 Orte, die du seit über drei Monaten nicht mehr betreten hast, werden nicht gelöscht, sondern verblassen zu Grau.
 
 Stempel für besuchte und geplante Orte
 Stempel dort, wo du stehst, oder halte die Karte gedrückt, um an einer beliebigen Stelle einen Stempel zu setzen. Es stehen 212 Stempel zur Auswahl, nach Kategorien geordnet.
 Ein Stempel an einem Ort, an dem du noch nie gegangen bist, bleibt als Ort zum Besuchen erhalten und wird zum besuchten Ort, sobald du ihn wirklich erreichst.
-Fotografiere mit der Kamera ein Ladenschild, und der Hintergrund wird entfernt – das Schild steht dann als Sticker nur für diesen Ort auf der Karte.
+Fotografiere mit der Kamera ein Ladenschild, und der Hintergrund wird entfernt. Das Schild steht dann als Sticker nur für diesen Ort auf der Karte.
 
 Heutige Fußspuren
 Die Orte, an denen du heute warst, reihen sich in zeitlicher Reihenfolge auf, dazu steht, wie weit du zwischen ihnen gegangen bist. Liegt dort, wo deine Schritte verweilten, ein Stempel, fragt die App, ob du dort warst, und zählt den Besuch.
@@ -541,7 +541,7 @@ Pionierkompass
 Teilt die Umgebung deines Standorts in acht Richtungen auf und zeigt, in welche du am wenigsten gegangen bist. Nutze ihn, um die Richtung deines nächsten Spaziergangs zu wählen.
 
 Film und Kalender
-Wähle einen Zeitraum und sieh dir als Video an, wie deine Karte entsteht – oder exportiere es.
+Wähle einen Zeitraum und sieh dir als Video an, wie deine Karte entsteht, oder exportiere es.
 Der Kalender zeichnet statt einer Zahl die Form des Weges, den du an dem Tag gegangen bist. Außerdem kannst du jeden Tag ein Tagebuch mit Text und Fotos führen.
 
 Widgets
@@ -805,8 +805,8 @@ Buktu Buktu: карта прогулок
 Карта, которая начинается с чистого листа бумаги. Заполняются, точка за точкой, только те места, где вы прошли своими ногами.
 Поездки на машине или в метро не рисуются, а сколько ни ходи по одной и той же дороге, карта не растёт. Чтобы расширить её, нужно идти новыми путями.
 
-Сегодняшние и прошлые шаги — разными цветами
-Где вы ходили сегодня, ложится красной тушью, прошлые шаги — индиго. Чем чаще вы проходите место, тем оно темнее, и ваш повседневный радиус проступает сам.
+Сегодняшние и прошлые шаги разными цветами
+Где вы ходили сегодня, ложится красной тушью, а прошлые шаги цветом индиго. Чем чаще вы проходите место, тем оно темнее, и ваш повседневный радиус проступает сам.
 Места, где вы не были больше трёх месяцев, не стираются, а выцветают до серого.
 
 Штампы для посещённых мест и мест, куда хочется
@@ -825,18 +825,18 @@ Buktu Buktu: карта прогулок
 Календарь вместо числа рисует форму пути, пройденного в тот день. А ещё можно вести ежедневный дневник с текстом и фото.
 
 Виджеты
-На экране «Домой» — форма и длина пути, нарисованного сегодня, а на экране блокировки — сегодняшнее расстояние одной строкой цифр.
+На экране «Домой» видны форма и длина пути, нарисованного сегодня, а на экране блокировки сегодняшнее расстояние одной строкой цифр.
 
 Режим записи
 Выберите приоритет точности или экономии заряда. При приоритете точности шаги записываются, даже когда приложение закрыто.
 
-Ваши записи — в вашем iCloud
+Ваши записи хранятся в вашем iCloud
 Шаги, штампы, дневник и фото хранятся в вашем личном iCloud и следуют за вами при смене устройства.
 Анонимная статистика использования никогда не включает координаты, тексты дневника, названия мест и фото.
 
 Подписки
 Карта, нарисованная шагами, 30 штампов, просмотр фильмов, календарь и дневник бесплатны. Plus снимает ограничение на штампы и открывает камеру для стикеров из вывесок, карту-рисунок и свой период. Pro добавляет ко всему, что есть в Plus, виджеты для экрана «Домой» и экрана блокировки, экспорт фильма в видео и компас первопроходца.
-Buktu Buktu Plus и Pro — подписки с автопродлением. Оплата списывается с вашего Apple Account, а подписка продлевается, если не отменить её минимум за 24 часа до конца периода. Управлять подпиской и отменить её можно в Настройках.
+Buktu Buktu Plus и Pro это подписки с автопродлением. Оплата списывается с вашего Apple Account, а подписка продлевается, если не отменить её минимум за 24 часа до конца периода. Управлять подпиской и отменить её можно в Настройках.
 Условия использования (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Политика конфиденциальности: https://m1zz.github.io/FootprintDiary/ru/privacy.html
 

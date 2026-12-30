@@ -22,10 +22,10 @@ struct TrackingDiagnosticsView: View {
         NavigationStack {
             List {
                 Section("지금 상태") {
-                    row(String(localized: "자동 기록"), locationManager.isTrackingEnabled ? String(localized: "켜짐") : String(localized: "꺼짐 — 아무것도 기록되지 않아요"),
+                    row(String(localized: "자동 기록"), locationManager.isTrackingEnabled ? String(localized: "켜짐") : String(localized: "꺼짐: 아무것도 기록되지 않아요"),
                         warn: !locationManager.isTrackingEnabled)
                     row(String(localized: "기록 방식"), locationManager.trackingMode.title)
-                    row(String(localized: "저전력 모드"), isLowPower ? String(localized: "켜짐 — 배경 기록이 줄어요") : String(localized: "꺼짐"), warn: isLowPower)
+                    row(String(localized: "저전력 모드"), isLowPower ? String(localized: "켜짐: 배경 기록이 줄어요") : String(localized: "꺼짐"), warn: isLowPower)
                     row(String(localized: "걷기로 보고 기록 중"), locationManager.diagnostics.isWalking ? String(localized: "예") : String(localized: "아니오"),
                         warn: !locationManager.diagnostics.isWalking)
                     row(String(localized: "모션이 알려 준 상태"), locationManager.diagnostics.motionState)
@@ -64,7 +64,7 @@ struct TrackingDiagnosticsView: View {
                                         .monospacedDigit()
                                 }
                                 Text(rejection.hint)
-                                    .font(.caption)
+                                    .font(.body)
                                     .foregroundStyle(.secondary)
                             }
                             .padding(.vertical, 2)
@@ -135,7 +135,7 @@ struct TrackingDiagnosticsView: View {
     private var locationText: String {
         switch locationManager.authorizationStatus {
         case .authorizedAlways: return String(localized: "항상 허용")
-        case .authorizedWhenInUse: return String(localized: "앱 사용 중만 — 배경 기록 안 됨")
+        case .authorizedWhenInUse: return String(localized: "앱 사용 중만: 배경 기록 안 됨")
         case .denied: return String(localized: "거부됨")
         case .restricted: return String(localized: "제한됨")
         default: return String(localized: "아직 묻지 않음")

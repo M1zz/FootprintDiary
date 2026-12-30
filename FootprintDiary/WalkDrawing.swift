@@ -119,7 +119,7 @@ struct WalkDayCard: View {
             Spacer()
             if walk.distance > 0 {
                 Text(timeRangeText)
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
             }
         }
@@ -164,16 +164,19 @@ struct WalkDayCard: View {
                         .font(.system(.largeTitle, design: .rounded, weight: .bold))
                         .contentTransition(.numericText())
                     Text("처음 걷는 길")
-                        .font(.caption)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                 }
             }
             .frame(width: 150, height: 150)
             .overlay(alignment: .bottom) {
+                // 고리(150pt)보다 넓어도 한 줄로 둔다. 고리 폭에 맞추면 두 줄로 꺾여 아래 글과 겹친다.
                 Text(summaryText)
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
-                    .offset(y: 26)
+                    .lineLimit(1)
+                    .fixedSize()
+                    .offset(y: 30)
             }
         }
 
@@ -193,7 +196,7 @@ struct WalkDayCard: View {
                 .font(.title2)
                 .foregroundStyle(.tertiary)
             Text("이 날은 걸음이 남지 않았어요")
-                .font(.caption)
+                .font(.body)
                 .foregroundStyle(.tertiary)
         }
     }
@@ -208,7 +211,7 @@ struct WalkDayCard: View {
                     }
                     if walk.walkCount > 1 {
                         Text("\(walk.walkCount)번 나갔어요")
-                            .font(.caption2)
+                            .font(.body)
                             .foregroundStyle(.tertiary)
                     }
                     Spacer()
@@ -223,7 +226,7 @@ struct WalkDayCard: View {
             }
 
             Text(note.isEmpty ? String(localized: "한 줄 남겨보세요") : note)
-                .font(.subheadline)
+                .font(.body)
                 .foregroundStyle(note.isEmpty ? .tertiary : .secondary)
                 .lineLimit(2)
                 .frame(maxWidth: .infinity, alignment: .leading)
@@ -234,8 +237,8 @@ struct WalkDayCard: View {
 
     private func stat(value: String, label: String) -> some View {
         HStack(spacing: 4) {
-            Text(value).font(.subheadline.bold())
-            Text(label).font(.caption2).foregroundStyle(.secondary)
+            Text(value).font(.body.bold())
+            Text(label).font(.body).foregroundStyle(.secondary)
         }
     }
 

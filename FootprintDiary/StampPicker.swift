@@ -92,7 +92,7 @@ struct StampPicker: View {
             Image(systemName: "signpost.right.and.left")
                 .foregroundStyle(Color(InkStyle.sealRed))
             Text("아직 가보지 않은 자리예요. ‘가볼 곳’으로 남고, 그 자리에 닿으면 다녀온 곳이 됩니다.")
-                .font(.caption)
+                .font(.body)
                 .foregroundStyle(.secondary)
                 .fixedSize(horizontal: false, vertical: true)
             Spacer(minLength: 0)
@@ -107,7 +107,7 @@ struct StampPicker: View {
     private var groupList: some View {
         VStack(alignment: .leading, spacing: 8) {
             Text("갈래")
-                .font(.subheadline.bold())
+                .font(.body.bold())
                 .foregroundStyle(.secondary)
 
             VStack(spacing: 0) {
@@ -141,7 +141,7 @@ struct StampPicker: View {
             Spacer(minLength: 8)
 
             Text("\(StampCatalog.kinds(in: group).count)가지")
-                .font(.caption)
+                .font(.body)
                 .foregroundStyle(.secondary)
 
             Image(systemName: "chevron.right")
@@ -230,7 +230,7 @@ private struct StampGrid: View {
         VStack(alignment: .leading, spacing: 8) {
             if let title {
                 Text(title)
-                    .font(.subheadline.bold())
+                    .font(.body.bold())
                     .foregroundStyle(.secondary)
             }
             LazyVGrid(columns: columns, spacing: 10) {
@@ -252,7 +252,7 @@ private struct StampGrid: View {
                     .frame(width: 38, height: 38)
                     .background(RoundedRectangle(cornerRadius: 10).fill(Color(InkStyle.sealRed)))
                 Text(kind.title)
-                    .font(.caption2.bold())
+                    .font(.body.bold())
                     .foregroundStyle(.primary)
                     .multilineTextAlignment(.center)
                     .lineLimit(2, reservesSpace: true)
@@ -343,7 +343,7 @@ struct StampEditor: View {
                     VStack(alignment: .leading, spacing: 2) {
                         Text(headline).font(.headline)
                         Text(subtitle)
-                            .font(.caption).foregroundStyle(.secondary)
+                            .font(.body).foregroundStyle(.secondary)
                     }
                 }
                 .padding(.vertical, 4)
@@ -480,7 +480,7 @@ struct StampEditor: View {
                 if stamp.isPlanned {
                     LabeledContent("처음") {
                         Text("가볼 곳으로 찍어 뒀던 자리")
-                            .font(.subheadline)
+                            .font(.body)
                             .foregroundStyle(.secondary)
                     }
                 }
@@ -514,7 +514,7 @@ struct StampEditor: View {
     private var visitButtonTitle: String {
         if alreadyToday { return String(localized: "오늘은 이미 남겼어요") }
         // 안 가본 자리의 첫 걸음은 '한 번 더'가 아니라 '가본 곳이 되는' 일이다.
-        return stamp.isUnvisited ? String(localized: "여기 왔어요 — 가본 곳으로") : String(localized: "여기 다녀왔어요")
+        return stamp.isUnvisited ? String(localized: "여기 왔어요 · 가본 곳으로") : String(localized: "여기 다녀왔어요")
     }
 
     /// 다녀온 날들. 가장 나중에 온 날이 위다 — 되짚어 볼 때 궁금한 것은 늘 최근 쪽이다.
@@ -526,13 +526,13 @@ struct StampEditor: View {
             ForEach(Array(shown.enumerated()), id: \.offset) { index, date in
                 HStack {
                     Text(visitDayText(date))
-                        .font(.subheadline)
+                        .font(.body)
                     Spacer()
                     // 마지막 칸이 곧 처음 간 날이다 (visitDates의 첫 자리를 뒤집어 놓은 것).
                     // '찍은 날'이라 하지 않는 까닭은, 가볼 곳으로 미리 찍어 둔 자리는
                     // 찍은 날과 처음 간 날이 다르기 때문이다.
                     Text(index == days.count - 1 ? "처음 간 날" : "\(days.count - index)번째")
-                        .font(.caption)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                 }
             }
@@ -540,7 +540,7 @@ struct StampEditor: View {
                 Button(showsAllVisits ? "접기" : "\(days.count - 3)번 더 보기") {
                     showsAllVisits.toggle()
                 }
-                .font(.subheadline)
+                .font(.body)
             }
         }
     }
@@ -709,7 +709,7 @@ struct StampEditor: View {
             if isAddingPhotos {
                 HStack(spacing: 8) {
                     ProgressView().controlSize(.small)
-                    Text("사진을 넣는 중").font(.caption).foregroundStyle(.secondary)
+                    Text("사진을 넣는 중").font(.body).foregroundStyle(.secondary)
                 }
             }
         }

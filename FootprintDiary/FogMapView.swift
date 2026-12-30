@@ -437,11 +437,11 @@ struct FogScreen: View {
         HStack(spacing: 14) {
             VStack(alignment: .leading, spacing: 2) {
                 Text("밝힌 땅 \(areaText(FogGrid.clearedAreaSquareKilometers(state.cells)))")
-                    .font(.subheadline.bold())
+                    .font(.body.bold())
                 Text(state.cells.isEmpty
                      ? "걸으면 지나온 길의 안개가 걷혀요"
                      : "걸어온 거리 \(distanceText(state.walkedDistance))")
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
             }
             Spacer(minLength: 0)
@@ -457,7 +457,7 @@ struct FogScreen: View {
     private func item(value: String, label: String) -> some View {
         VStack(spacing: 1) {
             Text(value).font(.headline)
-            Text(label).font(.caption2).foregroundStyle(.secondary)
+            Text(label).font(.body).foregroundStyle(.secondary)
         }
     }
 

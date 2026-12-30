@@ -109,7 +109,7 @@ struct DiscoveryReviewView: View {
                     .font(.title2.bold())
                     .foregroundStyle(Color("OrangeText"))
                 Text("처음 밟아 본 자리예요")
-                    .font(.subheadline)
+                    .font(.body)
                     .foregroundStyle(.secondary)
             } else {
                 Text("👣").font(.system(size: 40))
@@ -119,7 +119,7 @@ struct DiscoveryReviewView: View {
 
             if discoveryCount > 1 || pendingVisits.count > 1 {
                 Text(remainingText)
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
             }
         }
@@ -159,7 +159,7 @@ struct DiscoveryReviewView: View {
             Text("여기는 어디였나요?")
                 .font(.headline)
             Text(visitDescription(visit))
-                .font(.subheadline)
+                .font(.body)
                 .foregroundStyle(.secondary)
                 .multilineTextAlignment(.center)
         }
@@ -209,7 +209,7 @@ struct DiscoveryReviewView: View {
             Text(namedCount > 0 ? "\(namedCount)곳에 이름을 붙였어요" : "모든 장소를 확인했어요!")
                 .font(.headline)
             Text("도감에서 지금까지 모은 발자국을 볼 수 있어요")
-                .font(.caption)
+                .font(.body)
                 .foregroundStyle(.secondary)
         }
         .onAppear {

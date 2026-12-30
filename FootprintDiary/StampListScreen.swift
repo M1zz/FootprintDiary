@@ -161,7 +161,7 @@ struct StampListScreen: View {
     private func chip(title: String, symbol: String, isOn: Bool, act: @escaping () -> Void) -> some View {
         Button(action: act) {
             Label(title, systemImage: symbol)
-                .font(.subheadline.weight(isOn ? .semibold : .regular))
+                .font(.body.weight(isOn ? .semibold : .regular))
                 .labelStyle(.titleAndIcon)
                 .foregroundStyle(isOn ? Color.white : Color(InkStyle.ink))
                 .padding(.horizontal, 12)
@@ -310,7 +310,7 @@ struct StampListScreen: View {
                 .foregroundStyle(.secondary)
             Text(title).font(.headline)
             Text(detail)
-                .font(.footnote)
+                .font(.body)
                 .foregroundStyle(.secondary)
                 .multilineTextAlignment(.center)
         }
@@ -344,7 +344,7 @@ private struct StampRow: View {
                     // 찾기로 걸러 보거나 지도에서 눌러 들어오면 묶음 밖에서도 나온다.
                     if stamp.isUnvisited {
                         Text("가볼 곳")
-                            .font(.caption2.weight(.semibold))
+                            .font(.body.weight(.semibold))
                             .foregroundStyle(Color(InkStyle.sealRed))
                             .padding(.horizontal, 6)
                             .padding(.vertical, 2)
@@ -360,7 +360,7 @@ private struct StampRow: View {
                     if stamp.visitCount > 1 {
                         Text("\(stamp.visitCount)번")
                             .leeoRolling(stamp.visitCount)
-                            .font(.caption2.weight(.semibold))
+                            .font(.body.weight(.semibold))
                             .foregroundStyle(Color(InkStyle.sealRed))
                             .padding(.horizontal, 6)
                             .padding(.vertical, 2)
@@ -368,7 +368,7 @@ private struct StampRow: View {
                     }
                 }
                 Text(PlaceText.subtitle(for: stamp))
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
                     .lineLimit(1)
             }
@@ -480,17 +480,17 @@ private struct TodayTimeline: View {
                     .font(.footnote.weight(.semibold))
                     .foregroundStyle(Color(InkStyle.sealRed))
                 Text("여기 \(StayPrompt.stayText(visit)) 머무셨어요")
-                    .font(.subheadline.weight(.semibold))
+                    .font(.body.weight(.semibold))
                 Spacer(minLength: 0)
             }
 
             Text(visit.displayName)
-                .font(.footnote)
+                .font(.body)
                 .foregroundStyle(.secondary)
                 .lineLimit(2)
 
             Text("여기는 기록 안 해도 괜찮을까요?")
-                .font(.footnote)
+                .font(.body)
                 .foregroundStyle(.secondary)
 
             HStack(spacing: 8) {
@@ -498,7 +498,7 @@ private struct TodayTimeline: View {
                     onMark(visit)
                 } label: {
                     Text("여기 남기기")
-                        .font(.subheadline.weight(.semibold))
+                        .font(.body.weight(.semibold))
                         .foregroundStyle(.white)
                         .frame(maxWidth: .infinity)
                         .padding(.vertical, 9)
@@ -510,7 +510,7 @@ private struct TodayTimeline: View {
                     onLetGo(visit)
                 } label: {
                     Text("괜찮아요")
-                        .font(.subheadline)
+                        .font(.body)
                         .foregroundStyle(Color(InkStyle.ink))
                         .frame(maxWidth: .infinity)
                         .padding(.vertical, 9)
@@ -536,7 +536,7 @@ private struct TodayTimeline: View {
     private func row(_ moment: Moment, isFirst: Bool, isLast: Bool) -> some View {
         HStack(alignment: .top, spacing: 10) {
             Text(PlaceText.time(moment.time))
-                .font(.caption.monospacedDigit())
+                .font(.body.monospacedDigit())
                 .foregroundStyle(.secondary)
                 .frame(width: 58, alignment: .trailing)
                 .padding(.top, 12)
@@ -588,7 +588,7 @@ private struct TodayTimeline: View {
                             .font(.body.weight(.medium))
                             .foregroundStyle(.primary)
                         Text(PlaceText.subtitle(for: stamp, includeDay: false))
-                            .font(.caption)
+                            .font(.body)
                             .foregroundStyle(.secondary)
                         photoStrip(stamp)
                     }
@@ -620,7 +620,7 @@ private struct TodayTimeline: View {
                             .lineLimit(2)
                             .multilineTextAlignment(.leading)
                         Text(PlaceText.stayed(visit))
-                            .font(.caption)
+                            .font(.body)
                             .foregroundStyle(.secondary)
                     }
                 }
@@ -670,7 +670,7 @@ private struct TodayTimeline: View {
             Text("오늘은 아직 다녀온 곳이 없어요")
                 .font(.headline)
             Text("걷다가 스탬프를 찍으면 여기에 시간 순서대로 쌓입니다.\n머문 자리는 찍지 않아도 저절로 남습니다.")
-                .font(.footnote)
+                .font(.body)
                 .foregroundStyle(.secondary)
                 .multilineTextAlignment(.center)
         }

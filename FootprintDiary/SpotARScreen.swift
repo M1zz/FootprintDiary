@@ -121,10 +121,10 @@ struct SpotARScreen: View {
                 Label(spot.name, systemImage: spot.symbolName)
                     .font(.headline)
                 Text(distanceText)
-                    .font(.subheadline)
+                    .font(.body)
                     .foregroundStyle(canCapture ? .green : .secondary)
                 Label(fogText, systemImage: "cloud.fog.fill")
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
             }
             .padding(.horizontal, 14)
@@ -157,14 +157,14 @@ struct SpotARScreen: View {
         guard let distance else { return "안개 속" }
         if distance <= PhotoSpot.captureRadius { return "안개가 걷혔어요 · \(spot.landmarkKind.title)" }
         if distance < 400 { return "안개가 걷히는 중" }
-        return "안개가 짙어요 — 가까이 갈수록 걷혀요"
+        return "안개가 짙어요. 가까이 갈수록 걷혀요"
     }
 
     private var shutterArea: some View {
         VStack(spacing: 12) {
             if !canCapture {
                 Text("\(Int(PhotoSpot.captureRadius))m 안으로 들어가면 셔터가 열려요")
-                    .font(.caption)
+                    .font(.body)
                     .padding(.horizontal, 12)
                     .padding(.vertical, 6)
                     .background(.ultraThinMaterial, in: Capsule())
@@ -199,7 +199,7 @@ struct SpotARScreen: View {
                 .font(.headline)
                 .foregroundStyle(.green)
             Text("오늘 일기에 사진이 담겼어요")
-                .font(.caption)
+                .font(.body)
                 .foregroundStyle(.secondary)
 
             Button("닫기") { dismiss() }
@@ -273,7 +273,7 @@ struct SpotGuideFallbackView: View {
                         .foregroundStyle(.white.opacity(0.75))
                 }
                 Text(message)
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.white.opacity(0.6))
                     .multilineTextAlignment(.center)
             }

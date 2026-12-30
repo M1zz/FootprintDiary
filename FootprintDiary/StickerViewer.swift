@@ -277,7 +277,7 @@ struct StickerViewer: View {
                 // 한 줄 일러 두고, 한 번 만진 뒤에는 지운다.
                 if !played {
                     Text("쓸면 카드처럼 넘어가고, 두 번 두드리면 크게 볼 수 있어요")
-                        .font(.caption)
+                        .font(.body)
                         .foregroundStyle(.white.opacity(0.6))
                         .transition(.opacity)
                 }

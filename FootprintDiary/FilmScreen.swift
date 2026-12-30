@@ -159,7 +159,7 @@ struct FilmScreen: View {
                         span = item
                     } label: {
                         Text(LocalizedStringKey(item.rawValue))
-                            .font(.subheadline.weight(span == item ? .semibold : .regular))
+                            .font(.body.weight(span == item ? .semibold : .regular))
                             .foregroundStyle(span == item ? Color.white : Color(InkStyle.ink))
                             .padding(.horizontal, 14)
                             .padding(.vertical, 8)
@@ -186,7 +186,7 @@ struct FilmScreen: View {
         if span == .pick {
             DatePicker("어느 날", selection: $picked, in: pickableDays, displayedComponents: .date)
                 .datePickerStyle(.compact)
-                .font(.subheadline)
+                .font(.body)
                 .disabled(isExporting)
         }
     }
@@ -238,7 +238,7 @@ struct FilmScreen: View {
 
     private func dayLabel(for reel: WalkFilm.Reel, progress: Double) -> some View {
         Text(WalkFilm.caption(reel, progress: progress))
-            .font(.system(.subheadline, design: .serif, weight: .semibold))
+            .font(.system(.body, design: .serif, weight: .semibold))
             .foregroundStyle(Color(InkStyle.ink).opacity(0.75))
             .padding(.horizontal, 12)
             .padding(.vertical, 6)
@@ -251,7 +251,7 @@ struct FilmScreen: View {
         HStack(spacing: 6) {
             ProgressView().controlSize(.mini)
             Text("물과 산을 앉히는 중")
-                .font(.caption2)
+                .font(.body)
         }
         .padding(.horizontal, 10)
         .padding(.vertical, 6)
@@ -267,7 +267,7 @@ struct FilmScreen: View {
             Text(span.isSingleDay ? "이 날에는 그린 길이 없어요" : "이 기간에는 그린 길이 없어요")
                 .font(.headline)
             Text("걸으면 지나온 길이 순서대로 쌓입니다.")
-                .font(.footnote)
+                .font(.body)
                 .foregroundStyle(.secondary)
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
@@ -282,7 +282,7 @@ struct FilmScreen: View {
                 // 하루짜리 필름에 '8월 23일 → 8월 23일'이라 적으면 읽는 사람이 한 번 멈칫한다
                 if calendar.isDate(reel.start, inSameDayAs: reel.end) {
                     Text(WalkFilm.dayFormatter.string(from: reel.start))
-                        .font(.footnote)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                         .frame(maxWidth: .infinity)
                 } else {
@@ -293,14 +293,14 @@ struct FilmScreen: View {
                         Spacer(minLength: 8)
                         Text(WalkFilm.dayFormatter.string(from: reel.end))
                     }
-                    .font(.footnote)
+                    .font(.body)
                     .foregroundStyle(.secondary)
                 }
 
                 // 도장이 몇 번 찍히는지 미리 알려 준다 — 기간을 고르는 손이 이 수를 보고 움직인다
                 if !reel.marks.isEmpty {
                     Text("새로 닿은 자리 \(reel.marks.count)곳이 지나는 길에 찍힙니다")
-                        .font(.caption)
+                        .font(.body)
                         .foregroundStyle(Color(InkStyle.sealRed))
                 }
             }
@@ -316,7 +316,7 @@ struct FilmScreen: View {
                 ProgressView(value: exportProgress)
                     .tint(Color(InkStyle.sealRed))
                 Text("영상을 만드는 중 \(Int(exportProgress * 100))%")
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
                     .leeoRolling(Int(exportProgress * 100))
             }

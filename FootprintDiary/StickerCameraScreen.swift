@@ -240,7 +240,7 @@ struct StickerCameraScreen: View {
     private var shutterBar: some View {
         VStack(spacing: 10) {
             Text("창 안에 담긴 것만 남고 배경은 지워져요")
-                .font(.caption)
+                .font(.body)
                 .foregroundStyle(.white.opacity(0.7))
 
             Button {
@@ -270,7 +270,7 @@ struct StickerCameraScreen: View {
                 .foregroundStyle(.white)
             if camera.permissionDenied {
                 Text("설정 앱 > 벅뚜벅뚜 > 카메라를 켜 주세요.")
-                    .font(.caption)
+                    .font(.body)
                     .multilineTextAlignment(.center)
                     .foregroundStyle(.white.opacity(0.7))
                 Button("설정 열기") {
@@ -291,7 +291,7 @@ struct StickerCameraScreen: View {
             Spacer(minLength: 0)
 
             Text("지도에서는 이렇게 보여요")
-                .font(.subheadline.weight(.medium))
+                .font(.body.weight(.medium))
                 .foregroundStyle(.white.opacity(0.85))
 
             // 지도 위에 실제로 얹힌 모습 그대로 보여 준다.
@@ -321,7 +321,7 @@ struct StickerCameraScreen: View {
 
             if !liftedSubject {
                 Text("또렷한 것이 없어 배경을 지우지 못했어요. 물건에 가까이 대고 다시 찍어 보세요.")
-                    .font(.caption)
+                    .font(.body)
                     .multilineTextAlignment(.center)
                     .foregroundStyle(.white.opacity(0.6))
                     .padding(.horizontal, 32)

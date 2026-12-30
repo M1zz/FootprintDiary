@@ -202,7 +202,7 @@ private struct DayTimelapsePlayerView: View {
             Text(Self.dayFormatter.string(from: day))
                 .font(.headline)
             Text("\(Self.timeFormatter.string(from: frames[index].time)) · 발자국 \(visitedCount)/\(visits.count)")
-                .font(.caption)
+                .font(.body)
                 .foregroundStyle(.secondary)
         }
         .padding(.horizontal, 16)
@@ -224,7 +224,7 @@ private struct DayTimelapsePlayerView: View {
 
             HStack {
                 Text(Self.timeFormatter.string(from: visits.first?.arrivalDate ?? day))
-                    .font(.caption2)
+                    .font(.body)
                     .foregroundStyle(.secondary)
 
                 Spacer()
@@ -256,7 +256,7 @@ private struct DayTimelapsePlayerView: View {
                     }
                 } label: {
                     Text(speedLabel(speed))
-                        .font(.caption.bold())
+                        .font(.body.bold())
                         .padding(.horizontal, 10)
                         .padding(.vertical, 6)
                         .background(Capsule().fill(Color.accentColor.opacity(0.15)))

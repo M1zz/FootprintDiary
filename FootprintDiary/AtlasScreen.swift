@@ -748,10 +748,10 @@ struct AtlasScreen: View {
 
             VStack(alignment: .leading, spacing: 2) {
                 Text(stamp.displayName)
-                    .font(.subheadline.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .lineLimit(1)
                 Text("가보려던 곳이에요. 다녀온 곳으로 남길까요?")
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
                     .lineLimit(2)
             }
@@ -760,11 +760,11 @@ struct AtlasScreen: View {
 
             VStack(spacing: 6) {
                 Button("다녀왔어요") { confirmArrival(stamp) }
-                    .font(.caption.weight(.semibold))
+                    .font(.body.weight(.semibold))
                     .buttonStyle(.borderedProminent)
                     .tint(Color(InkStyle.sealRed))
                 Button("아직요") { declineArrival(stamp) }
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
                     .buttonStyle(.plain)
             }
@@ -939,7 +939,7 @@ struct AtlasScreen: View {
                 .foregroundStyle(Color(InkStyle.sealRed))
                 .frame(width: 18)
             Text(.init(text))
-                .font(.footnote)
+                .font(.body)
                 .foregroundStyle(.secondary)
                 .fixedSize(horizontal: false, vertical: true)
             Spacer(minLength: 0)
