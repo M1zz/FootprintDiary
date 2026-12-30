@@ -11,6 +11,7 @@
 //
 
 import SwiftUI
+import LeeoKit
 import SwiftData
 
 enum WalkExport {
@@ -143,7 +144,7 @@ private struct WalkExportRow: View {
             HStack {
                 Label(format.title, systemImage: format.symbol)
                 Spacer()
-                if isWorking { ProgressView() }
+                LeeoPhaseIcon(isWorking ? .loading : .idle)
             }
         }
         .foregroundStyle(.primary)

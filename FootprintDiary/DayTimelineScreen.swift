@@ -29,6 +29,7 @@
 //
 
 import SwiftUI
+import LeeoKit
 import SwiftData
 import CoreLocation
 
@@ -215,9 +216,11 @@ struct DayTimelineScreen: View {
                 .font(.system(.title2, design: .serif, weight: .bold))
             HStack(spacing: 6) {
                 Text("들른 곳 \(entries.count)곳")
+                    .leeoRolling(entries.count)
                 if walkedToday >= 1 {
                     Text("·")
                     Text("\(DayTimeline.distanceText(walkedToday)) 걸음")
+                        .leeoRolling(DayTimeline.distanceText(walkedToday))
                 }
             }
             .font(.subheadline)

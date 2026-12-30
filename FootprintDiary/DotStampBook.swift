@@ -12,6 +12,7 @@
 //
 
 import SwiftUI
+import LeeoKit
 import SwiftData
 import CoreLocation
 
@@ -189,6 +190,7 @@ struct DotStampBook: View {
                 Text("\(stamp.visitCount)번")
                     .font(.caption2)
                     .foregroundStyle(.secondary)
+                    .leeoRolling(stamp.visitCount)
             }
         }
         .frame(maxWidth: .infinity)

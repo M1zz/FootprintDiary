@@ -17,6 +17,7 @@
 //
 
 import SwiftUI
+import LeeoKit
 import SwiftData
 import CoreLocation
 
@@ -237,6 +238,7 @@ struct StampListScreen: View {
                             Label("아직 가보지 않은 곳", systemImage: "signpost.right.and.left")
                             Spacer()
                             Text("\(unvisited.count)곳")
+                                .leeoRolling(unvisited.count)
                         }
                     } footer: {
                         Text("지도에 미리 찍어 둔 자리예요. 그 자리에 닿으면 다녀온 곳이 됩니다.")
@@ -262,6 +264,7 @@ struct StampListScreen: View {
                             Text(section.group.title)
                             Spacer()
                             Text("\(section.stamps.count)곳")
+                                .leeoRolling(section.stamps.count)
                         }
                     }
                 }
@@ -356,6 +359,7 @@ private struct StampRow: View {
                     // 한 번만 간 곳에는 붙이지 않는다 — 다 붙으면 아무 말도 하지 않는 표가 된다.
                     if stamp.visitCount > 1 {
                         Text("\(stamp.visitCount)번")
+                            .leeoRolling(stamp.visitCount)
                             .font(.caption2.weight(.semibold))
                             .foregroundStyle(Color(InkStyle.sealRed))
                             .padding(.horizontal, 6)

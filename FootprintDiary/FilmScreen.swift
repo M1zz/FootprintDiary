@@ -10,6 +10,7 @@
 //
 
 import SwiftUI
+import LeeoKit
 import SwiftData
 import MapKit
 
@@ -317,6 +318,7 @@ struct FilmScreen: View {
                 Text("영상을 만드는 중 \(Int(exportProgress * 100))%")
                     .font(.caption)
                     .foregroundStyle(.secondary)
+                    .leeoRolling(Int(exportProgress * 100))
             }
             .padding(.vertical, 6)
         } else {
