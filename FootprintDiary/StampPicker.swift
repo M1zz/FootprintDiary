@@ -322,6 +322,9 @@ struct StampEditor: View {
     @State private var showsAllVisits = false
     /// 이 화면에서 지웠는지. 지운 뒤에는 떠나면서 다시 쓰지 않는다.
     @State private var isGone = false
+    /// 크게 펼쳐 보고 있는 사진
+    @State private var zoomedPhoto: StampPhoto?
+    @Namespace private var photoZoom
 
     var body: some View {
         Form {
@@ -385,6 +388,15 @@ struct StampEditor: View {
                     onDelete()
                     dismiss()
                 }
+            }
+        }
+        .leeoZoomOverlay(item: $zoomedPhoto, in: photoZoom) { photo in
+            if let image = UIImage(data: photo.data) {
+                Image(uiImage: image)
+                    .resizable()
+                    .scaledToFit()
+                    .clipShape(RoundedRectangle(cornerRadius: 10))
+                    .padding(16)
             }
         }
         .navigationTitle("스탬프")
@@ -711,6 +723,9 @@ struct StampEditor: View {
                 .scaledToFill()
                 .frame(width: 88, height: 88)
                 .clipShape(RoundedRectangle(cornerRadius: 10))
+                .leeoZoomSource(id: photo.id, in: photoZoom, isOpen: zoomedPhoto?.id == photo.id)
+                .onTapGesture { zoomedPhoto = photo }
+                .accessibilityAddTraits(.isButton)
                 .contextMenu {
                     Button("사진 지우기", role: .destructive) { delete(photo) }
                 }

@@ -185,6 +185,7 @@ struct DiaryScreen: View {
                         .font(.system(.largeTitle, weight: .bold))
                         .monospacedDigit()
                         .foregroundStyle(Color(DotTrail.newText))
+                        .leeoRolling(DayTimeline.distanceText(newThisWeek))
                 }
                 .accessibilityElement(children: .combine)
                 .padding(.bottom, 14)
@@ -355,6 +356,9 @@ struct DiaryDayView: View {
     @State private var selectedPhotos: [PhotosPickerItem] = []
     @State private var loaded = false
     @State private var pendingSave: Task<Void, Never>?
+    /// 크게 펼쳐 보고 있는 사진
+    @State private var zoomedPhoto: DiaryPhoto?
+    @Namespace private var photoZoom
 
     private var calendar: Calendar { .current }
 
@@ -469,6 +473,15 @@ struct DiaryDayView: View {
                 }
             }
         }
+        .leeoZoomOverlay(item: $zoomedPhoto, in: photoZoom) { photo in
+            if let image = UIImage(data: photo.data) {
+                Image(uiImage: image)
+                    .resizable()
+                    .scaledToFit()
+                    .clipShape(RoundedRectangle(cornerRadius: 10))
+                    .padding(16)
+            }
+        }
         .navigationTitle(navTitle)
         .navigationBarTitleDisplayMode(.inline)
         .onAppear {
@@ -504,6 +517,9 @@ struct DiaryDayView: View {
                 .scaledToFill()
                 .frame(width: 88, height: 88)
                 .clipShape(RoundedRectangle(cornerRadius: 10))
+                .leeoZoomSource(id: photo.id, in: photoZoom, isOpen: zoomedPhoto?.id == photo.id)
+                .onTapGesture { zoomedPhoto = photo }
+                .accessibilityAddTraits(.isButton)
                 .contextMenu {
                     Button("삭제", role: .destructive) {
                         deletePhoto(photo)
