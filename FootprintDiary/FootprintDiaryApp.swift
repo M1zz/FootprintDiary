@@ -72,7 +72,7 @@ struct FootprintDiaryApp: App {
                 CloudSync.isAttached = false
                 StoreRecovery.run(into: container, opened: StoreLocation.url, group: StoreLocation.groupURL)
             } catch {
-                container = StoreFallback.memoryContainer(schema: schema, after: error)
+                container = LeeoStoreFallback.memoryContainer(schema: schema, after: error)
                 CloudSync.isAttached = false
             }
         }
@@ -118,7 +118,7 @@ struct FootprintDiaryApp: App {
                 .leeoCelebrations(appName: FootprintDiarySpec.displayName)
                 // App Store 이벤트 링크(<번들 ID>://paywall)로 열리면 요금제를 띄운다 (LeeoKit).
                 .leeoPaywallLink { PaywallView() }
-                .storeFallbackNotice()
+                .leeoStoreFallbackNotice()
                 .task { await cloudSync.refresh() }
                 // 영수증을 읽어 칸을 정한다. 팁 상품과 끝나지 않은 팁은 LeeoStore 가 함께 챙긴다.
                 .task { await PurchaseManager.shared.refresh() }
