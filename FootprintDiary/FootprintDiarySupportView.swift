@@ -140,6 +140,9 @@ struct FootprintDiarySupportView: View {
                     Text("어떤 화면이 쓰이는지 익명으로만 셉니다. 걸은 자리와 일기 글은 보내지 않아요.")
                 }
             }
+            // 피사계 심도: 설정 위로 창이 뜬 동안 설정이 뒤로 물러난다
+            .leeoDepth(showDiagnostics || showWhatsNew || paywallFeature != nil
+                       || showPlans || showLifetimePlans || showGraduation)
             .sheet(isPresented: $showDiagnostics) {
                 TrackingDiagnosticsView()
             }

@@ -87,6 +87,8 @@ struct DiaryScreen: View {
                 case .calendar: calendarBody
                 }
             }
+            // 옆으로 돌리기: 목록과 달력은 같은 일지의 옆자리다
+            .leeoPan(Layout.allCases.firstIndex(of: layout) ?? 0)
             .background(tab != nil ? Color(DotTrail.paper) : Color(.systemGroupedBackground))
             .navigationTitle(tab != nil ? "일지" : "탐험 일지")
             .navigationBarTitleDisplayMode(tab != nil ? .inline : .automatic)
