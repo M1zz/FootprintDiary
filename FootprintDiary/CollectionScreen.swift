@@ -191,7 +191,7 @@ struct CollectionScreen: View {
                 .minimumScaleFactor(0.6)
                 .lineLimit(1)
             Text(label)
-                .font(.caption)
+                .font(.body)
                 .foregroundStyle(.secondary)
         }
         .frame(maxWidth: .infinity, alignment: .leading)
@@ -232,7 +232,7 @@ struct CollectionScreen: View {
                 .foregroundStyle(province.isVisited ? .primary : .secondary)
             if province.isVisited {
                 Text(province.progressText)
-                    .font(.caption2)
+                    .font(.body)
                     .foregroundStyle(.secondary)
                 if let ratio = province.ratio {
                     ProgressView(value: ratio)
@@ -241,7 +241,7 @@ struct CollectionScreen: View {
                 }
             } else {
                 Text("미발견")
-                    .font(.caption2)
+                    .font(.body)
                     .foregroundStyle(.tertiary)
             }
         }
@@ -312,7 +312,7 @@ struct CollectionScreen: View {
                     .frame(width: 132, height: 100)
             }
             Text(spot.name)
-                .font(.caption)
+                .font(.body)
                 .lineLimit(1)
                 .padding(.horizontal, 8)
                 .padding(.bottom, 8)
@@ -334,14 +334,14 @@ struct CollectionScreen: View {
                     ForEach(Array(stats.discoveries.prefix(8)), id: \.persistentModelID) { visit in
                         HStack(spacing: 12) {
                             Text("#\(visit.discoveryIndex)")
-                                .font(.caption.bold())
+                                .font(.body.bold())
                                 .foregroundStyle(Color("OrangeText"))
                                 .frame(width: 44, alignment: .leading)
                             VStack(alignment: .leading, spacing: 2) {
                                 Text(visit.displayName)
                                     .lineLimit(1)
                                 Text(dateText(visit.arrivalDate))
-                                    .font(.caption)
+                                    .font(.body)
                                     .foregroundStyle(.secondary)
                             }
                             Spacer()
@@ -377,7 +377,7 @@ struct CollectionScreen: View {
                                 .lineLimit(1)
                             Spacer()
                             Text("\(place.visitCount)번")
-                                .font(.subheadline.bold())
+                                .font(.body.bold())
                                 .foregroundStyle(.secondary)
                         }
                         .padding(.vertical, 10)
@@ -398,13 +398,13 @@ struct CollectionScreen: View {
         HStack {
             Text(title).font(.headline)
             Spacer()
-            Text(detail).font(.caption).foregroundStyle(.secondary)
+            Text(detail).font(.body).foregroundStyle(.secondary)
         }
     }
 
     private func emptyRow(_ text: String) -> some View {
         Text(text)
-            .font(.caption)
+            .font(.body)
             .foregroundStyle(.secondary)
             .frame(maxWidth: .infinity, alignment: .leading)
             .padding(14)
@@ -433,14 +433,14 @@ struct ProvinceDetailSheet: View {
                             Text(province.progressText)
                                 .font(.largeTitle.bold())
                             Text(province.districtTotal > 0 ? "시·군·구 수집" : "밟은 지역")
-                                .font(.caption)
+                                .font(.body)
                                 .foregroundStyle(.secondary)
                         }
                         Spacer()
                         VStack(alignment: .trailing, spacing: 2) {
                             Text("\(province.visitCount)")
                                 .font(.title2.bold())
-                            Text("발자국").font(.caption).foregroundStyle(.secondary)
+                            Text("발자국").font(.body).foregroundStyle(.secondary)
                         }
                     }
 
@@ -452,7 +452,7 @@ struct ProvinceDetailSheet: View {
                         Text(province.isVisited
                              ? "이 지역의 발자국은 있지만 아직 세부 지역을 확인하지 못했어요."
                              : "아직 이 지역에는 발자국이 없어요.")
-                            .font(.subheadline)
+                            .font(.body)
                             .foregroundStyle(.secondary)
                     } else {
                         FlowChips(items: province.districts)
@@ -476,7 +476,7 @@ struct FlowChips: View {
         FlowLayout(spacing: 8) {
             ForEach(items, id: \.self) { item in
                 Text(item)
-                    .font(.subheadline)
+                    .font(.body)
                     .padding(.horizontal, 12)
                     .padding(.vertical, 7)
                     .background(Capsule().fill(Color.accentColor.opacity(0.15)))

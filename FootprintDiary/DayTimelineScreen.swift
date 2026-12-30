@@ -223,7 +223,7 @@ struct DayTimelineScreen: View {
                         .leeoRolling(DayTimeline.distanceText(walkedToday))
                 }
             }
-            .font(.subheadline)
+            .font(.body)
             .foregroundStyle(.secondary)
 
             if pendingCount > 0 {
@@ -231,7 +231,7 @@ struct DayTimelineScreen: View {
                 // 아래까지 내려가 보기 전에는 답할 것이 남았는지 알 수 없다.
                 Label("다녀오신 게 맞는지 \(pendingCount)곳 여쭤볼게요",
                       systemImage: "questionmark.circle")
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(Color(InkStyle.sealRed))
                     .padding(.top, 2)
             }
@@ -249,11 +249,11 @@ struct DayTimelineScreen: View {
                 // 한 줄로 세운다. '오전 9:11'이 두 줄로 접히면 옆의 표시와 높이가
                 // 어긋나, 훑어 내릴 때 시각과 자리가 짝지어 보이지 않는다.
                 Text(stop.arrival, format: .dateTime.hour().minute())
-                    .font(.subheadline.monospacedDigit().weight(.semibold))
+                    .font(.body.monospacedDigit().weight(.semibold))
                     .lineLimit(1)
                     .minimumScaleFactor(0.8)
                 Text(DayTimeline.durationText(stop.duration))
-                    .font(.caption2)
+                    .font(.body)
                     .foregroundStyle(.secondary)
                     .lineLimit(1)
             }
@@ -268,7 +268,7 @@ struct DayTimelineScreen: View {
 
                 if let subtitle = subtitle(of: entry) {
                     Text(subtitle)
-                        .font(.caption)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                 }
 
@@ -327,7 +327,7 @@ struct DayTimelineScreen: View {
             .frame(width: 28)
 
             Text("\(DayTimeline.distanceText(leg.distance)) 걸어서 \(DayTimeline.durationText(leg.duration))")
-                .font(.caption)
+                .font(.body)
                 .foregroundStyle(.secondary)
             Spacer(minLength: 0)
         }
@@ -342,7 +342,7 @@ struct DayTimelineScreen: View {
             Button("아니에요") { decline(entry) }
                 .buttonStyle(.bordered)
         }
-        .font(.caption)
+        .font(.body)
         .controlSize(.small)
     }
 
@@ -355,7 +355,7 @@ struct DayTimelineScreen: View {
             Label("여기 찍어 두기", systemImage: "plus.circle")
         }
         .buttonStyle(.bordered)
-        .font(.caption)
+        .font(.body)
         .controlSize(.small)
     }
 
@@ -389,7 +389,7 @@ struct DayTimelineScreen: View {
             Text("오늘은 아직 머문 자리가 없어요")
                 .font(.headline)
             Text("한 곳에 \(Int(DayTimeline.minimumDwell / 60))분 넘게 머물면\n그 자리가 오늘의 발자취에 섭니다.")
-                .font(.subheadline)
+                .font(.body)
                 .foregroundStyle(.secondary)
                 .multilineTextAlignment(.center)
         }

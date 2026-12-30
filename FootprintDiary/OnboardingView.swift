@@ -145,7 +145,7 @@ struct OnboardingView: View {
                 // 곧 도장이 내려앉을 자리다 — 안내가 그 위를 덮으면 정작 보여 주려던
                 // 장면을 안내가 가린다.
                 Text(hasLocation ? "아직 아무것도 없는 종이" : "지금 있는 곳을 찾는 중")
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
                     .padding(.horizontal, 10)
                     .padding(.vertical, 5)
@@ -198,7 +198,7 @@ struct OnboardingView: View {
                 Text("세상은 이미 다른 지도가 다 그려 두었어요.\n여기에는 **당신이 두 발로 지난 자리만** 남습니다.")
                 Text("차나 지하철로 지난 길은 그려지지 않아요.\n걸어야만 한 점씩 찍힙니다.")
             }
-            .font(.callout)
+            .font(.body)
             .foregroundStyle(.secondary)
             .multilineTextAlignment(.center)
             .lineSpacing(3)
@@ -214,14 +214,14 @@ struct OnboardingView: View {
                 .multilineTextAlignment(.center)
 
             Text("빈 종이는 그것만으로는 어디가 어딘지 알 수 없어요.\n지금 계신 자리가 **첫 기준점**이 됩니다.")
-                .font(.callout)
+                .font(.body)
                 .foregroundStyle(.secondary)
                 .multilineTextAlignment(.center)
                 .lineSpacing(3)
 
             if !hasLocation {
                 Label("지금 위치를 찾고 있어요", systemImage: "location.magnifyingglass")
-                    .font(.footnote)
+                    .font(.body)
                     .foregroundStyle(.secondary)
             }
         }
@@ -237,7 +237,7 @@ struct OnboardingView: View {
                 Text("이제 걸어 보세요.\n지나온 자리가 한 점씩 이 종이에 찍힙니다.")
                 Text("자주 가는 곳에 **도착하면 그 자리에서 한 번 더** 찍어 주세요.\n기준이 둘이 되면 백지에서도 방향이 잡힙니다.")
             }
-            .font(.callout)
+            .font(.body)
             .foregroundStyle(.secondary)
             .multilineTextAlignment(.center)
             .lineSpacing(3)
@@ -255,7 +255,7 @@ struct OnboardingView: View {
             VStack(spacing: 10) {
                 primaryButton("지금 자리에 찍기", enabled: hasLocation) { showPicker = true }
                 Text("집·일터처럼 기준이 될 만한 것으로 골라 주세요.")
-                    .font(.caption)
+                    .font(.body)
                     .foregroundStyle(.secondary)
             }
         default:

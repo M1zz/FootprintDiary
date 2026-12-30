@@ -331,7 +331,7 @@ final class LocationManager: NSObject, ObservableObject, CLLocationManagerDelega
         Task { @MainActor [weak self] in
             try? await Task.sleep(nanoseconds: UInt64(deadline * 1_000_000_000))
             guard let self, !self.didReceiveMotion, self.isDetectingActivity else { return }
-            self.diagnostics.motionState = String(localized: "대답 없음 — 걷기 판정 없이 기록")
+            self.diagnostics.motionState = String(localized: "대답 없음: 걷기 판정 없이 기록")
             self.addUpdateReason(.walking)
         }
     }
@@ -375,7 +375,7 @@ final class LocationManager: NSObject, ObservableObject, CLLocationManagerDelega
         if isInVehicleHold {
             // 차에 타고 있는 동안 몇 걸음 잡히는 건 진동이다. 꾸준히 걸어야 내린 것으로 본다.
             guard isSustained else {
-                diagnostics.motionState = String(localized: "탈것에서 내렸는지 확인 중 — 걸음 \(recentSteps.reduce(0) { $0 + $1.steps })")
+                diagnostics.motionState = String(localized: "탈것에서 내렸는지 확인 중, 걸음 \(recentSteps.reduce(0) { $0 + $1.steps })")
                 return
             }
         }

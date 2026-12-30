@@ -142,13 +142,13 @@ struct MapScreen: View {
             Image(systemName: "location.slash.fill")
                 .foregroundStyle(.secondary)
             Text("걷기 기록이 꺼져 있어요. 걸어도 길이 남지 않아요.")
-                .font(.caption)
+                .font(.body)
                 .foregroundStyle(.secondary)
             Spacer()
             Button("켜기") {
                 locationManager.isTrackingEnabled = true
             }
-            .font(.caption.bold())
+            .font(.body.bold())
         }
         .padding(.horizontal)
         .padding(.vertical, 8)
@@ -292,7 +292,7 @@ struct PlaceDetailSheet: View {
             VStack(spacing: 14) {
                 if place.isDiscovered {
                     Text("\(place.discoveryIndex)번째 발견")
-                        .font(.caption.bold())
+                        .font(.body.bold())
                         .foregroundStyle(Color("OrangeText"))
                         .padding(.horizontal, 10)
                         .padding(.vertical, 4)
@@ -312,7 +312,7 @@ struct PlaceDetailSheet: View {
 
                 if place.isFavorite {
                     Label("단골로 등록된 자리예요", systemImage: "star.fill")
-                        .font(.caption)
+                        .font(.body)
                         .foregroundStyle(Color("YellowText"))
                 }
 
@@ -321,7 +321,7 @@ struct PlaceDetailSheet: View {
                 Button("이 자리의 발자국 지우기", role: .destructive) {
                     showDeleteConfirm = true
                 }
-                .font(.callout)
+                .font(.body)
             }
             .padding()
             .navigationTitle(place.name ?? "이름 없는 자리")
@@ -352,7 +352,7 @@ struct PlaceDetailSheet: View {
     private func stat(value: String, label: String) -> some View {
         VStack(spacing: 2) {
             Text(value).font(.headline)
-            Text(label).font(.caption2).foregroundStyle(.secondary)
+            Text(label).font(.body).foregroundStyle(.secondary)
         }
     }
 

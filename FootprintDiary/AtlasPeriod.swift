@@ -130,7 +130,7 @@ struct AtlasPeriodPicker: View {
                     .buttonStyle(.plain)
                 } footer: {
                     Text("고른 기간에 걸은 길과 그 기간에 찍은 도장만 지도에 남습니다.")
-                        .font(.subheadline)
+                        .font(.body)
                 }
 
                 if isCustom {

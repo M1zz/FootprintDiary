@@ -42,6 +42,11 @@ struct TodayWalkAccessoryView: View {
         }
     }
 
+    private var distance: some View {
+        Text(WalkFormat.distance(snapshot.newMeters))
+            .font(.title2.weight(.semibold))
+    }
+
     @ViewBuilder
     private var unlocked: some View {
         switch family {
@@ -53,13 +58,19 @@ struct TodayWalkAccessoryView: View {
         case .accessoryRectangular:
             VStack(alignment: .leading, spacing: 1) {
                 Label("오늘 그은 길", systemImage: "shoeprints.fill")
-                    .font(.caption2)
+                    .font(.body)
                     .widgetAccentable()
-                Text(WalkFormat.distance(snapshot.newMeters))
-                    .font(.title2.weight(.semibold))
-                Text(snapshot.newPlaces > 0 ? "처음 밟은 자리 \(snapshot.newPlaces)곳" : "걸은 거리 \(WalkFormat.distance(snapshot.walkedMeters))")
-                    .font(.caption2)
-                    .foregroundStyle(.secondary)
+                // 글자가 본문 크기라 세 줄은 칸을 넘친다. 덧붙임 글은 거리 옆에 두고, 자리가 모자라면 뺀다.
+                ViewThatFits(in: .horizontal) {
+                    HStack(alignment: .firstTextBaseline, spacing: 6) {
+                        distance
+                        Text(snapshot.newPlaces > 0 ? "처음 밟은 자리 \(snapshot.newPlaces)곳" : "걸은 거리 \(WalkFormat.distance(snapshot.walkedMeters))")
+                            .font(.body)
+                            .foregroundStyle(.secondary)
+                    }
+                    distance
+                }
+                .lineLimit(1)
             }
             .frame(maxWidth: .infinity, alignment: .leading)
 

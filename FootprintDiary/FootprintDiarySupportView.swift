@@ -65,13 +65,13 @@ struct FootprintDiarySupportView: View {
                                 VStack(alignment: .leading, spacing: 3) {
                                     Text(mode.title).font(.body.weight(.medium))
                                     Text(mode.summary)
-                                        .font(.caption)
+                                        .font(.body)
                                         .foregroundStyle(.secondary)
                                     if locationManager.trackingMode == mode {
                                         VStack(alignment: .leading, spacing: 2) {
                                             ForEach(mode.details, id: \.self) { detail in
                                                 Label(detail, systemImage: "circle.fill")
-                                                    .font(.caption2)
+                                                    .font(.body)
                                                     .foregroundStyle(.secondary)
                                                     .labelStyle(BulletLabelStyle())
                                             }
@@ -186,7 +186,7 @@ struct FootprintDiarySupportView: View {
                     }
                     Spacer()
                     VStack(alignment: .trailing, spacing: 2) {
-                        Text(record.todayMeters >= 1 ? "+\(DayTimeline.distanceText(record.todayMeters))" : "—")
+                        Text(record.todayMeters >= 1 ? "+\(DayTimeline.distanceText(record.todayMeters))" : "-")
                             .font(.title3.weight(.semibold).monospacedDigit())
                             .foregroundStyle(record.todayMeters >= 1 ? Color(DotPalette.today) : .secondary)
                             .leeoRolling(DayTimeline.distanceText(record.todayMeters))
@@ -209,7 +209,7 @@ struct FootprintDiarySupportView: View {
                         VStack(alignment: .leading, spacing: 2) {
                             Text(destination.title)
                             Text(destination.summary)
-                                .font(.caption)
+                                .font(.body)
                                 .foregroundStyle(.secondary)
                         }
                         Spacer()
@@ -327,7 +327,7 @@ struct FootprintDiarySupportView: View {
                 VStack(alignment: .leading, spacing: 3) {
                     Text(cloudSync.title).font(.body.weight(.medium))
                     Text(cloudSync.detail)
-                        .font(.caption)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                 }
             }

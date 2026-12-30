@@ -179,7 +179,7 @@ struct DiaryScreen: View {
             LazyVStack(alignment: .leading, spacing: 0) {
                 VStack(alignment: .leading, spacing: 0) {
                     Text("이번 주 처음 걸은 길")
-                        .font(.footnote)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                     Text(DayTimeline.distanceText(newThisWeek))
                         .font(.system(.largeTitle, weight: .bold))
@@ -211,7 +211,7 @@ struct DiaryScreen: View {
                     Circle().fill(Color(DotTrail.again)).frame(width: 8, height: 8).padding(.leading, 8)
                     Text("걸어 본 길")
                 }
-                .font(.caption)
+                .font(.body)
                 .foregroundStyle(.secondary)
                 .padding(.top, 12)
                 .accessibilityHidden(true)
@@ -315,7 +315,7 @@ private struct DotDayRow: View {
             .accessibilityHidden(true)
             if !note.isEmpty {
                 Text(note)
-                    .font(.subheadline)
+                    .font(.body)
                     .foregroundStyle(.secondary)
                     .lineLimit(1)
             }
@@ -334,7 +334,7 @@ private struct DotDayRow: View {
     private var summary: some View {
         if walked {
             Text("\(Text(DayTimeline.distanceText(entry.walk.distance))) 중 \(Text(DayTimeline.distanceText(entry.newDistance)).fontWeight(.semibold).foregroundColor(Color(DotTrail.newText)))가 처음")
-                .font(.subheadline)
+                .font(.body)
                 .foregroundStyle(.secondary)
         }
     }
@@ -410,14 +410,14 @@ struct DiaryDayView: View {
                                 Text(stamp.displayName)
                                 if !stamp.note.isEmpty {
                                     Text(stamp.note)
-                                        .font(.caption)
+                                        .font(.body)
                                         .foregroundStyle(.secondary)
                                         .lineLimit(1)
                                 }
                             }
                             Spacer()
                             Text(timeText(stamp.createdAt))
-                                .font(.caption)
+                                .font(.body)
                                 .foregroundStyle(.secondary)
                         }
                     }
@@ -436,7 +436,7 @@ struct DiaryDayView: View {
                             Text(visit.displayName)
                             Spacer()
                             Text(timeText(visit.arrivalDate))
-                                .font(.caption)
+                                .font(.body)
                                 .foregroundStyle(.secondary)
                         }
                     }

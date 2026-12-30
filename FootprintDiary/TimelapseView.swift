@@ -195,7 +195,7 @@ private struct TimelapsePlayerView: View {
             Text(Self.dayFormatter.string(from: day))
                 .font(.headline)
             Text(count > 0 ? "발자국 \(count)개" : "발자국 없음")
-                .font(.caption)
+                .font(.body)
                 .foregroundStyle(.secondary)
         }
         .padding(.horizontal, 16)
@@ -232,7 +232,7 @@ private struct TimelapsePlayerView: View {
 
                 HStack {
                     Text(Self.shortDayFormatter.string(from: activeDays.first ?? .now))
-                        .font(.caption2)
+                        .font(.body)
                         .foregroundStyle(.secondary)
 
                     Spacer()
@@ -264,7 +264,7 @@ private struct TimelapsePlayerView: View {
                         }
                     } label: {
                         Text(speedLabel(speed))
-                            .font(.caption.bold())
+                            .font(.body.bold())
                             .padding(.horizontal, 10)
                             .padding(.vertical, 6)
                             .background(Capsule().fill(Color.accentColor.opacity(0.15)))

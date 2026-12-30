@@ -7534,9 +7534,6 @@
     "·" : {
       "shouldTranslate" : false
     },
-    "—" : {
-      "shouldTranslate" : false
-    },
     "‘%@’에 맞는 스탬프가 없어요" : {
       "localizations" : {
         "cs" : {
@@ -11073,7 +11070,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Компас первопроходца. Вы прошли %lld%% окрестностей, меньше всего — в направлении: %@."
+            "value" : "Компас первопроходца. Вы прошли %lld%% окрестностей, меньше всего в направлении: %@."
           }
         },
         "sv" : {
@@ -11412,150 +11409,150 @@
         }
       }
     },
-    "거부됨 — 설정에서 켜야 기록됩니다" : {
+    "거부됨: 설정에서 켜야 기록됩니다" : {
       "localizations" : {
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zamítnuto — pro záznam to zapni v Nastavení"
+            "value" : "Zamítnuto: pro záznam to zapni v Nastavení"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Afvist – slå til i Indstillinger for at registrere"
+            "value" : "Afvist: slå til i Indstillinger for at registrere"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Abgelehnt – zum Aufzeichnen in den Einstellungen aktivieren"
+            "value" : "Abgelehnt: zum Aufzeichnen in den Einstellungen aktivieren"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Απορρίφθηκε — ενεργοποιήστε το στις Ρυθμίσεις για καταγραφή"
+            "value" : "Απορρίφθηκε: ενεργοποιήστε το στις Ρυθμίσεις για καταγραφή"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Denied — turn it on in Settings to record"
+            "value" : "Denied: turn it on in Settings to record"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Denied — turn it on in Settings to record"
+            "value" : "Denied: turn it on in Settings to record"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Denegado — actívalo en Ajustes para registrar"
+            "value" : "Denegado: actívalo en Ajustes para registrar"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Estetty – ota käyttöön Asetuksissa tallentaaksesi"
+            "value" : "Estetty: ota käyttöön Asetuksissa tallentaaksesi"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Refusé — activez-le dans les Réglages pour enregistrer"
+            "value" : "Refusé: activez-le dans les Réglages pour enregistrer"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ditolak — aktifkan di Pengaturan agar tercatat"
+            "value" : "Ditolak: aktifkan di Pengaturan agar tercatat"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Negato — attivalo nelle Impostazioni per registrare"
+            "value" : "Negato: attivalo nelle Impostazioni per registrare"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "拒否 — 設定でオンにすると記録されます"
+            "value" : "拒否：設定でオンにすると記録されます"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "거부됨 — 설정에서 켜야 기록됩니다"
+            "value" : "거부됨: 설정에서 켜야 기록됩니다"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Avslått – slå på i Innstillinger for å registrere"
+            "value" : "Avslått: slå på i Innstillinger for å registrere"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Geweigerd — zet het aan in Instellingen om te registreren"
+            "value" : "Geweigerd: zet het aan in Instellingen om te registreren"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Odmówiono — włącz w Ustawieniach, aby zapisywać"
+            "value" : "Odmówiono: włącz w Ustawieniach, aby zapisywać"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Negado — ative nos Ajustes para registrar"
+            "value" : "Negado: ative nos Ajustes para registrar"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Запрещено — включите в настройках, чтобы шла запись"
+            "value" : "Запрещено: включите в настройках, чтобы шла запись"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nekad – slå på i Inställningar för att logga"
+            "value" : "Nekad: slå på i Inställningar för att logga"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ถูกปฏิเสธ — ต้องเปิดในการตั้งค่าจึงจะบันทึก"
+            "value" : "ถูกปฏิเสธ: ต้องเปิดในการตั้งค่าจึงจะบันทึก"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Reddedildi — kayıt için Ayarlar'dan aç"
+            "value" : "Reddedildi: kayıt için Ayarlar'dan aç"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bị từ chối — cần bật trong Cài đặt để ghi lại"
+            "value" : "Bị từ chối: cần bật trong Cài đặt để ghi lại"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已拒绝 — 需在设置中开启才会记录"
+            "value" : "已拒绝：需在设置中开启才会记录"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已拒絕 — 需在設定中開啟才會記錄"
+            "value" : "已拒絕：需在設定中開啟才會記錄"
           }
         }
       }
@@ -12619,7 +12616,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Startet erst, wenn sicher ist, dass du gehst – der Anfang kann also etwas fehlen"
+            "value" : "Startet erst, wenn sicher ist, dass du gehst. Der Anfang kann also etwas fehlen"
           }
         },
         "el" : {
@@ -22446,150 +22443,150 @@
         }
       }
     },
-    "꺼짐 — 아무것도 기록되지 않아요" : {
+    "꺼짐: 아무것도 기록되지 않아요" : {
       "localizations" : {
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vypnuto — nic se nezaznamenává"
+            "value" : "Vypnuto: nic se nezaznamenává"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fra – intet registreres"
+            "value" : "Fra: intet registreres"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aus – es wird nichts aufgezeichnet"
+            "value" : "Aus: es wird nichts aufgezeichnet"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ανενεργό — δεν καταγράφεται τίποτα"
+            "value" : "Ανενεργό: δεν καταγράφεται τίποτα"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Off — nothing is recorded"
+            "value" : "Off: nothing is recorded"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Off — nothing is recorded"
+            "value" : "Off: nothing is recorded"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Desactivado — no se registra nada"
+            "value" : "Desactivado: no se registra nada"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pois – mitään ei tallenneta"
+            "value" : "Pois: mitään ei tallenneta"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Désactivé — rien n’est enregistré"
+            "value" : "Désactivé: rien n’est enregistré"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mati — tidak ada yang tercatat"
+            "value" : "Mati: tidak ada yang tercatat"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Disattivato — non viene registrato nulla"
+            "value" : "Disattivato: non viene registrato nulla"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "オフ — 何も記録されません"
+            "value" : "オフ：何も記録されません"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "꺼짐 — 아무것도 기록되지 않아요"
+            "value" : "꺼짐: 아무것도 기록되지 않아요"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Av – ingenting registreres"
+            "value" : "Av: ingenting registreres"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Uit — er wordt niets geregistreerd"
+            "value" : "Uit: er wordt niets geregistreerd"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wył. — nic nie jest zapisywane"
+            "value" : "Wył.: nic nie jest zapisywane"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Desativado — nada é registrado"
+            "value" : "Desativado: nada é registrado"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Выкл. — ничего не записывается"
+            "value" : "Выкл.: ничего не записывается"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Av – inget loggas"
+            "value" : "Av: inget loggas"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ปิดอยู่ — ไม่มีการบันทึกใดๆ"
+            "value" : "ปิดอยู่: ไม่มีการบันทึกใดๆ"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kapalı — hiçbir şey kaydedilmiyor"
+            "value" : "Kapalı: hiçbir şey kaydedilmiyor"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tắt — không ghi lại gì cả"
+            "value" : "Tắt: không ghi lại gì cả"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已关闭 — 不会记录任何内容"
+            "value" : "已关闭：不会记录任何内容"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已關閉 — 不會記錄任何內容"
+            "value" : "已關閉：不會記錄任何內容"
           }
         }
       }
@@ -25736,7 +25733,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wie deine Karte entsteht – als Video"
+            "value" : "Wie deine Karte entsteht: als Video"
           }
         },
         "el" : {
@@ -25826,7 +25823,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Как рисуется ваша карта — в видео"
+            "value" : "Как рисуется ваша карта: в видео"
           }
         },
         "sv" : {
@@ -28938,7 +28935,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Even navragen of je er echt bent geweest — plekken: %lld"
+            "value" : "Even navragen of je er echt bent geweest, plekken: %lld"
           }
         },
         "pl" : {
@@ -31523,150 +31520,150 @@
         }
       }
     },
-    "대답 없음 — 걷기 판정 없이 기록" : {
+    "대답 없음: 걷기 판정 없이 기록" : {
       "localizations" : {
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bez odpovědi — záznam bez rozpoznání chůze"
+            "value" : "Bez odpovědi: záznam bez rozpoznání chůze"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Intet svar – registrerer uden ganggenkendelse"
+            "value" : "Intet svar: registrerer uden ganggenkendelse"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Keine Antwort – Aufzeichnung ohne Gehen-Erkennung"
+            "value" : "Keine Antwort: Aufzeichnung ohne Gehen-Erkennung"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Χωρίς απάντηση — καταγραφή χωρίς αναγνώριση περπατήματος"
+            "value" : "Χωρίς απάντηση: καταγραφή χωρίς αναγνώριση περπατήματος"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No answer — recording without walk detection"
+            "value" : "No answer: recording without walk detection"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No answer — recording without walk detection"
+            "value" : "No answer: recording without walk detection"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sin respuesta — se registra sin detectar caminata"
+            "value" : "Sin respuesta: se registra sin detectar caminata"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ei vastausta – tallennetaan ilman kävelyn tunnistusta"
+            "value" : "Ei vastausta: tallennetaan ilman kävelyn tunnistusta"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pas de réponse — enregistrement sans détection de la marche"
+            "value" : "Pas de réponse: enregistrement sans détection de la marche"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tidak dijawab — mencatat tanpa deteksi jalan kaki"
+            "value" : "Tidak dijawab: mencatat tanpa deteksi jalan kaki"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nessuna risposta — registrazione senza rilevare la camminata"
+            "value" : "Nessuna risposta: registrazione senza rilevare la camminata"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "応答なし — 歩行判定なしで記録"
+            "value" : "応答なし：歩行判定なしで記録"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "대답 없음 — 걷기 판정 없이 기록"
+            "value" : "대답 없음: 걷기 판정 없이 기록"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ikke besvart – registrerer uten gjenkjenning av gåing"
+            "value" : "Ikke besvart: registrerer uten gjenkjenning av gåing"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Geen antwoord — registreert zonder loopherkenning"
+            "value" : "Geen antwoord: registreert zonder loopherkenning"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Brak odpowiedzi — zapis bez rozpoznawania chodu"
+            "value" : "Brak odpowiedzi: zapis bez rozpoznawania chodu"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sem resposta — registrando sem detectar caminhada"
+            "value" : "Sem resposta: registrando sem detectar caminhada"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Нет ответа — запись без распознавания ходьбы"
+            "value" : "Нет ответа: запись без распознавания ходьбы"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Inget svar – loggar utan gångidentifiering"
+            "value" : "Inget svar: loggar utan gångidentifiering"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ไม่มีการตอบ — บันทึกโดยไม่ตรวจการเดิน"
+            "value" : "ไม่มีการตอบ: บันทึกโดยไม่ตรวจการเดิน"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Yanıt yok — yürüyüş algılanmadan kaydediliyor"
+            "value" : "Yanıt yok: yürüyüş algılanmadan kaydediliyor"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chưa trả lời — ghi lại mà không nhận diện đi bộ"
+            "value" : "Chưa trả lời: ghi lại mà không nhận diện đi bộ"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "没有回应 — 不判定步行直接记录"
+            "value" : "没有回应：不判定步行直接记录"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "沒有回應 — 不判定步行直接記錄"
+            "value" : "沒有回應：不判定步行直接記錄"
           }
         }
       }
@@ -47724,7 +47721,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Новых мест, куда вы дошли: %lld — они отметятся на маршруте"
+            "value" : "Новых мест, куда вы дошли: %lld. Они отметятся на маршруте"
           }
         },
         "sv" : {
@@ -56054,7 +56051,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Вы здесь ещё не были, поэтому посещения не считаются. Включите геопозицию — когда дойдёте, место станет посещённым."
+            "value" : "Вы здесь ещё не были, поэтому посещения не считаются. Включите геопозицию: когда дойдёте, место станет посещённым."
           }
         },
         "sv" : {
@@ -58175,150 +58172,150 @@
         }
       }
     },
-    "앱 사용 중만 — 배경 기록 안 됨" : {
+    "앱 사용 중만: 배경 기록 안 됨" : {
       "localizations" : {
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jen při používání — bez záznamu na pozadí"
+            "value" : "Jen při používání: bez záznamu na pozadí"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kun når appen bruges – ingen baggrundsregistrering"
+            "value" : "Kun når appen bruges: ingen baggrundsregistrering"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Beim Verwenden – keine Aufzeichnung im Hintergrund"
+            "value" : "Beim Verwenden: keine Aufzeichnung im Hintergrund"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Μόνο κατά τη χρήση — χωρίς καταγραφή στο παρασκήνιο"
+            "value" : "Μόνο κατά τη χρήση: χωρίς καταγραφή στο παρασκήνιο"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "While Using the App — no background recording"
+            "value" : "While Using the App: no background recording"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "While Using the App — no background recording"
+            "value" : "While Using the App: no background recording"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Al usar la app — sin registro en segundo plano"
+            "value" : "Al usar la app: sin registro en segundo plano"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vain käytön aikana – ei taustatallennusta"
+            "value" : "Vain käytön aikana: ei taustatallennusta"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pendant l’utilisation de l’app — pas d’enregistrement en arrière-plan"
+            "value" : "Pendant l’utilisation de l’app: pas d’enregistrement en arrière-plan"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hanya saat aplikasi dipakai — tanpa pencatatan latar"
+            "value" : "Hanya saat aplikasi dipakai: tanpa pencatatan latar"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mentre usi l’app — nessuna registrazione in background"
+            "value" : "Mentre usi l’app: nessuna registrazione in background"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "使用中のみ — バックグラウンド記録不可"
+            "value" : "使用中のみ：バックグラウンド記録不可"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "앱 사용 중만 — 배경 기록 안 됨"
+            "value" : "앱 사용 중만: 배경 기록 안 됨"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bare når appen er i bruk – ingen bakgrunnsregistrering"
+            "value" : "Bare når appen er i bruk: ingen bakgrunnsregistrering"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alleen bij gebruik van de app — geen registratie op de achtergrond"
+            "value" : "Alleen bij gebruik van de app: geen registratie op de achtergrond"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gdy używam — bez zapisu w tle"
+            "value" : "Gdy używam: bez zapisu w tle"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Durante o uso do app — sem registro em segundo plano"
+            "value" : "Durante o uso do app: sem registro em segundo plano"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "При использовании — фоновая запись не работает"
+            "value" : "При использовании: фоновая запись не работает"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bara när appen används – ingen loggning i bakgrunden"
+            "value" : "Bara när appen används: ingen loggning i bakgrunden"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ขณะใช้แอปเท่านั้น — ไม่บันทึกในเบื้องหลัง"
+            "value" : "ขณะใช้แอปเท่านั้น: ไม่บันทึกในเบื้องหลัง"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Yalnızca uygulama kullanılırken — arka planda kayıt yok"
+            "value" : "Yalnızca uygulama kullanılırken: arka planda kayıt yok"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chỉ khi dùng ứng dụng — không ghi nền"
+            "value" : "Chỉ khi dùng ứng dụng: không ghi nền"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "仅使用期间 — 无法后台记录"
+            "value" : "仅使用期间：无法后台记录"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "僅使用期間 — 無法背景記錄"
+            "value" : "僅使用期間：無法背景記錄"
           }
         }
       }
@@ -61444,150 +61441,150 @@
         }
       }
     },
-    "여기 왔어요 — 가본 곳으로" : {
+    "여기 왔어요 · 가본 곳으로" : {
       "localizations" : {
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jsem tu — označit jako navštívené"
+            "value" : "Jsem tu · označit jako navštívené"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jeg er her – gem som besøgt"
+            "value" : "Jeg er her · gem som besøgt"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ich bin hier – als besucht markieren"
+            "value" : "Ich bin hier · als besucht markieren"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Είμαι εδώ — στο «Έχω πάει»"
+            "value" : "Είμαι εδώ · στο «Έχω πάει»"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "I'm Here — Mark as Visited"
+            "value" : "I'm Here · Mark as Visited"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "I'm Here — Mark as Visited"
+            "value" : "I'm Here · Mark as Visited"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Estoy aquí — marcar como visitado"
+            "value" : "Estoy aquí · marcar como visitado"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Olen täällä – merkitse käydyksi"
+            "value" : "Olen täällä · merkitse käydyksi"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Je suis ici — marquer comme visité"
+            "value" : "Je suis ici · marquer comme visité"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sudah Tiba — Jadikan Dikunjungi"
+            "value" : "Sudah Tiba · Jadikan Dikunjungi"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sono qui — segna come visitato"
+            "value" : "Sono qui · segna come visitato"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ここに来ました — 行った場所に"
+            "value" : "ここに来ました · 行った場所に"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "여기 왔어요 — 가본 곳으로"
+            "value" : "여기 왔어요 · 가본 곳으로"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jeg er her – lagre som besøkt"
+            "value" : "Jeg er her · lagre som besøkt"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ik ben hier — als bezocht markeren"
+            "value" : "Ik ben hier · als bezocht markeren"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jestem tu — oznacz jako odwiedzone"
+            "value" : "Jestem tu · oznacz jako odwiedzone"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cheguei — marcar como visitado"
+            "value" : "Cheguei · marcar como visitado"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Я здесь — отметить посещённым"
+            "value" : "Я здесь · отметить посещённым"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jag är här – markera som besökt"
+            "value" : "Jag är här · markera som besökt"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "มาถึงแล้ว — เป็นที่ที่ไปมาแล้ว"
+            "value" : "มาถึงแล้ว · เป็นที่ที่ไปมาแล้ว"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Buradayım — Gidilmiş Olarak İşaretle"
+            "value" : "Buradayım · Gidilmiş Olarak İşaretle"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Đã tới — chuyển thành nơi đã tới"
+            "value" : "Đã tới · chuyển thành nơi đã tới"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "我到这里了 — 设为去过的地方"
+            "value" : "我到这里了 · 设为去过的地方"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "我到這裡了 — 設為去過的地方"
+            "value" : "我到這裡了 · 設為去過的地方"
           }
         }
       }
@@ -67630,7 +67627,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Внизу слева. Нажмите, чтобы увидеть карту под бумагой, и ещё раз — чтобы вернуться к бумаге."
+            "value" : "Внизу слева. Нажмите, чтобы увидеть карту под бумагой, и ещё раз, чтобы вернуться к бумаге."
           }
         },
         "sv" : {
@@ -81329,594 +81326,594 @@
         }
       }
     },
-    "정상 — 정해진 간격마다 한 점만 남긴다" : {
+    "정상: 정해진 간격마다 한 점만 남긴다" : {
       "localizations" : {
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normální — v daném rozestupu se uloží jen jeden bod"
+            "value" : "Normální: v daném rozestupu se uloží jen jeden bod"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normalt – kun ét punkt pr. fast afstand"
+            "value" : "Normalt: kun ét punkt pr. fast afstand"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal – nur ein Punkt pro festem Abstand"
+            "value" : "Normal: nur ein Punkt pro festem Abstand"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Κανονικό — κρατιέται ένα σημείο ανά σταθερό διάστημα"
+            "value" : "Κανονικό: κρατιέται ένα σημείο ανά σταθερό διάστημα"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal — keeps only one point per set interval"
+            "value" : "Normal: keeps only one point per set interval"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal — keeps only one point per set interval"
+            "value" : "Normal: keeps only one point per set interval"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal — solo se guarda un punto por intervalo"
+            "value" : "Normal: solo se guarda un punto por intervalo"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normaali – vain yksi piste tietyin välein"
+            "value" : "Normaali: vain yksi piste tietyin välein"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal — un seul point par intervalle défini"
+            "value" : "Normal: un seul point par intervalle défini"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal — hanya satu titik disimpan per jarak yang ditentukan"
+            "value" : "Normal: hanya satu titik disimpan per jarak yang ditentukan"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normale — si salva un solo punto per intervallo"
+            "value" : "Normale: si salva un solo punto per intervallo"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "正常 — 一定の間隔ごとに1点だけ残したもの"
+            "value" : "正常：一定の間隔ごとに1点だけ残したもの"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "정상 — 정해진 간격마다 한 점만 남긴다"
+            "value" : "정상: 정해진 간격마다 한 점만 남긴다"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normalt – bare ett punkt per fast avstand"
+            "value" : "Normalt: bare ett punkt per fast avstand"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normaal — per interval wordt maar één punt bewaard"
+            "value" : "Normaal: per interval wordt maar één punt bewaard"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normalne — jeden punkt na ustalony odstęp"
+            "value" : "Normalne: jeden punkt na ustalony odstęp"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal — só um ponto a cada intervalo definido"
+            "value" : "Normal: só um ponto a cada intervalo definido"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Норма — одна точка на заданный интервал"
+            "value" : "Норма: одна точка на заданный интервал"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normalt – bara en punkt sparas per intervall"
+            "value" : "Normalt: bara en punkt sparas per intervall"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ปกติ — เก็บเพียงจุดเดียวในแต่ละช่วงระยะที่กำหนด"
+            "value" : "ปกติ: เก็บเพียงจุดเดียวในแต่ละช่วงระยะที่กำหนด"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal — belirli aralıklarla yalnızca bir nokta tutulur"
+            "value" : "Normal: belirli aralıklarla yalnızca bir nokta tutulur"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bình thường — chỉ giữ một điểm cho mỗi khoảng cách định sẵn"
+            "value" : "Bình thường: chỉ giữ một điểm cho mỗi khoảng cách định sẵn"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "正常 — 每隔固定距离只保留一个点"
+            "value" : "正常：每隔固定距离只保留一个点"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "正常 — 每隔固定距離只保留一個點"
+            "value" : "正常：每隔固定距離只保留一個點"
           }
         }
       }
     },
-    "정상 — 차가 막 출발하거나 멈춘 자리를 나중에 지운 것" : {
+    "정상: 차가 막 출발하거나 멈춘 자리를 나중에 지운 것" : {
       "localizations" : {
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normální — místa, kde auto právě vyjelo nebo zastavilo, byla později smazána"
+            "value" : "Normální: místa, kde auto právě vyjelo nebo zastavilo, byla později smazána"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normalt – steder, hvor en bil lige satte i gang eller stoppede, slettet bagefter"
+            "value" : "Normalt: steder, hvor en bil lige satte i gang eller stoppede, slettet bagefter"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal – Stellen, an denen ein Auto anfuhr oder hielt, nachträglich entfernt"
+            "value" : "Normal: Stellen, an denen ein Auto anfuhr oder hielt, nachträglich entfernt"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Κανονικό — σημεία όπου το όχημα μόλις ξεκίνησε ή σταμάτησε διαγράφηκαν αργότερα"
+            "value" : "Κανονικό: σημεία όπου το όχημα μόλις ξεκίνησε ή σταμάτησε διαγράφηκαν αργότερα"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal — spots where a car was just pulling away or stopping, removed afterwards"
+            "value" : "Normal: spots where a car was just pulling away or stopping, removed afterwards"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal — spots where a car was just pulling away or stopping, removed afterwards"
+            "value" : "Normal: spots where a car was just pulling away or stopping, removed afterwards"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal — puntos borrados después donde el coche arrancaba o paraba"
+            "value" : "Normal: puntos borrados después donde el coche arrancaba o paraba"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normaali – auton lähtö- tai pysähtymiskohta poistettiin jälkikäteen"
+            "value" : "Normaali: auton lähtö- tai pysähtymiskohta poistettiin jälkikäteen"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal — points supprimés après coup là où la voiture démarrait ou s’arrêtait"
+            "value" : "Normal: points supprimés après coup là où la voiture démarrait ou s’arrêtait"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal — titik saat mobil baru berangkat atau berhenti dihapus belakangan"
+            "value" : "Normal: titik saat mobil baru berangkat atau berhenti dihapus belakangan"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normale — punti cancellati in seguito dove l’auto partiva o si fermava"
+            "value" : "Normale: punti cancellati in seguito dove l’auto partiva o si fermava"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "正常 — 車が発進・停止した直後の地点をあとから消したもの"
+            "value" : "正常：車が発進・停止した直後の地点をあとから消したもの"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "정상 — 차가 막 출발하거나 멈춘 자리를 나중에 지운 것"
+            "value" : "정상: 차가 막 출발하거나 멈춘 자리를 나중에 지운 것"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normalt – steder der en bil nettopp startet eller stoppet, slettet i etterkant"
+            "value" : "Normalt: steder der en bil nettopp startet eller stoppet, slettet i etterkant"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normaal — punten waar de auto net vertrok of stopte, zijn later gewist"
+            "value" : "Normaal: punten waar de auto net vertrok of stopte, zijn later gewist"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normalne — punkty ruszania lub zatrzymania auta, usunięte później"
+            "value" : "Normalne: punkty ruszania lub zatrzymania auta, usunięte później"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal — pontos de quando o carro partiu ou parou, apagados depois"
+            "value" : "Normal: pontos de quando o carro partiu ou parou, apagados depois"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Норма — точки старта или остановки машины, стёртые позже"
+            "value" : "Норма: точки старта или остановки машины, стёртые позже"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normalt – punkter där bilen precis startade eller stannade raderades i efterhand"
+            "value" : "Normalt: punkter där bilen precis startade eller stannade raderades i efterhand"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ปกติ — ลบจุดที่รถเพิ่งออกตัวหรือจอดในภายหลัง"
+            "value" : "ปกติ: ลบจุดที่รถเพิ่งออกตัวหรือจอดในภายหลัง"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal — aracın yeni kalktığı veya durduğu yerler sonradan silindi"
+            "value" : "Normal: aracın yeni kalktığı veya durduğu yerler sonradan silindi"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bình thường — sau đó xóa những chỗ xe vừa chạy hoặc dừng"
+            "value" : "Bình thường: sau đó xóa những chỗ xe vừa chạy hoặc dừng"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "正常 — 事后删除了车辆刚起步或停下的位置"
+            "value" : "正常：事后删除了车辆刚起步或停下的位置"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "正常 — 事後刪除了車輛剛起步或停下的位置"
+            "value" : "正常：事後刪除了車輛剛起步或停下的位置"
           }
         }
       }
     },
-    "정상 — 차를 탄 뒤 신호 대기 자리를 걸러 낸 것" : {
+    "정상: 차를 탄 뒤 신호 대기 자리를 걸러 낸 것" : {
       "localizations" : {
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normální — po nástupu do auta se odfiltrovala čekání na semaforech"
+            "value" : "Normální: po nástupu do auta se odfiltrovala čekání na semaforech"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normalt – holdt for rødt i bil, filtreret fra"
+            "value" : "Normalt: holdt for rødt i bil, filtreret fra"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal – Ampelstopps nach einer Autofahrt herausgefiltert"
+            "value" : "Normal: Ampelstopps nach einer Autofahrt herausgefiltert"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Κανονικό — φιλτραρίστηκαν οι στάσεις σε φανάρια μετά την επιβίβαση σε όχημα"
+            "value" : "Κανονικό: φιλτραρίστηκαν οι στάσεις σε φανάρια μετά την επιβίβαση σε όχημα"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal — traffic-light stops after a car ride filtered out"
+            "value" : "Normal: traffic-light stops after a car ride filtered out"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal — traffic-light stops after a car ride filtered out"
+            "value" : "Normal: traffic-light stops after a car ride filtered out"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal — se filtraron las paradas en semáforos tras ir en coche"
+            "value" : "Normal: se filtraron las paradas en semáforos tras ir en coche"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normaali – liikennevaloissa odottelu autossa suodatettiin pois"
+            "value" : "Normaali: liikennevaloissa odottelu autossa suodatettiin pois"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal — arrêts aux feux filtrés après un trajet en voiture"
+            "value" : "Normal: arrêts aux feux filtrés après un trajet en voiture"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal — menyaring titik menunggu lampu merah setelah naik kendaraan"
+            "value" : "Normal: menyaring titik menunggu lampu merah setelah naik kendaraan"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normale — filtrate le soste ai semafori dopo un tragitto in auto"
+            "value" : "Normale: filtrate le soste ai semafori dopo un tragitto in auto"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "正常 — 車に乗ったあと、信号待ちの地点を除外したもの"
+            "value" : "正常：車に乗ったあと、信号待ちの地点を除外したもの"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "정상 — 차를 탄 뒤 신호 대기 자리를 걸러 낸 것"
+            "value" : "정상: 차를 탄 뒤 신호 대기 자리를 걸러 낸 것"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normalt – venting på rødt lys i bil, filtrert bort"
+            "value" : "Normalt: venting på rødt lys i bil, filtrert bort"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normaal — wachtplekken voor rood licht in de auto zijn weggefilterd"
+            "value" : "Normaal: wachtplekken voor rood licht in de auto zijn weggefilterd"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normalne — po jeździe autem odfiltrowano postoje na światłach"
+            "value" : "Normalne: po jeździe autem odfiltrowano postoje na światłach"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal — paradas no semáforo filtradas depois de andar de carro"
+            "value" : "Normal: paradas no semáforo filtradas depois de andar de carro"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Норма — после поездки на машине отфильтрованы остановки на светофорах"
+            "value" : "Норма: после поездки на машине отфильтрованы остановки на светофорах"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normalt – platser där bilen väntade vid rödljus filtrerades bort"
+            "value" : "Normalt: platser där bilen väntade vid rödljus filtrerades bort"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ปกติ — กรองจุดที่รอไฟแดงหลังขึ้นรถออก"
+            "value" : "ปกติ: กรองจุดที่รอไฟแดงหลังขึ้นรถออก"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal — araca bindikten sonra ışıkta bekleme yerleri ayıklandı"
+            "value" : "Normal: araca bindikten sonra ışıkta bekleme yerleri ayıklandı"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bình thường — lọc bỏ chỗ chờ đèn sau khi đi xe"
+            "value" : "Bình thường: lọc bỏ chỗ chờ đèn sau khi đi xe"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "正常 — 乘车后过滤掉了等红灯的位置"
+            "value" : "正常：乘车后过滤掉了等红灯的位置"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "正常 — 搭車後過濾掉了等紅燈的位置"
+            "value" : "正常：搭車後過濾掉了等紅燈的位置"
           }
         }
       }
     },
-    "정상 — 켜기 직전의 묵은 위치를 버린 것" : {
+    "정상: 켜기 직전의 묵은 위치를 버린 것" : {
       "localizations" : {
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normální — zahozena stará poloha těsně před zapnutím"
+            "value" : "Normální: zahozena stará poloha těsně před zapnutím"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normalt – en gammel position fra før start blev kasseret"
+            "value" : "Normalt: en gammel position fra før start blev kasseret"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal – veralteter Standort von kurz vor dem Start verworfen"
+            "value" : "Normal: veralteter Standort von kurz vor dem Start verworfen"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Κανονικό — απορρίφθηκε η παλιά τοποθεσία λίγο πριν από την ενεργοποίηση"
+            "value" : "Κανονικό: απορρίφθηκε η παλιά τοποθεσία λίγο πριν από την ενεργοποίηση"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal — a stale location from just before starting was discarded"
+            "value" : "Normal: a stale location from just before starting was discarded"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal — a stale location from just before starting was discarded"
+            "value" : "Normal: a stale location from just before starting was discarded"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal — se descartó una ubicación antigua anterior al inicio"
+            "value" : "Normal: se descartó una ubicación antigua anterior al inicio"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normaali – vanha sijainti ennen käynnistystä hylättiin"
+            "value" : "Normaali: vanha sijainti ennen käynnistystä hylättiin"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal — ancienne position d’avant l’activation écartée"
+            "value" : "Normal: ancienne position d’avant l’activation écartée"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal — membuang lokasi lama sebelum dinyalakan"
+            "value" : "Normal: membuang lokasi lama sebelum dinyalakan"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normale — scartata una posizione vecchia di prima dell’avvio"
+            "value" : "Normale: scartata una posizione vecchia di prima dell’avvio"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "正常 — 起動直前の古い位置を破棄したもの"
+            "value" : "正常：起動直前の古い位置を破棄したもの"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "정상 — 켜기 직전의 묵은 위치를 버린 것"
+            "value" : "정상: 켜기 직전의 묵은 위치를 버린 것"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normalt – en gammel posisjon fra før start ble forkastet"
+            "value" : "Normalt: en gammel posisjon fra før start ble forkastet"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normaal — oude locaties van vlak voor het starten zijn weggegooid"
+            "value" : "Normaal: oude locaties van vlak voor het starten zijn weggegooid"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normalne — odrzucono starą lokalizację sprzed włączenia"
+            "value" : "Normalne: odrzucono starą lokalizację sprzed włączenia"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal — localização antiga de antes de ativar, descartada"
+            "value" : "Normal: localização antiga de antes de ativar, descartada"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Норма — отброшены старые координаты до включения"
+            "value" : "Норма: отброшены старые координаты до включения"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normalt – gamla positioner från strax före start kasserades"
+            "value" : "Normalt: gamla positioner från strax före start kasserades"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ปกติ — ทิ้งตำแหน่งเก่าค้างก่อนเปิด"
+            "value" : "ปกติ: ทิ้งตำแหน่งเก่าค้างก่อนเปิด"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Normal — açılıştan hemen önceki eski konum atıldı"
+            "value" : "Normal: açılıştan hemen önceki eski konum atıldı"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bình thường — bỏ vị trí cũ từ trước khi bật"
+            "value" : "Bình thường: bỏ vị trí cũ từ trước khi bật"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "正常 — 舍弃了启动前的旧位置"
+            "value" : "正常：舍弃了启动前的旧位置"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "正常 — 捨棄了啟動前的舊位置"
+            "value" : "正常：捨棄了啟動前的舊位置"
           }
         }
       }
@@ -87844,7 +87841,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Масштаб карты. Одно деление — %@"
+            "value" : "Масштаб карты. Одно деление: %@"
           }
         },
         "sv" : {
@@ -96821,150 +96818,150 @@
         }
       }
     },
-    "켜짐 — 배경 기록이 줄어요" : {
+    "켜짐: 배경 기록이 줄어요" : {
       "localizations" : {
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zapnuto — méně záznamu na pozadí"
+            "value" : "Zapnuto: méně záznamu na pozadí"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Til – mindre registrering i baggrunden"
+            "value" : "Til: mindre registrering i baggrunden"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ein – weniger Aufzeichnung im Hintergrund"
+            "value" : "Ein: weniger Aufzeichnung im Hintergrund"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ενεργό — λιγότερη καταγραφή στο παρασκήνιο"
+            "value" : "Ενεργό: λιγότερη καταγραφή στο παρασκήνιο"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "On — less background recording"
+            "value" : "On: less background recording"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "On — less background recording"
+            "value" : "On: less background recording"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Activado — se reduce el registro en segundo plano"
+            "value" : "Activado: se reduce el registro en segundo plano"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Päällä – taustatallennus vähenee"
+            "value" : "Päällä: taustatallennus vähenee"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Activé — moins d’enregistrement en arrière-plan"
+            "value" : "Activé: moins d’enregistrement en arrière-plan"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nyala — pencatatan latar berkurang"
+            "value" : "Nyala: pencatatan latar berkurang"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Attiva — meno registrazione in background"
+            "value" : "Attiva: meno registrazione in background"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "オン — バックグラウンド記録が減ります"
+            "value" : "オン：バックグラウンド記録が減ります"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "켜짐 — 배경 기록이 줄어요"
+            "value" : "켜짐: 배경 기록이 줄어요"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "På – mindre registrering i bakgrunnen"
+            "value" : "På: mindre registrering i bakgrunnen"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aan — minder registratie op de achtergrond"
+            "value" : "Aan: minder registratie op de achtergrond"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wł. — mniej zapisu w tle"
+            "value" : "Wł.: mniej zapisu w tle"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ativado — menos registro em segundo plano"
+            "value" : "Ativado: menos registro em segundo plano"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Вкл. — фоновой записи меньше"
+            "value" : "Вкл.: фоновой записи меньше"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "På – mindre loggning i bakgrunden"
+            "value" : "På: mindre loggning i bakgrunden"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เปิดอยู่ — การบันทึกในเบื้องหลังจะลดลง"
+            "value" : "เปิดอยู่: การบันทึกในเบื้องหลังจะลดลง"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Açık — arka plan kaydı azalır"
+            "value" : "Açık: arka plan kaydı azalır"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bật — ghi nền sẽ ít đi"
+            "value" : "Bật: ghi nền sẽ ít đi"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已开启 — 后台记录会减少"
+            "value" : "已开启：后台记录会减少"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已開啟 — 背景記錄會減少"
+            "value" : "已開啟：背景記錄會減少"
           }
         }
       }
@@ -98160,18 +98157,18 @@
         }
       }
     },
-    "탈것에서 내렸는지 확인 중 — 걸음 %lld" : {
+    "탈것에서 내렸는지 확인 중, 걸음 %lld" : {
       "localizations" : {
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ověřuji vystoupení z vozidla — kroků: %lld"
+            "value" : "Ověřuji vystoupení z vozidla, kroků: %lld"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tjekker, om du er steget af – skridt: %lld"
+            "value" : "Tjekker, om du er steget af, skridt: %lld"
           }
         },
         "de" : {
@@ -98180,13 +98177,13 @@
               "one" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Prüfe, ob du ausgestiegen bist – %lld Schritt"
+                  "value" : "Prüfe, ob du ausgestiegen bist, %lld Schritt"
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Prüfe, ob du ausgestiegen bist – %lld Schritte"
+                  "value" : "Prüfe, ob du ausgestiegen bist, %lld Schritte"
                 }
               }
             }
@@ -98195,7 +98192,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Έλεγχος αν κατεβήκατε από όχημα — βήματα: %lld"
+            "value" : "Έλεγχος αν κατεβήκατε από όχημα, βήματα: %lld"
           }
         },
         "en" : {
@@ -98204,13 +98201,13 @@
               "one" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Checking if you've left the vehicle — %lld step"
+                  "value" : "Checking if you've left the vehicle, %lld step"
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Checking if you've left the vehicle — %lld steps"
+                  "value" : "Checking if you've left the vehicle, %lld steps"
                 }
               }
             }
@@ -98222,13 +98219,13 @@
               "one" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Checking if you've left the vehicle — %lld step"
+                  "value" : "Checking if you've left the vehicle, %lld step"
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Checking if you've left the vehicle — %lld steps"
+                  "value" : "Checking if you've left the vehicle, %lld steps"
                 }
               }
             }
@@ -98240,13 +98237,13 @@
               "one" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Comprobando si bajaste del vehículo — %lld paso"
+                  "value" : "Comprobando si bajaste del vehículo, %lld paso"
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Comprobando si bajaste del vehículo — %lld pasos"
+                  "value" : "Comprobando si bajaste del vehículo, %lld pasos"
                 }
               }
             }
@@ -98255,19 +98252,19 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tarkistetaan, nousitko kyydistä – askelia %lld"
+            "value" : "Tarkistetaan, nousitko kyydistä, askelia %lld"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vérification de la descente du véhicule — %lld pas"
+            "value" : "Vérification de la descente du véhicule, %lld pas"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Memastikan sudah turun kendaraan — %lld langkah"
+            "value" : "Memastikan sudah turun kendaraan, %lld langkah"
           }
         },
         "it" : {
@@ -98276,13 +98273,13 @@
               "one" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Verifico la discesa dal veicolo — %lld passo"
+                  "value" : "Verifico la discesa dal veicolo, %lld passo"
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Verifico la discesa dal veicolo — %lld passi"
+                  "value" : "Verifico la discesa dal veicolo, %lld passi"
                 }
               }
             }
@@ -98291,79 +98288,79 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "乗り物から降りたか確認中 — %lld歩"
+            "value" : "乗り物から降りたか確認中、%lld歩"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "탈것에서 내렸는지 확인 중 — 걸음 %lld"
+            "value" : "탈것에서 내렸는지 확인 중, 걸음 %lld"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sjekker om du har gått av – skritt: %lld"
+            "value" : "Sjekker om du har gått av, skritt: %lld"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Controleren of je bent uitgestapt — stappen %lld"
+            "value" : "Controleren of je bent uitgestapt, stappen %lld"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sprawdzam, czy to już koniec jazdy — kroki: %lld"
+            "value" : "Sprawdzam, czy to już koniec jazdy, kroki: %lld"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Verificando se você saiu do veículo — passos: %lld"
+            "value" : "Verificando se você saiu do veículo, passos: %lld"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Проверяем, вышли ли вы из транспорта — шагов: %lld"
+            "value" : "Проверяем, вышли ли вы из транспорта, шагов: %lld"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kontrollerar om du klivit av – steg %lld"
+            "value" : "Kontrollerar om du klivit av, steg %lld"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "กำลังตรวจว่าลงจากรถแล้วหรือยัง — ก้าว %lld"
+            "value" : "กำลังตรวจว่าลงจากรถแล้วหรือยัง ก้าว %lld"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Araçtan inip inmediğin kontrol ediliyor — %lld adım"
+            "value" : "Araçtan inip inmediğin kontrol ediliyor, %lld adım"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Đang xác nhận đã xuống xe — %lld bước"
+            "value" : "Đang xác nhận đã xuống xe, %lld bước"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "正在确认是否已下车 — %lld步"
+            "value" : "正在确认是否已下车，%lld步"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "正在確認是否已下車 — %lld步"
+            "value" : "正在確認是否已下車，%lld步"
           }
         }
       }
@@ -103236,7 +103233,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Szukam Twojej lokalizacji. Włącz lokalizację — zapiszesz wizytę, gdy będziesz w pobliżu."
+            "value" : "Szukam Twojej lokalizacji. Włącz lokalizację. Zapiszesz wizytę, gdy będziesz w pobliżu."
           }
         },
         "pt-BR" : {
@@ -103248,7 +103245,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ищем ваше местоположение. Включите геопозицию — отметить можно, когда окажетесь рядом."
+            "value" : "Ищем ваше местоположение. Включите геопозицию: отметить можно, когда окажетесь рядом."
           }
         },
         "sv" : {
@@ -106078,7 +106075,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Frag Siri, ohne den App-Namen zu sagen – sie findet deine Wege und Tagebucheinträge sofort."
+            "value" : "Frag Siri, ohne den App-Namen zu sagen. Sie findet deine Wege und Tagebucheinträge sofort."
           }
         },
         "el" : {
@@ -106168,7 +106165,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Обратитесь к Siri, не называя приложение, — она сразу найдёт ваши прогулки и записи."
+            "value" : "Обратитесь к Siri, не называя приложение, она сразу найдёт ваши прогулки и записи."
           }
         },
         "sv" : {
@@ -106664,7 +106661,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dit kort, tegnet til fods, og din dagbog – gratis uden tidsgrænse."
+            "value" : "Dit kort, tegnet til fods, og din dagbog, gratis uden tidsgrænse."
           }
         },
         "de" : {
@@ -106736,7 +106733,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kartet du tegner til fots, og dagboken din – gratis uten tidsgrense."
+            "value" : "Kartet du tegner til fots, og dagboken din, gratis uten tidsgrense."
           }
         },
         "nl" : {
@@ -106760,7 +106757,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ваша карта прогулок и дневник — бесплатно и без ограничения по времени."
+            "value" : "Ваша карта прогулок и дневник бесплатны, без ограничения по времени."
           }
         },
         "sv" : {
@@ -107944,7 +107941,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ставьте штампы там, где были и куда хотите, — больше тридцати."
+            "value" : "Ставьте штампы там, где были и куда хотите: их больше тридцати."
           }
         },
         "sv" : {
@@ -112828,7 +112825,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Подписка автоматически продлевается по той же цене, если её не отменить не позднее чем за 24 часа до конца периода, и оплачивается с вашего Аккаунта Apple. При первом оформлении годовой подписки первый год идёт со скидкой, затем продлевается по обычной цене. Отменить подписку и управлять ею можно в настройках учётной записи App Store. Покупка навсегда — не подписка: вы платите один раз."
+            "value" : "Подписка автоматически продлевается по той же цене, если её не отменить не позднее чем за 24 часа до конца периода, и оплачивается с вашего Аккаунта Apple. При первом оформлении годовой подписки первый год идёт со скидкой, затем продлевается по обычной цене. Отменить подписку и управлять ею можно в настройках учётной записи App Store. Покупка навсегда это не подписка: вы платите один раз."
           }
         },
         "sv" : {
@@ -118756,7 +118753,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Weekendmorgen – hvad med en ny rute?"
+            "value" : "Weekendmorgen, hvad med en ny rute?"
           }
         },
         "de" : {
@@ -118828,7 +118825,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Helgemorgen – hva med en ny rute?"
+            "value" : "Helgemorgen, hva med en ny rute?"
           }
         },
         "nl" : {

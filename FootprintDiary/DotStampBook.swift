@@ -165,7 +165,7 @@ struct DotStampBook: View {
     private func page(_ title: String, _ stamps: [MapStamp]) -> some View {
         VStack(alignment: .leading, spacing: 14) {
             Text(verbatim: "\(title) · \(stamps.count)")
-                .font(.footnote.weight(.semibold))
+                .font(.body.weight(.semibold))
                 .foregroundStyle(.secondary)
                 .accessibilityAddTraits(.isHeader)
             LazyVGrid(columns: columns, spacing: 20) {
@@ -181,14 +181,14 @@ struct DotStampBook: View {
         VStack(spacing: 6) {
             DotStampSeal(stamp: stamp, side: 64, framesSticker: true)
             Text(stamp.displayName)
-                .font(.footnote.weight(.semibold))
+                .font(.body.weight(.semibold))
                 .foregroundStyle(.primary)
                 .multilineTextAlignment(.center)
                 .lineLimit(2)
             // 가본 곳에는 몇 번 다녀왔는지만 적는다. 가볼 곳은 점선 동그라미가 이미 말한다.
             if !stamp.isUnvisited {
                 Text("\(stamp.visitCount)번")
-                    .font(.caption2)
+                    .font(.body)
                     .foregroundStyle(.secondary)
                     .leeoRolling(stamp.visitCount)
             }

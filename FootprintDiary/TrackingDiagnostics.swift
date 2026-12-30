@@ -34,14 +34,14 @@ enum TrackRejection: String, CaseIterable, Identifiable {
         switch self {
         case .notWalking: return String(localized: "모션 권한이 꺼져 있거나 걷기 판정이 안 되고 있어요")
         case .staleFix: return String(localized: "위치가 늦게 들어오고 있어요")
-        case .beforeStart: return String(localized: "정상 — 켜기 직전의 묵은 위치를 버린 것")
+        case .beforeStart: return String(localized: "정상: 켜기 직전의 묵은 위치를 버린 것")
         case .warmupAccuracy: return String(localized: "켠 직후 기준이 너무 엄해요")
         case .accuracy: return String(localized: "정확도 기준(25m)이 이 동네엔 너무 엄해요")
         case .tooFast: return String(localized: "차·자전거로 판정됐어요")
-        case .vehicleHold: return String(localized: "정상 — 차를 탄 뒤 신호 대기 자리를 걸러 낸 것")
-        case .vehiclePurged: return String(localized: "정상 — 차가 막 출발하거나 멈춘 자리를 나중에 지운 것")
+        case .vehicleHold: return String(localized: "정상: 차를 탄 뒤 신호 대기 자리를 걸러 낸 것")
+        case .vehiclePurged: return String(localized: "정상: 차가 막 출발하거나 멈춘 자리를 나중에 지운 것")
         case .jump: return String(localized: "위치가 크게 튀고 있어요")
-        case .tooClose: return String(localized: "정상 — 정해진 간격마다 한 점만 남긴다")
+        case .tooClose: return String(localized: "정상: 정해진 간격마다 한 점만 남긴다")
         case .systemPaused: return String(localized: "iOS가 '멈췄다'고 보고 껐어요. 되살리기를 시도했습니다")
         }
     }
@@ -98,7 +98,7 @@ final class TrackingDiagnostics: ObservableObject {
         }
         switch CMMotionActivityManager.authorizationStatus() {
         case .authorized: return String(localized: "허용됨")
-        case .denied: return String(localized: "거부됨 — 설정에서 켜야 기록됩니다")
+        case .denied: return String(localized: "거부됨: 설정에서 켜야 기록됩니다")
         case .restricted: return String(localized: "제한됨")
         case .notDetermined: return String(localized: "아직 묻지 않음")
         @unknown default: return String(localized: "알 수 없음")

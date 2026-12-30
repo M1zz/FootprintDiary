@@ -111,7 +111,7 @@ struct ExplorerCompassScreen: View {
                     .foregroundStyle(Color(InkStyle.sealRed))
 
                 Text(reachSentence(thin))
-                    .font(.subheadline)
+                    .font(.body)
                     .foregroundStyle(Color(InkStyle.ink).opacity(0.75))
                     .multilineTextAlignment(.center)
             }
@@ -151,13 +151,13 @@ struct ExplorerCompassScreen: View {
     private func figure(title: String, value: String, caption: String) -> some View {
         VStack(spacing: 2) {
             Text(title)
-                .font(.caption2)
+                .font(.body)
                 .foregroundStyle(Color(InkStyle.ink).opacity(0.5))
             Text(value)
                 .font(.title2.weight(.semibold).monospacedDigit())
                 .foregroundStyle(Color(InkStyle.ink))
             Text(caption)
-                .font(.caption2)
+                .font(.body)
                 .foregroundStyle(Color(InkStyle.ink).opacity(0.5))
         }
         .accessibilityElement(children: .combine)
@@ -179,7 +179,7 @@ struct ExplorerCompassScreen: View {
 
                 HStack(spacing: 12) {
                     Text(sector.name)
-                        .font(.subheadline.weight(isThinnest ? .semibold : .regular))
+                        .font(.body.weight(isThinnest ? .semibold : .regular))
                         .foregroundStyle(
                             isThinnest ? Color(InkStyle.sealRed) : Color(InkStyle.ink)
                         )
@@ -206,13 +206,13 @@ struct ExplorerCompassScreen: View {
                     }
                     .frame(height: 6)
 
-                    Text(sector.reach < 1 ? "—" : distanceText(sector.reach))
-                        .font(.caption.monospacedDigit())
+                    Text(sector.reach < 1 ? "-" : distanceText(sector.reach))
+                        .font(.body.monospacedDigit())
                         .foregroundStyle(Color(InkStyle.ink).opacity(0.6))
                         .frame(width: 56, alignment: .trailing)
 
                     Text("\(Int((sector.coverage * 100).rounded()))%")
-                        .font(.caption.monospacedDigit())
+                        .font(.body.monospacedDigit())
                         .foregroundStyle(Color(InkStyle.ink).opacity(0.4))
                         .frame(width: 38, alignment: .trailing)
                 }
@@ -250,7 +250,7 @@ struct ExplorerCompassScreen: View {
                 .foregroundStyle(Color(InkStyle.ink))
 
             Text(hintBody)
-                .font(.subheadline)
+                .font(.body)
                 .foregroundStyle(Color(InkStyle.ink).opacity(0.65))
                 .multilineTextAlignment(.center)
         }

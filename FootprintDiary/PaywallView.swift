@@ -437,7 +437,7 @@ struct PlanComparisonTable: View {
                 .font(.body.weight(.bold))
                 .foregroundStyle(.green)
         case .no:
-            Text(verbatim: "–").foregroundStyle(.secondary)
+            Text(verbatim: "-").foregroundStyle(.secondary)
         case .text(let value):
             Text(value)
                 .multilineTextAlignment(.center)

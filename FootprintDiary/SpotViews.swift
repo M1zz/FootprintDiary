@@ -89,7 +89,7 @@ struct SpotDetailSheet: View {
                         .font(.title3.bold())
                         .multilineTextAlignment(.center)
                     Text(statusText)
-                        .font(.subheadline)
+                        .font(.body)
                         .foregroundStyle(.secondary)
                 }
 
@@ -107,7 +107,7 @@ struct SpotDetailSheet: View {
                     .controlSize(.large)
 
                     Text("걸어서 도착하면 그 자리에서 사진을 남길 수 있어요")
-                        .font(.caption)
+                        .font(.body)
                         .foregroundStyle(.tertiary)
                         .multilineTextAlignment(.center)
                 }
@@ -129,7 +129,7 @@ struct SpotDetailSheet: View {
                         } label: {
                             Label("관심 없어요", systemImage: "eye.slash")
                         }
-                        .font(.caption)
+                        .font(.body)
                     }
                 }
             }
