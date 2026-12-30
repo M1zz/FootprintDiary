@@ -40,9 +40,16 @@ struct PaywallView: View {
                     // 도장 서른 곳에 막힌 사람이 돈을 내지 않고 계속 쓰는 길. 도장을 지우면 수가 줄어 다시 찍힌다
                     // (→ StampPicker.canPlace).
                     if highlight == .unlimitedStamps, !purchases.allows(.unlimitedStamps) {
-                        Label("찍어 둔 도장을 지우면 그만큼 무료로 새로 찍을 수 있어요.", systemImage: "arrow.uturn.backward")
-                            .foregroundStyle(.secondary)
-                            .fixedSize(horizontal: false, vertical: true)
+                        // 머리말의 회색 줄들과 이어지면 묻힌다. 요금제 칸과 같은 카드에 본문 색으로 따로 세운다.
+                        Label {
+                            Text("찍어 둔 도장을 지우면 그만큼 무료로 새로 찍을 수 있어요.")
+                                .fixedSize(horizontal: false, vertical: true)
+                        } icon: {
+                            Image(systemName: "arrow.uturn.backward")
+                                .foregroundStyle(.tint)
+                        }
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                        .paywallCard()
                     }
                     plansStatus
                     ForEach(tierOrder, id: \.self) { tierCard($0) }
