@@ -611,6 +611,7 @@ struct AtlasScreen: View {
                 newDesign: newDesign,
                 onSelectStamp: { selectedStamp = $0 },
                 onPickCoordinate: { coordinate in
+                    showsEmptyHint = false   // 시키는 대로 했으니 안내는 할 일을 다 했다
                     pendingCoordinate = StampSpot(
                         coordinate: coordinate,
                         isHere: hasBeenThere(coordinate)
@@ -908,13 +909,13 @@ struct AtlasScreen: View {
     private var emptyHint: some View {
         // 큰 글자에서 남은 자리보다 길어지면 판 안에서 넘겨 읽는다.
         ViewThatFits(in: .vertical) {
-            emptyHintCard
+            // 누름은 판을 지나 지도에 닿는다. '길게 누르면' 을 읽은 손이 가장 먼저 누르는 자리가 바로 이 위다.
+            emptyHintCard.allowsHitTesting(false)
             ScrollView { emptyHintCard }
         }
         .padding(.horizontal, 32)
         .frame(maxHeight: .infinity)
-        // 다 읽었으면 바로 걷어 낼 수 있게 둔다. 이 판이 서는 자리가 곧 내 위치 점이
-        // 서는 자리라, 읽고 난 뒤에는 안내가 아니라 가림막이 된다.
+        // 넘겨 읽는 판은 누름을 받아야 하므로, 다 읽었으면 눌러서 걷어 낼 수 있게 둔다.
         .onTapGesture {
             withAnimation(.easeOut(duration: 0.25)) { showsEmptyHint = false }
         }

@@ -59,4 +59,14 @@ final class RegressionTests: XCTestCase {
         XCTAssertTrue(app.navigationBars["저기에 무엇이 있나요?"].waitForExistence(timeout: 8),
                       "먼 자리인데 이미 다녀온 자리로 본다")
     }
+
+    /// '지도를 길게 누르면' 안내 바로 위를 길게 눌러도 도장 고르는 화면이 뜬다. (안내가 누름을 삼켰다)
+    func testLongPressOnTheHintReachesTheMap() {
+        launch(["-demoScreen", "empty"])
+        let hint = app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS '길게 누르면'")).firstMatch
+        XCTAssertTrue(hint.waitForExistence(timeout: 15), "빈 지도에 안내가 없다")
+        hint.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).press(forDuration: 1)
+        let picker = app.navigationBars.matching(NSPredicate(format: "identifier ENDSWITH '무엇이 있나요?'")).firstMatch
+        XCTAssertTrue(picker.waitForExistence(timeout: 8), "안내 위를 길게 누르니 아무 일도 없다")
+    }
 }
