@@ -3,6 +3,26 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.53.1
+
+### 앱스토어 (한국어, ko)
+
+안내 글 위를 길게 눌러도 도장을 찍을 수 있어요
+사진을 누르면 그 자리에서 크게 볼 수 있어요
+작던 글자를 키워 더 읽기 편해졌어요
+
+### App Store (영어, en)
+
+Long-press works even over the map tip
+Tap a photo to see it larger
+Small text is larger and easier to read
+
+### App Store (영어(영국), en-GB)
+
+Long-press works even over the map tip
+Tap a photo to see it larger
+Small text is larger and easier to read
+
 ## 2026.50.1
 
 ### 앱스토어 (한국어, ko)
