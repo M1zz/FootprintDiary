@@ -45,6 +45,45 @@ final class RegressionTests: XCTestCase {
         }
     }
 
+    /// 내보낸 파일 이름의 날짜는 그 사람이 있는 곳의 오늘이다. 세계 표준시와 날짜가 다른 시간대로 켜서 본다.
+    func testExportFileIsNamedAfterTheLocalDay() {
+        let utcHour = Calendar(identifier: .iso8601).dateComponents(in: .gmt, from: .now).hour!
+        let zone = utcHour >= 10 ? "Pacific/Kiritimati" : "Pacific/Pago_Pago"   // +14 · -11
+        app = XCUIApplication()
+        app.launchEnvironment["TZ"] = zone
+        app.launchArguments += ["-demoSeed", "-demoScreen", "empty", "-AppleLanguages", "(ko)", "-AppleLocale", "ko_KR"]
+        app.launch()
+        let settings = app.buttons["gearshape"].firstMatch
+        XCTAssertTrue(settings.waitForExistence(timeout: 15))
+        settings.tap()
+        let row = app.buttons["CSV로 내보내기"].firstMatch
+        for _ in 0..<12 where !(row.exists && row.isHittable) { app.swipeUp() }
+        row.tap()
+        XCTAssertTrue(app.otherElements["ActivityListView"].firstMatch.waitForExistence(timeout: 15))
+        let day = Date.now.formatted(Date.ISO8601FormatStyle(timeZone: TimeZone(identifier: zone)!).year().month().day())
+        let named = app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS %@", "FootprintDiary-\(day)")).firstMatch
+        XCTAssertTrue(named.waitForExistence(timeout: 10), "파일 이름이 오늘(\(day), \(zone))이 아니다")
+    }
+
+    /// 오늘 목록의 시각은 영어에서도 한 줄이다.
+    func testTodayTimesStayOnOneLine() {
+        for (lang, locale, today) in [("en-US", "en_US", "Today"), ("ko", "ko_KR", "오늘")] {
+            app = XCUIApplication()
+            app.launchArguments += ["-demoSeed", "-demoScreen", "today", "-AppleLanguages", "(\(lang))", "-AppleLocale", locale]
+            app.launch()
+            let tab = app.segmentedControls.buttons[today]
+            XCTAssertTrue(tab.waitForExistence(timeout: 20))
+            tab.tap(); sleep(1)
+            let shot = XCTAttachment(screenshot: app.screenshot())
+            shot.name = "today-\(lang)"; shot.lifetime = .keepAlways
+            add(shot)
+            let times = app.staticTexts.matching(NSPredicate(format: "label MATCHES '.*[0-9]:[0-9]{2}.*'")).allElementsBoundByIndex
+            XCTAssertGreaterThanOrEqual(times.count, 2, "오늘 찍은 자리의 시각이 없다")
+            for time in times { XCTAssertLessThan(time.frame.height, 30, "'\(time.label)' 이 두 줄로 꺾인다") }
+            app.terminate()
+        }
+    }
+
     /// 걸은 길이 하나도 없어도, 지금 선 자리에서 먼 곳은 '가볼 곳' 으로 묻는다.
     func testFarPlaceIsPlannedEvenBeforeTheFirstWalk() {
         launch(["-demoScreen", "empty"])

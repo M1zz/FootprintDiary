@@ -176,6 +176,13 @@ enum DemoSeed {
         stamp("bench", 0.5, 3, daysAgo: 14)
         stamp("museum", 4, 3.5, daysAgo: 10)
         stamp("library", -4.5, -3.5, daysAgo: 7)
+        // `-demoScreen today`: 오늘 찍은 자리가 있는 목록 (시각 한 줄 확인용)
+        if screen == "today" {
+            for minutes in [5 * 60 + 5, 11 * 60 + 55] {   // 가장 넓은 시각까지
+                context.insert(MapStamp(kind: StampCatalog.kind(id: "bench"), coordinate: coordinate(x: 1, y: Double(minutes)),
+                                        createdAt: today.addingTimeInterval(Double(minutes) * 60)))
+            }
+        }
         stamp("stream", 6, -4.5, daysAgo: 15, planned: true)
         stamp("hill_view", -7, 4, daysAgo: 15, planned: true)
     }

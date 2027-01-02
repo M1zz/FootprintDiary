@@ -458,7 +458,7 @@ struct AtlasScreen: View {
                 #if DEBUG
                 switch DemoSeed.screen {
                 case "compass": showCompass = true
-                case "stamps": openStampList()
+                case "stamps", "today": openStampList()
                 case "diary": openDiary()
                 default: break
                 }
