@@ -94,7 +94,7 @@ Only new paths fill the page
 
 ### 키워드
 
-footprints,wander,scratch,territory,places visited,exploration,urban,visited,streets,stamps,city
+walk tracker,walk diary,places visited,route tracker,explore city,footprints,travel stamps,stroll
 
 ### 프로모션 텍스트
 
@@ -234,7 +234,7 @@ Buktu Buktu: 散歩マップ
 
 ### 키워드
 
-歩いた道,足跡マップ,行った場所,旅の記録,散歩記録,お散歩,街歩き,散策,旅ログ,ライフログ,行動記録,スタンプラリー,足あと,軌跡,距離,探検,ご近所,GPS,スタンプ,ハイキング,ウォーキング
+歩いた道,足跡記録,足跡地図,行った場所,行きたい場所,場所メモ,塗りつぶし地図,散歩ルート,散歩日記,お出かけ記録,街歩き記録,移動履歴,地図日記,寄り道,軌跡記録,スタンプ帳,街探検,旅の足跡
 
 ### 프로모션 텍스트
 
