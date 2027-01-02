@@ -418,6 +418,9 @@ private struct TodayTimeline: View {
     let onMark: (Visit) -> Void
     let onLetGo: (Visit) -> Void
 
+    /// 시각 기둥의 폭. 글자를 키우면 같이 넓어진다.
+    @ScaledMetric(relativeTo: .body) private var timeColumnWidth: CGFloat = 80
+
     /// 오늘 지나온 자리 하나
     private enum Moment: Identifiable {
         case stamp(MapStamp)
@@ -542,7 +545,10 @@ private struct TodayTimeline: View {
             Text(PlaceText.time(moment.time))
                 .font(.body.monospacedDigit())
                 .foregroundStyle(.secondary)
-                .frame(width: 58, alignment: .trailing)
+                // '오전 11:55' · '11:55 AM' 이 한 줄에 드는 폭. 꺾이면 옆의 표시와 짝이 어긋난다.
+                .lineLimit(1)
+                .minimumScaleFactor(0.7)
+                .frame(width: min(timeColumnWidth, 120), alignment: .trailing)
                 .padding(.top, 12)
 
             rail(for: moment, isFirst: isFirst, isLast: isLast)

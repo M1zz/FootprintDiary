@@ -15,8 +15,14 @@
 import SwiftUI
 
 enum WhatsNew {
-    /// 이 장이 말하는 판. 내용을 고치면 이 값도 올려야 이미 본 사람에게 다시 뜬다.
+    /// 이 장의 내용이 바뀐 표시. 내용을 고치면 이 값도 올려야 이미 본 사람에게 다시 뜬다.
+    /// 화면에는 적지 않는다 — 나가는 번호는 배포할 때 정해져 미리 적으면 어긋난다.
     static let version = "2026.51.1"
+
+    /// 화면에 적는 번호는 지금 깔린 앱의 것
+    static var appVersion: String {
+        Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "-"
+    }
 
     /// 마지막으로 본 판
     static let seenKey = "footprint.whatsNewSeen"
@@ -68,7 +74,7 @@ struct WhatsNewView: View {
                     VStack(alignment: .leading, spacing: 6) {
                         Text("새로 생긴 것")
                             .font(.system(.title, design: .serif, weight: .bold))
-                        Text("버전 \(WhatsNew.version)")
+                        Text("버전 \(WhatsNew.appVersion)")
                             .font(.body)
                             .foregroundStyle(.secondary)
                     }

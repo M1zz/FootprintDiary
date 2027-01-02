@@ -47,7 +47,8 @@ enum WalkExport {
             case .csv:
                 text = csv(track: track)
             }
-            let day = Date.now.formatted(.iso8601.year().month().day())
+            // `.iso8601` 은 따로 적지 않으면 세계 표준시의 날짜다. 한국 새벽에는 하루 전이 된다.
+            let day = Date.now.formatted(Date.ISO8601FormatStyle(timeZone: .current).year().month().day())
             let url = FileManager.default.temporaryDirectory
                 .appendingPathComponent("FootprintDiary-\(day).\(format.rawValue)")
             try text.write(to: url, atomically: true, encoding: .utf8)
