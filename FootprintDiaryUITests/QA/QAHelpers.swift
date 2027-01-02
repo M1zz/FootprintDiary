@@ -78,7 +78,11 @@ class QABase: XCTestCase {
             let b = app.navigationBars.buttons[l].firstMatch
             if b.exists && b.isHittable { b.tap(); sleep(1); return }
         }
-        let top = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.11))
+        // 제목 줄이 아니라 시트 손잡이를 잡는다(손잡이가 요소로 안 잡히면 시트 제목 줄 바로 위)
+        let grabber = app.buttons.matching(NSPredicate(format: "label IN %@", ["시트 손잡이", "Sheet Grabber"])).firstMatch
+        let bar = app.navigationBars.allElementsBoundByIndex.last
+        let y: CGFloat = grabber.exists ? grabber.frame.midY : (bar.map { max($0.frame.minY - 4, 64) } ?? 102)
+        let top = app.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: app.frame.midX, dy: y))
         top.press(forDuration: 0.05, thenDragTo: app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.95)))
         sleep(1)
     }

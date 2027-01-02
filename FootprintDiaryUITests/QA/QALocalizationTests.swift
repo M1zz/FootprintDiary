@@ -58,15 +58,17 @@ final class QALocalizationTests: QABase {
         relaunch()
         app.buttons["gearshape"].firstMatch.tap(); sleep(2)
         let footprints = app.buttons["clock"].exists ? app.buttons["clock"] : app.cells.containing(.image, identifier: "clock").buttons.firstMatch
-        if footprints.exists { footprints.tap(); sleep(2); scan("today-footprints") }
+        if footprints.exists { footprints.tap(); sleep(2); scan("today-footprints") } else { XCTFail("영어: 설정에서 today-footprints 줄을 찾지 못함") }
         relaunch()
         app.buttons["gearshape"].firstMatch.tap(); sleep(2)
         let film = app.cells.containing(.image, identifier: "play.rectangle").buttons.firstMatch
-        if film.exists { film.tap(); sleep(3); scan("film") }
+        if film.exists { film.tap(); sleep(3); scan("film") } else { XCTFail("영어: 설정에서 film 줄을 찾지 못함") }
         relaunch()
         app.buttons["gearshape"].firstMatch.tap(); sleep(2)
         let period = app.cells.containing(.image, identifier: "calendar").buttons.firstMatch
-        if period.exists { period.tap(); sleep(2); scan("period") }
+        // 줄이 늘어 첫 화면 아래로 밀리면 만들어지지 않는다 — 넘겨서 찾고, 그래도 없으면 실패로 남긴다
+        for _ in 0..<3 where !(period.exists && period.isHittable) { app.swipeUp(); sleep(1) }
+        if period.exists { period.tap(); sleep(2); scan("period") } else { XCTFail("영어: 설정에서 기간으로 좁혀 보기 줄을 찾지 못함") }
 
         for f in findings { print("=====L10N \(f)") }
         let real = findings.filter { !$0.hasPrefix("DATA") }
